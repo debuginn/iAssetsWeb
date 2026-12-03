@@ -7,6 +7,7 @@
 [[en.lifetime]]
 starts_at = "2026-12-01T04:00:00Z"
 price = "12.99"
+original_price = "18.99"
 
 # CHN (CNY)
 [[zh.yearly]]
@@ -16,71 +17,85 @@ price = "18"
 [[zh.lifetime]]
 starts_at = "2026-11-30T15:00:00Z"
 price = "88"
+original_price = "128"
 
 # TWN (TWD)
 [[zh-hant.lifetime]]
 starts_at = "2026-11-30T15:00:00Z"
 price = "390"
+original_price = "590"
 
 # JPN (JPY)
 [[ja.lifetime]]
 starts_at = "2026-11-30T15:00:00Z"
 price = "2000"
+original_price = "3000"
 
 # KOR (KRW)
 [[ko.lifetime]]
 starts_at = "2026-11-30T15:00:00Z"
 price = "22000"
+original_price = "33000"
 
 # THA (THB)
 [[th.lifetime]]
 starts_at = "2026-11-30T15:00:00Z"
 price = "499"
+original_price = "699"
 
 # VNM (VND)
 [[vi.lifetime]]
 starts_at = "2026-11-30T15:00:00Z"
 price = "399000"
+original_price = "599000"
 
 # MYS (MYR)
 [[ms.lifetime]]
 starts_at = "2026-11-30T15:00:00Z"
 price = "59.9"
+original_price = "89.9"
 
 # DEU (EUR)
 [[de.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "14.99"
+original_price = "19.99"
 
 # FRA (EUR)
 [[fr.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "14.99"
+original_price = "19.99"
 
 # ITA (EUR)
 [[it.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "14.99"
+original_price = "19.99"
 
 # ESP (EUR)
 [[es.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "14.99"
+original_price = "19.99"
 
 # NLD (EUR)
 [[nl.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "14.99"
+original_price = "19.99"
 
 # BRA (BRL)
 [[pt-br.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "79.9"
+original_price = "119.9"
 
 # SAU (SAR)
 [[ar.lifetime]]
 starts_at = "2026-11-30T19:00:00Z"
 price = "59.99"
+original_price = "79.99"
 
 # IDN (IDR)
 [[id.yearly]]
@@ -90,83 +105,100 @@ price = "59000"
 [[id.lifetime]]
 starts_at = "2026-11-30T15:00:00Z"
 price = "249000"
+original_price = "399000"
 
 # IND (INR)
 [[hi.lifetime]]
 starts_at = "2026-11-30T19:00:00Z"
 price = "1299"
+original_price = "1999"
 
 # TUR (TRY)
 [[tr.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 ends_at = "2026-12-03T00:00:00Z"
 price = "699.99"
+original_price = "999.99"
 
 [[tr.lifetime]]
 starts_at = "2026-12-03T00:00:00Z"
 price = "799.99"
+original_price = "999.99"
 
 # POL (PLN)
 [[pl.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "59.99"
+original_price = "89.99"
 
 # SWE (SEK)
 [[sv.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "179"
+original_price = "249"
 
 # DNK (DKK)
 [[da.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "99"
+original_price = "179"
 
 # NOR (NOK)
 [[nb.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "179"
+original_price = "249"
 
 # FIN (EUR)
 [[fi.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "14.99"
+original_price = "19.99"
 
 # CZE (CZK)
 [[cs.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "349"
+original_price = "499"
 
 # ROU (RON)
 [[ro.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "69.99"
+original_price = "99.99"
 
 # RUS (RUB)
 [[ru.lifetime]]
 starts_at = "2026-11-30T19:00:00Z"
 price = "999"
+original_price = "1790"
 
 # UKR (USD)
 [[uk.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "14.99"
+original_price = "22.99"
 
 # HUN (HUF)
 [[hu.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "5990"
+original_price = "8990"
 
 # GRC (EUR)
 [[el.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "14.99"
+original_price = "19.99"
 
 # PRT (EUR)
 [[pt-pt.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "14.99"
+original_price = "19.99"
 
 # ISR (ILS)
 [[he.lifetime]]
 starts_at = "2026-12-01T00:00:00Z"
 price = "39.9"
+original_price = "59.9"
