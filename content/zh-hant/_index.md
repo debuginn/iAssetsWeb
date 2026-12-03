@@ -272,14 +272,14 @@ text = "長期目標拆成可追蹤里程碑後，整個理財節奏更穩定。
 
 [home.pricingcompare]
 eyebrow = "價格"
-title = "免費管理日常資產，按需升級 Pro。"
-description = "多帳本與家庭成員管理免費可用。需要 iCloud 同步、家庭帳本共享或動態行情時，再選擇年度或永久會員。"
+title = "選擇適合你的方案"
+description = "免費管理資產，Pro 可年繳或買斷。"
 disclaimer = "價格依地區與活動而異，以 App 內購買頁面為準。AI 需設定模型服務，服務商可能另外收費。"
 
 [[home.pricingcompare.columns]]
 title = "免費版"
 price = "0"
-description = "管理帳戶、多個帳本與家庭成員。"
+description = "多帳本與家庭成員"
 
 [home.pricingcompare.columns.cta]
 label = "立即體驗"
@@ -291,7 +291,7 @@ priceKey = "yearly"
 title = "Pro 年繳"
 badge = "最受歡迎"
 suffix = "/年"
-description = "按年支付，共建軟體的良性發展。"
+description = "按年續訂"
 
 [home.pricingcompare.columns.cta]
 label = "立即訂閱"
@@ -302,7 +302,7 @@ featured = false
 priceKey = "lifetime"
 title = "Pro 終身"
 badge = "最划算"
-description = "一次購買，終身更新。"
+description = "一次購買，終身更新"
 
 [home.pricingcompare.columns.cta]
 highlight = true

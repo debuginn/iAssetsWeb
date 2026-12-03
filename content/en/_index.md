@@ -272,14 +272,14 @@ text = "長期目標拆成可追蹤里程碑後，整個理財節奏更穩定。
 
 [home.pricingcompare]
 eyebrow = "Pricing"
-title = "Start free. Choose Pro when you need more."
-description = "Multiple books and family member management are free. Choose yearly or lifetime Pro for iCloud sync, shared family books and market data."
+title = "Choose your plan"
+description = "Track assets for free. Choose yearly or lifetime Pro."
 disclaimer = "Prices vary by region and promotion. The in-app purchase screen shows the final price. AI requires a configured model service, which may charge separately."
 
 [[home.pricingcompare.columns]]
 title = "Free"
 price = "0"
-description = "Manage accounts, multiple books and family members."
+description = "Books and family"
 
 [home.pricingcompare.columns.cta]
 label = "Get started"
@@ -291,7 +291,7 @@ priceKey = "yearly"
 title = "Yearly Pro"
 badge = "Popular"
 suffix = "/yr"
-description = "Pay yearly to support the healthy growth of the software."
+description = "Renews yearly"
 
 [home.pricingcompare.columns.cta]
 label = "Subscribe yearly"
@@ -302,7 +302,7 @@ featured = false
 priceKey = "lifetime"
 title = "Lifetime Pro"
 badge = "Best value"
-description = "One-time purchase, lifetime updates."
+description = "Lifetime updates"
 
 [home.pricingcompare.columns.cta]
 highlight = true

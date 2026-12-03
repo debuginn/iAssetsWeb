@@ -211,14 +211,14 @@ disabled = true
 
 [home.pricingcompare]
 eyebrow = "价格"
-title = "免费管理日常资产，按需升级 Pro。"
-description = "多账本与家庭成员管理免费可用。需要 iCloud 同步、家庭账本共享或动态行情时，再选择年度或永久会员。"
+title = "选择适合你的方案"
+description = "免费管理资产，Pro 可年付或买断。"
 disclaimer = "不同地区和活动价格可能不同，最终以 App 内购买页面为准。AI 需配置模型服务，服务商可能单独收费。"
 
 [[home.pricingcompare.columns]]
 title = "免费版"
 price = "0"
-description = "管理账户、多个账本与家庭成员。"
+description = "多账本与家庭成员"
 
 [home.pricingcompare.columns.cta]
 label = "立即体验"
@@ -230,7 +230,7 @@ priceKey = "yearly"
 title = "Pro 年付"
 badge = "最受欢迎"
 suffix = "/年"
-description = "按年支付，共建软件的良性发展。"
+description = "按年续订"
 
 [home.pricingcompare.columns.cta]
 label = "立即订阅"
@@ -241,7 +241,7 @@ featured = false
 priceKey = "lifetime"
 title = "Pro 终身"
 badge = "最划算"
-description = "一次购买，终身更新。"
+description = "一次购买，终身更新"
 
 [home.pricingcompare.columns.cta]
 highlight = true
