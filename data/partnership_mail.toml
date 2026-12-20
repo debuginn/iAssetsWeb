@@ -1,0 +1,519 @@
+# The visitor fills in the bracketed fields in their email app.
+[en]
+subject = "Partnership inquiry | [Organization] × iAssets"
+body = """Hello iAssets team,
+
+I’m [name] from [organization]. We’d like to work with iAssets on [partnership idea] to [goal].
+
+We can offer [resources or expertise]. We’d like iAssets to [proposed role].
+
+Proposed timing — [dates or TBD]
+More information — [website or proposal link, optional]
+
+Would you be open to discussing this?
+
+[Name]
+[Contact details]"""
+
+[zh]
+subject = "商务合作｜[机构名称] × 知盈（iAssets）"
+body = """知盈团队，你们好！
+
+我是[机构名称]的[姓名]。我们想和知盈一起[合作内容，如策划一场线上分享会]。
+
+这次合作的目标是[预期成果]。我们可以负责[具体工作]，希望知盈团队能[需要的支持]。
+
+预计时间　[时间安排或待定]
+相关资料　[官网或方案链接，可选]
+
+如果你们感兴趣，方便约个时间聊聊吗？
+
+[姓名]
+[联系方式]"""
+
+[zh-hant]
+subject = "商務合作｜[機構名稱] × 知盈（iAssets）"
+body = """知盈團隊，你們好！
+
+我是[機構名稱]的[姓名]。我們想和知盈一起[合作內容，例如籌辦一場線上分享會]。
+
+這次合作的目標是[預期成果]。我們可以負責[具體工作]，希望知盈團隊能[需要的協助]。
+
+預計時間　[時間安排或待定]
+相關資料　[官網或提案連結，選填]
+
+如果你們有興趣，方便約個時間聊聊嗎？
+
+[姓名]
+[聯絡方式]"""
+
+[ja]
+subject = "協業のご相談｜[組織名] × iAssets"
+body = """iAssets ご担当者様
+
+[組織名]の[氏名]と申します。[企画内容と目的]について、協業のご相談です。
+
+当方は[リソースや専門知識]を提供できます。iAssets の皆様には[ご協力いただきたい内容]をお願いできれば幸いです。
+
+希望時期　[日程または未定]
+参考資料　[ウェブサイトや企画書のURL、任意]
+
+一度お話しできませんか。
+よろしくお願いいたします。
+
+[氏名]
+[連絡先]"""
+
+[ko]
+subject = "협업 제안 | [기관명] × iAssets"
+body = """안녕하세요, iAssets 팀 여러분.
+
+[기관명]의 [이름]입니다. [제안 내용과 목표]에 관해 iAssets 팀과 협업하고 싶어 연락드립니다.
+
+저희는 [자원이나 전문 지식]을 제공하고, iAssets 팀에는 [역할]을 부탁드리고 싶습니다.
+
+희망 일정 — [예정일 또는 미정]
+참고 자료 — [웹사이트 또는 제안서 링크, 선택 사항]
+
+관심이 있으시다면 이야기를 더 나눌 수 있을까요?
+
+[이름] 드림
+[연락처]"""
+
+[th]
+subject = "ขอร่วมงาน | [องค์กร] × iAssets"
+body = """สวัสดีทีม iAssets
+
+[ชื่อ] จาก [องค์กร] ขอเสนอ [แนวคิดและเป้าหมาย]
+
+เรามี [ทรัพยากร] และอยากให้ iAssets [บทบาท]
+
+เวลา — [วันที่หรือรอสรุป]
+[ลิงก์เว็บ ถ้ามี]
+
+สะดวกคุยเพิ่มเติมไหม
+
+[ชื่อ]
+[ช่องทางติดต่อ]"""
+
+[vi]
+subject = "Đề xuất hợp tác | [Tên tổ chức] × iAssets"
+body = """Chào đội ngũ iAssets,
+
+Tôi là [họ tên], đại diện cho [tên tổ chức]. Chúng tôi muốn hợp tác với iAssets về [ý tưởng và mục tiêu].
+
+Chúng tôi có thể đóng góp [nguồn lực hoặc chuyên môn] và mong iAssets [vai trò đề xuất].
+
+Thời gian dự kiến — [ngày hoặc chưa xác định]
+Thông tin thêm — [liên kết đến trang web hoặc bản đề xuất, nếu có]
+
+Chúng ta có thể hẹn một buổi để trao đổi thêm không?
+
+Trân trọng,
+[Họ tên]
+[Thông tin liên hệ]"""
+
+[ms]
+subject = "Cadangan kerjasama | [Nama organisasi] × iAssets"
+body = """Salam sejahtera pasukan iAssets,
+
+Saya [nama] daripada [nama organisasi]. Kami berminat untuk bekerjasama dengan iAssets bagi [idea dan matlamat].
+
+Kami boleh menyumbangkan [sumber atau kepakaran] dan berharap agar pihak iAssets dapat [peranan yang dicadangkan].
+
+Tempoh cadangan — [tarikh atau belum ditetapkan]
+Maklumat lanjut — [pautan ke laman web atau kertas cadangan, jika ada]
+
+Bolehkah kita tetapkan masa untuk berbincang dengan lebih lanjut?
+
+Terima kasih,
+[Nama]
+[Maklumat untuk dihubungi]"""
+
+[id]
+subject = "Usulan kerja sama | [Nama organisasi] × iAssets"
+body = """Halo tim iAssets,
+
+Saya [nama] dari [nama organisasi]. Kami ingin bekerja sama dengan iAssets dalam [gagasan dan tujuan].
+
+Kami dapat menyediakan [sumber daya atau keahlian] dan berharap tim iAssets dapat [peran yang diusulkan].
+
+Rencana waktu — [tanggal atau belum ditentukan]
+Informasi tambahan — [tautan situs web atau proposal, jika ada]
+
+Apakah tim iAssets bersedia membahas usulan ini lebih lanjut?
+
+Terima kasih,
+[Nama]
+[Kontak]"""
+
+[hi]
+subject = "सहयोग | [संस्था] × iAssets"
+body = """नमस्ते iAssets टीम,
+
+मैं [नाम], [संस्था] से हूँ। हमारा प्रस्ताव है [विचार और लक्ष्य]।
+
+हम [संसाधन] दे सकते हैं। आपकी भूमिका — [विवरण]।
+
+समय — [तारीख या तय नहीं]
+[वेब लिंक, यदि हो]
+
+क्या हम बात कर सकते हैं?
+
+[नाम]
+[संपर्क]"""
+
+[ar]
+subject = "مقترح تعاون | [اسم الجهة] × iAssets"
+body = """مرحبًا فريق iAssets،
+
+أنا [الاسم] من [الجهة]. نقترح التعاون في [الفكرة والهدف].
+
+نقدم [موارد أو خبرات] ونأمل أن تتولوا [الدور المقترح].
+
+الموعد — [التاريخ أو يُحدّد لاحقًا]
+التفاصيل — [رابط الموقع أو المقترح، إن وُجد]
+
+هل نحدد موعدًا للنقاش؟
+
+تحياتي،
+[الاسم]
+[بيانات التواصل]"""
+
+[he]
+subject = "הצעה לשיתוף פעולה | [שם הארגון] × iAssets"
+body = """שלום לצוות iAssets,
+
+שמי [שם] ואני מטעם [שם הארגון]. נשמח לשתף איתכם פעולה בנושא [הרעיון ומטרתו].
+
+נוכל לתרום [משאבים או מומחיות] ונשמח אם תוכלו [התפקיד המוצע].
+
+מועד מוצע — [תאריך או טרם נקבע]
+למידע נוסף — [קישור לאתר או להצעה, אם יש]
+
+נוכל לקבוע שיחה קצרה?
+
+בברכה,
+[שם]
+[פרטי קשר]"""
+
+[tr]
+subject = "İş birliği önerisi | [Kurum adı] × iAssets"
+body = """Merhaba iAssets ekibi,
+
+Ben [ad soyad], [kurum adı] adına yazıyorum. [Fikir ve hedef] konusunda iAssets ile iş birliği yapmak istiyoruz.
+
+Biz [kaynaklar veya uzmanlık] sunabiliriz. iAssets ekibinden beklentimiz [önerilen rol].
+
+Öngörülen takvim — [tarih veya henüz belirlenmedi]
+Ek bilgiler — [varsa web sitesi veya teklif bağlantısı]
+
+Önerimizi görüşmek için bir araya gelebilir miyiz?
+
+Saygılarımla,
+[Ad soyad]
+[İletişim bilgileri]"""
+
+[de]
+subject = "Kooperationsanfrage | [Organisation] × iAssets"
+body = """Liebes iAssets-Team,
+
+mein Name ist [Name] und ich arbeite bei [Organisation]. Wir würden gerne mit Ihnen an [Projekt und Ziel] arbeiten.
+
+Wir können [Ressourcen oder Fachwissen] einbringen. Wir würden uns freuen, wenn iAssets [vorgeschlagene Aufgabe] übernehmen könnte.
+
+Zeitraum – [Termine oder noch offen]
+Weitere Informationen – [Website oder Link zum Vorschlag, optional]
+
+Hätten Sie Interesse an einem kurzen Gespräch?
+
+Viele Grüße
+[Name]
+[Kontaktdaten]"""
+
+[fr]
+subject = "Proposition de partenariat | [Organisation] × iAssets"
+body = """Bonjour à l’équipe iAssets,
+
+Je m’appelle [nom] et je travaille chez [organisation]. Nous aimerions collaborer avec vous sur [projet et objectif].
+
+Nous pouvons apporter [ressources ou expertise]. Nous aimerions que votre équipe [rôle proposé].
+
+Période envisagée – [dates ou à définir]
+En savoir plus – [site ou lien vers la proposition, facultatif]
+
+Seriez-vous disponibles pour en discuter ?
+
+Bien cordialement,
+[Nom]
+[Coordonnées]"""
+
+[it]
+subject = "Proposta di collaborazione | [Organizzazione] × iAssets"
+body = """Gentile team di iAssets,
+
+mi chiamo [nome] e lavoro per [organizzazione]. Ci piacerebbe collaborare con voi a [progetto e obiettivo].
+
+Possiamo mettere a disposizione [risorse o competenze]. Vorremmo che il team di iAssets si occupasse di [ruolo proposto].
+
+Periodo previsto – [date o da definire]
+Altre informazioni – [sito o link alla proposta, facoltativo]
+
+Sareste disponibili a parlarne?
+
+Un cordiale saluto,
+[Nome]
+[Recapiti]"""
+
+[es]
+subject = "Propuesta de colaboración | [Organización] × iAssets"
+body = """Hola, equipo de iAssets:
+
+Me llamo [nombre] y trabajo en [organización]. Nos gustaría colaborar con iAssets en [proyecto y objetivo].
+
+Podemos aportar [recursos o experiencia]. Nos gustaría que el equipo de iAssets se encargara de [función propuesta].
+
+Plazos previstos – [fechas o por definir]
+Más información – [sitio web o enlace a la propuesta, opcional]
+
+¿Podríamos concertar una breve reunión para hablar de la propuesta?
+
+Un saludo,
+[Nombre]
+[Datos de contacto]"""
+
+[nl]
+subject = "Voorstel voor samenwerking | [Organisatie] × iAssets"
+body = """Beste iAssets-team,
+
+Mijn naam is [naam] en ik werk bij [organisatie]. We willen graag met jullie samenwerken aan [idee en doel].
+
+Wij kunnen [middelen of expertise] inbrengen. We zouden graag zien dat iAssets [voorgestelde bijdrage].
+
+Planning – [data of nog te bepalen]
+Meer informatie – [website of link naar het voorstel, optioneel]
+
+Staan jullie open voor een kort gesprek hierover?
+
+Met vriendelijke groet,
+[Naam]
+[Contactgegevens]"""
+
+[pt-br]
+subject = "Proposta de parceria | [Organização] × iAssets"
+body = """Olá, equipe do iAssets!
+
+Meu nome é [nome] e trabalho na [organização]. Gostaríamos de fazer uma parceria com vocês para [ideia e objetivo].
+
+Podemos oferecer [recursos ou conhecimento técnico]. Gostaríamos que a equipe do iAssets ficasse responsável por [papel proposto].
+
+Período previsto – [datas ou a definir]
+Mais informações – [site ou link para a proposta, opcional]
+
+Podemos marcar uma conversa sobre a proposta?
+
+Atenciosamente,
+[Nome]
+[Contato]"""
+
+[pt-pt]
+subject = "Proposta de parceria | [Organização] × iAssets"
+body = """Olá, equipa do iAssets,
+
+Chamo-me [nome] e trabalho na [organização]. Gostaríamos de colaborar convosco em [projeto e objetivo].
+
+Podemos disponibilizar [recursos ou competências]. Gostaríamos que a equipa do iAssets ficasse responsável por [papel proposto].
+
+Período previsto – [datas ou a definir]
+Mais informações – [site ou ligação para a proposta, opcional]
+
+Teriam disponibilidade para conversar sobre a proposta?
+
+Com os melhores cumprimentos,
+[Nome]
+[Contacto]"""
+
+[sv]
+subject = "Förslag på samarbete | [Organisation] × iAssets"
+body = """Hej iAssets-teamet!
+
+Jag heter [namn] och arbetar på [organisation]. Vi vill gärna samarbeta med er kring [idé och mål].
+
+Vi kan bidra med [resurser eller kompetens]. Vi föreslår att iAssets ansvarar för [föreslagen uppgift].
+
+Tidsplan – [datum eller ännu inte bestämt]
+Mer information – [webbplats eller länk till förslaget, valfritt]
+
+Har ni möjlighet att ta ett kort samtal om förslaget?
+
+Vänliga hälsningar
+[Namn]
+[Kontaktuppgifter]"""
+
+[da]
+subject = "Forslag til samarbejde | [Organisation] × iAssets"
+body = """Hej iAssets-team
+
+Jeg hedder [navn] og arbejder hos [organisation]. Vi vil gerne samarbejde med jer om [idé og mål].
+
+Vi kan bidrage med [ressourcer eller ekspertise]. Vi foreslår, at iAssets står for [foreslået opgave].
+
+Tidsplan – [datoer eller endnu ikke fastlagt]
+Flere oplysninger – [hjemmeside eller link til forslaget, valgfrit]
+
+Har I tid til en kort snak om forslaget?
+
+Venlig hilsen
+[Navn]
+[Kontaktoplysninger]"""
+
+[nb]
+subject = "Forslag til samarbeid | [Organisasjon] × iAssets"
+body = """Hei til dere i iAssets!
+
+Jeg heter [navn] og jobber i [organisasjon]. Vi vil gjerne samarbeide med dere om [idé og mål].
+
+Vi kan bidra med [ressurser eller kompetanse]. Vi foreslår at iAssets tar ansvar for [foreslått oppgave].
+
+Tidsplan – [datoer eller ikke avklart ennå]
+Mer informasjon – [nettside eller lenke til forslaget, valgfritt]
+
+Har dere tid til en kort prat om forslaget?
+
+Med vennlig hilsen
+[Navn]
+[Kontaktinformasjon]"""
+
+[fi]
+subject = "Yhteistyöehdotus | [Organisaatio] × iAssets"
+body = """Hei iAssets-tiimi!
+
+Olen [nimi] ja edustan organisaatiota [organisaation nimi]. Haluaisimme ehdottaa teille yhteistyötä.
+
+Yhteistyöidea – [idea ja tavoite]
+Voimme tarjota [resurssit tai osaaminen]. Toivomme, että iAssets vastaisi [ehdotettu tehtävä].
+
+Alustava aikataulu – [päivämäärät tai sovitaan myöhemmin]
+Lisätietoja – [verkkosivusto tai linkki ehdotukseen, valinnainen]
+
+Sopisiko teille lyhyt keskustelu aiheesta?
+
+Ystävällisin terveisin
+[Nimi]
+[Yhteystiedot]"""
+
+[pl]
+subject = "Propozycja współpracy | [Nazwa organizacji] × iAssets"
+body = """Dzień dobry,
+
+Nazywam się [imię i nazwisko] i reprezentuję [nazwa organizacji]. Chcielibyśmy wspólnie z iAssets zrealizować [pomysł i cel współpracy].
+
+Możemy zaoferować [zasoby lub wiedza]. Proponujemy, aby zespół iAssets [rola w projekcie].
+
+Proponowany termin – [daty lub do ustalenia]
+Więcej informacji – [link do strony lub oferty, opcjonalnie]
+
+Czy możemy porozmawiać o szczegółach?
+
+Pozdrawiam
+[Imię i nazwisko]
+[Dane kontaktowe]"""
+
+[cs]
+subject = "Nabídka spolupráce | [Název organizace] × iAssets"
+body = """Dobrý den,
+
+jmenuji se [jméno] a zastupuji [název organizace]. Rádi bychom s týmem iAssets spolupracovali na [nápad a cíl spolupráce].
+
+Můžeme nabídnout [zdroje nebo odborné znalosti]. Navrhujeme, aby se tým iAssets ujal [role v projektu].
+
+Navrhovaný termín – [datum nebo dle dohody]
+Další informace – [odkaz na web nebo návrh, nepovinné]
+
+Měli byste zájem probrat podrobnosti?
+
+S pozdravem
+[Jméno]
+[Kontaktní údaje]"""
+
+[ro]
+subject = "Propunere de colaborare | [Numele organizației] × iAssets"
+body = """Bună ziua,
+
+Mă numesc [nume] și reprezint [numele organizației]. Am dori să colaborăm cu echipa iAssets la [ideea și scopul proiectului].
+
+Putem oferi [resurse sau expertiză]. Ne-ar plăcea ca echipa iAssets să [rolul propus].
+
+Perioada propusă – [date sau de stabilit]
+Detalii – [link către site sau propunere, opțional]
+
+Ați fi disponibili pentru o discuție?
+
+Cu stimă,
+[Nume]
+[Date de contact]"""
+
+[ru]
+subject = "Сотрудничество | [Организация] × iAssets"
+body = """Здравствуйте!
+
+Я [имя] из [организация]. Хотим вместе с iAssets [идея и цель].
+
+Мы готовы предложить [ресурсы или помощь]. Предлагаем iAssets [роль в проекте].
+
+Сроки — [даты или по договорённости]
+Детали — [ссылка на сайт или план, по желанию]
+
+Готовы обсудить идею?
+
+[Имя]
+[Контакты]"""
+
+[uk]
+subject = "Співпраця | [Організація] × iAssets"
+body = """Вітаю!
+
+Я [ім’я] з [організація]. Хочемо разом з iAssets [ідея та мета].
+
+Ми можемо надати [ресурси чи підтримку]. Пропонуємо iAssets [роль у проєкті].
+
+Терміни — [дати або за домовленістю]
+Деталі — [посилання на сайт чи план, за бажанням]
+
+Чи можемо це обговорити?
+
+[Ім’я]
+[Контакти]"""
+
+[hu]
+subject = "Együttműködési javaslat | [Szervezet neve] × iAssets"
+body = """Kedves iAssets csapat!
+
+[Név] vagyok, a [szervezet neve] képviseletében írok. Szeretnénk együttműködni az iAssets csapatával [ötlet és cél] megvalósításában.
+
+Mi [erőforrások vagy szakértelem] biztosításával tudunk segíteni. Az iAssets csapatától azt kérnénk, hogy [javasolt feladat].
+
+Javasolt időpont – [dátum vagy egyeztetés szerint]
+További információ – [weboldal vagy ajánlat linkje, opcionális]
+
+Lenne lehetőségünk egyeztetni a részletekről?
+
+Üdvözlettel,
+[Név]
+[Elérhetőség]"""
+
+[el]
+subject = "Συνεργασία | [Οργανισμός] × iAssets"
+body = """Γεια σας,
+
+Είμαι [όνομα] από [οργανισμός]. Θέλουμε μαζί με το iAssets να [ιδέα και στόχος].
+
+Προσφέρουμε [πόροι ή τεχνογνωσία]. Θα θέλαμε να αναλάβετε [ρόλος].
+
+Περίοδος – [ημερομηνίες ή κατόπιν συμφωνίας]
+Υλικό – [σύνδεσμος, προαιρετικά]
+
+Θα θέλατε να το συζητήσουμε;
+
+[Όνομα]
+[Επικοινωνία]"""

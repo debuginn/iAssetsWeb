@@ -7,13 +7,24 @@
   {{- $defaultHome = ((index $defaultSites 0).Home.Params.home) | default dict -}}
 {{- end -}}
 {{- $home := partial "utils/deep-merge.html" (dict "base" $defaultHome "override" $currentHome) -}}
-{{- /* Preserve the theme's content merge; localize only institution names afterwards. */ -}}
+{{- /* Localize the partner strip after the theme's content merge. */ -}}
 {{- with $home.trust -}}
   {{- $trust := partial "trust/localize.html" (dict
     "trust" .
     "lang" $page.Site.Language.Lang
     "institutions" $page.Site.Data.trust_institutions
   ) -}}
+  {{- with $trust.actions -}}
+    {{- $actions := slice -}}
+    {{- range $action := . -}}
+      {{- if and (eq $action.type "mailto") $page.Site.Params.contact.email -}}
+        {{- $href := partial "trust/partnership-mail.html" $page.Site -}}
+        {{- $action = merge $action (dict "type" "link" "href" $href) -}}
+      {{- end -}}
+      {{- $actions = $actions | append $action -}}
+    {{- end -}}
+    {{- $trust = merge $trust (dict "actions" $actions) -}}
+  {{- end -}}
   {{- $home = merge $home (dict "trust" $trust) -}}
 {{- end -}}
 {{- return $home -}}

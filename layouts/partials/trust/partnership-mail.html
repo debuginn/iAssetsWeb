@@ -1,0 +1,7 @@
+{{- $templates := .Data.partnership_mail -}}
+{{- $draft := index $templates .Language.Lang | default $templates.en -}}
+{{- /* A mailto subject is one line. Encode body breaks as CRLF and spaces as %20. */ -}}
+{{- $subject := replaceRE "[\r\n]+" " " (strings.TrimSpace $draft.subject) -}}
+{{- $body := replaceRE "\r?\n" "\r\n" (strings.TrimSpace $draft.body) -}}
+{{- $query := printf "subject=%s&body=%s" (urlquery $subject) (urlquery $body) -}}
+{{- return printf "mailto:%s?%s" .Params.contact.email (replace $query "+" "%20") -}}
