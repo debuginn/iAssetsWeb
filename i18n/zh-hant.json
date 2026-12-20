@@ -1,4 +1,7 @@
 {
+  "articlePreview": { "other": "圖片預覽" },
+  "articleZoom": { "other": "放大圖片" },
+  "articleClose": { "other": "關閉預覽" },
   "brand": { "other": "iAssets" },
   "footerTag": { "other": "做您的家庭資產管理管家" },
   "navFeatures": { "other": "特性" },

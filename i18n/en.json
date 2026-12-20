@@ -1,4 +1,7 @@
 {
+  "articlePreview": { "other": "Image preview" },
+  "articleZoom": { "other": "Zoom in" },
+  "articleClose": { "other": "Close preview" },
   "brand": { "other": "iAssets" },
   "footerTag": { "other": "Your household asset management companion" },
   "navFeatures": { "other": "Features" },
