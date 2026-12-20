@@ -3,7 +3,8 @@
   logoAlt = 'iAssets logo'
   brandName = 'iAssets'
   downloadQr = '/assets/local/20260607huIkvB.png'
-  version = 'v20261220-footer-pills'
+  version = 'v20261220-native-screens'
+  screenshotFrame = 'phone'
   navLogoIntervalMs = 5000
   navLogos = [
     '/assets/nav-logos/classic.webp',

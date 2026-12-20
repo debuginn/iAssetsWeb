@@ -10,33 +10,38 @@ title = "आपकी संपत्ति, एक स्पष्ट दृश
 description = "खातों, निवेश और देनदारियों को एक दृश्य में लाएँ। बदलाव दर्ज करें, अपनी वित्त स्थिति के बारे में एआई से पूछें, और परिवार के साथ साझा बही प्रबंधित करें।"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/hi/home.efcc284caf9e.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hi/home.light.dbccea2777aa.webp"
+srcDark = "/assets/screenshots/1.1.1/hi/home.dark.d55652ec1618.webp"
+width = 804
+height = 1748
 alt = "iAssets ऐप स्क्रीनशॉट 1"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/hi/markets.0f3c86a279c6.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hi/markets.light.8386d09d64fe.webp"
+srcDark = "/assets/screenshots/1.1.1/hi/markets.dark.6bf857c48c8e.webp"
+width = 804
+height = 1748
 alt = "iAssets ऐप स्क्रीनशॉट 2"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/hi/assets.cd4097fab48d.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hi/assets.light.f1d565914a7d.webp"
+srcDark = "/assets/screenshots/1.1.1/hi/assets.dark.3d41f49bde7e.webp"
+width = 804
+height = 1748
 alt = "iAssets ऐप स्क्रीनशॉट 3"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/hi/ai.cd6494e1344b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hi/ai.light.e05f4ce663fe.webp"
+srcDark = "/assets/screenshots/1.1.1/hi/ai.dark.69c41998f4fb.webp"
+width = 804
+height = 1748
 alt = "iAssets ऐप स्क्रीनशॉट 4"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/hi/family.605ced08cf2f.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hi/family.light.42c4aa394051.webp"
+srcDark = "/assets/screenshots/1.1.1/hi/family.dark.9c78e07de1a3.webp"
+width = 804
+height = 1748
 alt = "iAssets ऐप स्क्रीनशॉट 5"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "खाते खोजने, बड़े बदलाव दे
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/hi/insights.177ccd866948.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hi/insights.light.c565ee5ac98d.webp"
+srcDark = "/assets/screenshots/1.1.1/hi/insights.dark.86ccfb674382.webp"
+width = 804
+height = 1748
 alt = "iAssets सुविधा प्रदर्शन का मुख्य स्क्रीनशॉट"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/hi/history.f6f707ebbbb0.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hi/history.light.cf8f39ce2b04.webp"
+srcDark = "/assets/screenshots/1.1.1/hi/history.dark.59c41319ae88.webp"
+width = 804
+height = 1748
 alt = "iAssets सुविधा प्रदर्शन का दूसरा स्क्रीनशॉट"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/hi/family.605ced08cf2f.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hi/family.light.42c4aa394051.webp"
+srcDark = "/assets/screenshots/1.1.1/hi/family.dark.9c78e07de1a3.webp"
+width = 804
+height = 1748
 alt = "iAssets सुविधा प्रदर्शन का सहायक स्क्रीनशॉट"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/hi/home.efcc284caf9e.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hi/home.light.dbccea2777aa.webp"
+srcDark = "/assets/screenshots/1.1.1/hi/home.dark.d55652ec1618.webp"
+width = 804
+height = 1748
 alt = "iAssets डाउनलोड पृष्ठभूमि 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/hi/assets.cd4097fab48d.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hi/assets.light.f1d565914a7d.webp"
+srcDark = "/assets/screenshots/1.1.1/hi/assets.dark.3d41f49bde7e.webp"
+width = 804
+height = 1748
 alt = "iAssets डाउनलोड पृष्ठभूमि 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/hi/markets.0f3c86a279c6.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hi/markets.light.8386d09d64fe.webp"
+srcDark = "/assets/screenshots/1.1.1/hi/markets.dark.6bf857c48c8e.webp"
+width = 804
+height = 1748
 alt = "iAssets डाउनलोड पृष्ठभूमि 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/hi/ai.cd6494e1344b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hi/ai.light.e05f4ce663fe.webp"
+srcDark = "/assets/screenshots/1.1.1/hi/ai.dark.69c41998f4fb.webp"
+width = 804
+height = 1748
 alt = "iAssets डाउनलोड पृष्ठभूमि 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/hi/family.605ced08cf2f.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hi/family.light.42c4aa394051.webp"
+srcDark = "/assets/screenshots/1.1.1/hi/family.dark.9c78e07de1a3.webp"
+width = 804
+height = 1748
 alt = "iAssets डाउनलोड पृष्ठभूमि 5"
 
 [home.reviews]

@@ -10,33 +10,38 @@ title = "Vaše aktiva v jednom přehledném zobrazení."
 description = "Spojte účty, investice a závazky do jednoho zobrazení. Zaznamenávejte změny, ptejte se AI na své finance a spravujte sdílené knihy s rodinou."
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/cs/home.4dcc759788cc.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/cs/home.light.ccdd0282fc9d.webp"
+srcDark = "/assets/screenshots/1.1.1/cs/home.dark.c8e1570d73a3.webp"
+width = 804
+height = 1748
 alt = "Snímek 1 APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/cs/markets.ffc809c1f248.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/cs/markets.light.43c86d609158.webp"
+srcDark = "/assets/screenshots/1.1.1/cs/markets.dark.f240cfc162e4.webp"
+width = 804
+height = 1748
 alt = "Snímek 2 APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/cs/assets.be637aab69bb.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/cs/assets.light.864b9f6a1628.webp"
+srcDark = "/assets/screenshots/1.1.1/cs/assets.dark.b535ec4703f3.webp"
+width = 804
+height = 1748
 alt = "Snímek 3 APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/cs/ai.414c8d031f16.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/cs/ai.light.b53bc31213f3.webp"
+srcDark = "/assets/screenshots/1.1.1/cs/ai.dark.aef2b9d3fba0.webp"
+width = 804
+height = 1748
 alt = "Snímek 4 APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/cs/family.caee5dee233f.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/cs/family.light.d392a64a5f3e.webp"
+srcDark = "/assets/screenshots/1.1.1/cs/family.dark.f7faad0e6718.webp"
+width = 804
+height = 1748
 alt = "Snímek 5 APP iAssets"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "Ptejte se textem nebo hlasem, abyste našli účty, zkontrolovali
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/cs/insights.f74a7f38eca3.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/cs/insights.light.67099c21b4e9.webp"
+srcDark = "/assets/screenshots/1.1.1/cs/insights.dark.55f608da6c7c.webp"
+width = 804
+height = 1748
 alt = "Hlavní snímek přehlídky funkcí iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/cs/history.e881eeb88d04.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/cs/history.light.1dabf2eac0ac.webp"
+srcDark = "/assets/screenshots/1.1.1/cs/history.dark.67ee86334aab.webp"
+width = 804
+height = 1748
 alt = "Druhý snímek přehlídky funkcí iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/cs/family.caee5dee233f.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/cs/family.light.d392a64a5f3e.webp"
+srcDark = "/assets/screenshots/1.1.1/cs/family.dark.f7faad0e6718.webp"
+width = 804
+height = 1748
 alt = "Doplňkový snímek přehlídky funkcí iAssets"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/cs/home.4dcc759788cc.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/cs/home.light.ccdd0282fc9d.webp"
+srcDark = "/assets/screenshots/1.1.1/cs/home.dark.c8e1570d73a3.webp"
+width = 804
+height = 1748
 alt = "Pozadí stahování iAssets 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/cs/assets.be637aab69bb.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/cs/assets.light.864b9f6a1628.webp"
+srcDark = "/assets/screenshots/1.1.1/cs/assets.dark.b535ec4703f3.webp"
+width = 804
+height = 1748
 alt = "Pozadí stahování iAssets 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/cs/markets.ffc809c1f248.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/cs/markets.light.43c86d609158.webp"
+srcDark = "/assets/screenshots/1.1.1/cs/markets.dark.f240cfc162e4.webp"
+width = 804
+height = 1748
 alt = "Pozadí stahování iAssets 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/cs/ai.414c8d031f16.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/cs/ai.light.b53bc31213f3.webp"
+srcDark = "/assets/screenshots/1.1.1/cs/ai.dark.aef2b9d3fba0.webp"
+width = 804
+height = 1748
 alt = "Pozadí stahování iAssets 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/cs/family.caee5dee233f.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/cs/family.light.d392a64a5f3e.webp"
+srcDark = "/assets/screenshots/1.1.1/cs/family.dark.f7faad0e6718.webp"
+width = 804
+height = 1748
 alt = "Pozadí stahování iAssets 5"
 
 [home.reviews]

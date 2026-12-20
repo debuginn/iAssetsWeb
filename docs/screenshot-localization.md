@@ -1,53 +1,69 @@
-# Localized website screenshots
+# Homepage screenshots
 
-The homepage uses existing App Store Connect 1.0.9 artwork in all 31 site
-languages. No AI images or app screenshots are generated for this update.
+The hero, feature showcase and download backdrop share seven iAssets screens per
+language. Each has independent light and dark captures. The 31 website languages
+use 434 WebP files. The mainland Chinese homepage shares the Simplified Chinese
+set. The 1.0.9 Store artwork stays available for older links.
 
-The approved 1242 × 2688 Store artwork already contains a framed phone. The
-importer extracts that exact phone region, removes only its connected exterior
-white background, and creates 768 × 1567 transparent WebP copies. Store headlines
-are excluded because the website already has its own headings. App pixels and
-the existing phone shell are reused; layouts, animation and copy are unchanged.
+## Capture
 
-Each language has seven files shared across the hero carousel, feature showcase
-and download backdrop. Hashed filenames prevent stale caches. Explicit intrinsic
-dimensions reserve image space before loading. The mainland China homepage uses
-the same Simplified Chinese files; regional Chinese routes continue to use their
-existing language routing.
+Use the simulator-only AppStoreScreenshotFixture from iAssets 1.1.1. The website
+capture uses the fixture's isolated in-memory sample ledger, offline market
+service and disabled cloud sync. In the capture copy only, let the fixture use
+the selected appTheme and defer account creation until after capturing
+`home` and `insights`. This lets the normal empty-ledger path render
+`HomeDemoData` and the localized sample badges. Select Total Assets in the
+trend legend (simulator launch argument `-home.trend.snapshot.selectedSeries totalAsset`).
+Verify a single green line, the selected legend and the 440,000 net balance
+against 560,000 in assets and 120,000 in liabilities.
+Populate the memory-only ledger with matching group totals for `assets`
+and `history`. Use a fresh launch for each language and appearance.
 
-## Source mapping and verification
+Capture each scene on an iPhone 17 simulator without device bezels. The only
+personal visual authorized here is the Dev avatar rendered inside the app.
+Never include a profile original, a real ledger or device metadata in the site.
 
-`screenshot-assets.json` records source locale, original filename and MD5, output
-SHA-256, dimensions, byte size and public URL for every file. Notable mappings:
+Before capturing `markets`, seed only the isolated simulator's stock logo cache
+(`Library/Caches/StockLogoCache/<symbol>.img`) with the corresponding company
+marks. The US sample uses NVDA, AAPL, MSFT, GOOG, AMZN, META, TSLA, AVGO, NFLX
+and AMD. Check that the actual images have replaced all orange placeholders
+in both appearances. For this set, [Financial Modeling Prep](https://images.financialmodelingprep.com/symbol/NVDA.png)
+provided the symbol images. Only the rendered screens belong in this repository.
 
-- `zh` / `zh-cn` → `zh-Hans`; `zh-hant` → `zh-Hant`
-- `de` → `de-DE`; `fr` → `fr-FR`; `es` → `es-ES`
-- `pt-br` → `pt-BR`; `pt-pt` → `pt-PT`; `ar` → `ar-SA`
-- `nb` → `no`; `en` → `en-US`
+On the Japanese captures, confirm both 資産 and 推移 display in full. This
+capture used a trailing ideographic space for these two titles in the temporary
+simulator bundle to avoid truncation without changing the App project.
 
-No other language falls back to English artwork. The importer checks all source
-files, locale coverage and frontmatter shapes before changing the site. It keeps
-older website files, which may still be referenced by other pages or old links.
+The input directory layout is `<site-language>/<light|dark>/<scene>.png`.
+Scene names are `home`, `markets`, `assets`, `ai`, `family`, `insights` and
+`history`. Check the ready marker's scene, request ID and language before each
+capture. Review the home and insights avatar, the status bar, contrast, and text
+direction for each layout. The public image manifest records dimensions, source
+locale, relative filenames and checksums.
 
-## Reusing the delivery files
+## Import and verify
 
-Use a Python installation with Pillow. Paths point to existing Store delivery
-folders; the originals are not changed. Running without `--apply` validates the
-inputs only.
+Use Python 3 with Pillow and the cwebp CLI. The default invocation validates a
+complete collection without changing the website. Add `--prepare` to cache
+encoded files under the source directory as languages finish. Add `--apply` to
+write the full set, manifest and 32 content files after validation.
 
 ```sh
-python3 scripts/import-store-screenshots.py \
-  --source-root /path/to/asc-1.0.9-multilingual/framed/APP_IPHONE_65 \
-  --zh-source /path/to/aso-1.0.9-20261103/screenshots/delivered/zh-Hans \
-  --apply
+python3 scripts/import-website-screenshots.py --source-root /path/to/raw
+python3 scripts/import-website-screenshots.py --source-root /path/to/raw --apply
+hugo --destination /tmp/iassets-web-global
+hugo --environment cn --destination /tmp/iassets-web-cn
 ```
 
-After importing, build both the global and mainland China configurations and
-check that every homepage image resolves to its own language's files. Review
-desktop/mobile and light/dark presentations before release.
+Use Hugo 0.147.1 as pinned in the CN workflow. Check both builds for language
+coverage and broken links. The browser selects the appropriate asset using
+`picture`. Manual theme selection and the stored preference take precedence
+over system appearance. Verify a fresh load, theme changes and reloads, carousel
+navigation, the three feature screens, and the deferred download images.
 
-Use the release toolchain, Hugo **0.147.1**, pinned in
-`.github/workflows/build-cn.yml`. Newer Hugo versions such as 0.169 remove the
-site's existing `module.mounts.lang` setting; migrating that configuration is a
-separate change. Pillow is only needed for this optional import tool, not for
-building or serving the website.
+The input screen is 1206 × 2622 pixels. The importer emits a bare 804 × 1748
+WebP with a content hash in the URL. Pebble's optional
+`assets.screenshotFrame = "phone"` renders an SVG shell at display size,
+with a separate rounded screen mask. This keeps the device edge independent
+of the capture background and avoids cutting a white matte out of a raster
+image. Do not add a second frame to the inputs.

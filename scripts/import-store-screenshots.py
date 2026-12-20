@@ -83,7 +83,7 @@ def update_content(text, assets):
             if len(re.findall(r'^src = ".*"$', block, re.M)) != 1:
                 raise ValueError(f"Expected one src in {section}")
             block = re.sub(r'^src = ".*"$', f'src = "{asset["src"]}"', block, flags=re.M)
-            block = re.sub(r"^(width|height) = .*\n", "", block, flags=re.M)
+            block = re.sub(r"^(srcDark|width|height) = .*\n", "", block, flags=re.M)
             return re.sub(r'^(src = ".*")$', r'\1\nwidth = 768\nheight = 1567', block, flags=re.M)
 
         text = pattern.sub(rewrite, text)

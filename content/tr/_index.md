@@ -10,33 +10,38 @@ title = "Varlıklarınız, tek bir net görünümde."
 description = "Hesapları, yatırımları ve borçları tek görünümde toplayın. Değişiklikleri kaydedin, mali durumunuz hakkında yapay zekâya sorun ve ailenizle paylaşılan defterleri yönetin."
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/tr/home.14e0196ab5be.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/tr/home.light.ceaf371d5c51.webp"
+srcDark = "/assets/screenshots/1.1.1/tr/home.dark.b273ad26e1d1.webp"
+width = 804
+height = 1748
 alt = "iAssets APP ekran görüntüsü 1"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/tr/markets.8364b492c40f.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/tr/markets.light.8768fcbc15df.webp"
+srcDark = "/assets/screenshots/1.1.1/tr/markets.dark.2608475010aa.webp"
+width = 804
+height = 1748
 alt = "iAssets APP ekran görüntüsü 2"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/tr/assets.25a514474fae.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/tr/assets.light.41dd1d020873.webp"
+srcDark = "/assets/screenshots/1.1.1/tr/assets.dark.08dfa4f7ed55.webp"
+width = 804
+height = 1748
 alt = "iAssets APP ekran görüntüsü 3"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/tr/ai.2a209d534c75.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/tr/ai.light.ce6fc0699a56.webp"
+srcDark = "/assets/screenshots/1.1.1/tr/ai.dark.94f6935832db.webp"
+width = 804
+height = 1748
 alt = "iAssets APP ekran görüntüsü 4"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/tr/family.cfecd28acede.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/tr/family.light.bb29f0abb5c8.webp"
+srcDark = "/assets/screenshots/1.1.1/tr/family.dark.d326f88e0680.webp"
+width = 804
+height = 1748
 alt = "iAssets APP ekran görüntüsü 5"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "Hesap bulmak, büyük değişiklikleri incelemek veya mali durumu
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/tr/insights.7c13b36c6f7c.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/tr/insights.light.50ab3de2edd1.webp"
+srcDark = "/assets/screenshots/1.1.1/tr/insights.dark.43ca69c65800.webp"
+width = 804
+height = 1748
 alt = "iAssets özellik vitrini ana ekran görüntüsü"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/tr/history.633abd5e1c96.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/tr/history.light.264d2f82f31a.webp"
+srcDark = "/assets/screenshots/1.1.1/tr/history.dark.87f1408c1bbc.webp"
+width = 804
+height = 1748
 alt = "iAssets özellik vitrini ikinci ekran görüntüsü"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/tr/family.cfecd28acede.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/tr/family.light.bb29f0abb5c8.webp"
+srcDark = "/assets/screenshots/1.1.1/tr/family.dark.d326f88e0680.webp"
+width = 804
+height = 1748
 alt = "iAssets özellik vitrini destekleyici ekran görüntüsü"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/tr/home.14e0196ab5be.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/tr/home.light.ceaf371d5c51.webp"
+srcDark = "/assets/screenshots/1.1.1/tr/home.dark.b273ad26e1d1.webp"
+width = 804
+height = 1748
 alt = "iAssets indirme arka planı 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/tr/assets.25a514474fae.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/tr/assets.light.41dd1d020873.webp"
+srcDark = "/assets/screenshots/1.1.1/tr/assets.dark.08dfa4f7ed55.webp"
+width = 804
+height = 1748
 alt = "iAssets indirme arka planı 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/tr/markets.8364b492c40f.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/tr/markets.light.8768fcbc15df.webp"
+srcDark = "/assets/screenshots/1.1.1/tr/markets.dark.2608475010aa.webp"
+width = 804
+height = 1748
 alt = "iAssets indirme arka planı 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/tr/ai.2a209d534c75.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/tr/ai.light.ce6fc0699a56.webp"
+srcDark = "/assets/screenshots/1.1.1/tr/ai.dark.94f6935832db.webp"
+width = 804
+height = 1748
 alt = "iAssets indirme arka planı 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/tr/family.cfecd28acede.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/tr/family.light.bb29f0abb5c8.webp"
+srcDark = "/assets/screenshots/1.1.1/tr/family.dark.d326f88e0680.webp"
+width = 804
+height = 1748
 alt = "iAssets indirme arka planı 5"
 
 [home.reviews]

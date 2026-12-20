@@ -10,33 +10,38 @@ title = "Je bezittingen, in één duidelijk overzicht."
 description = "Breng rekeningen, beleggingen en schulden samen in één overzicht. Leg wijzigingen vast, vraag AI naar je financiën en beheer gedeelde boeken met je gezin."
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/nl/home.439c227c57ea.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nl/home.light.d9d816204ab0.webp"
+srcDark = "/assets/screenshots/1.1.1/nl/home.dark.8825462fa8a8.webp"
+width = 804
+height = 1748
 alt = "Schermafbeelding 1 van de iAssets APP"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/nl/markets.b801aae91940.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nl/markets.light.bd72c7dfdd04.webp"
+srcDark = "/assets/screenshots/1.1.1/nl/markets.dark.3631d00ea2f8.webp"
+width = 804
+height = 1748
 alt = "Schermafbeelding 2 van de iAssets APP"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/nl/assets.931187214620.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nl/assets.light.881b9709d273.webp"
+srcDark = "/assets/screenshots/1.1.1/nl/assets.dark.076abf9d7001.webp"
+width = 804
+height = 1748
 alt = "Schermafbeelding 3 van de iAssets APP"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/nl/ai.6d7b6795609e.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nl/ai.light.267e153692a3.webp"
+srcDark = "/assets/screenshots/1.1.1/nl/ai.dark.8fec0d652815.webp"
+width = 804
+height = 1748
 alt = "Schermafbeelding 4 van de iAssets APP"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/nl/family.ea9b56bdc688.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nl/family.light.3182c605991b.webp"
+srcDark = "/assets/screenshots/1.1.1/nl/family.dark.76de6cc5c167.webp"
+width = 804
+height = 1748
 alt = "Schermafbeelding 5 van de iAssets APP"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "Vraag via tekst of spraak om rekeningen te vinden, grote wijzigin
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/nl/insights.8fe06b5e1a6a.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nl/insights.light.f97e9fb6abcc.webp"
+srcDark = "/assets/screenshots/1.1.1/nl/insights.dark.f441bf28869a.webp"
+width = 804
+height = 1748
 alt = "Hoofdschermafbeelding van de iAssets-functievitrine"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/nl/history.086ba25fadf0.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nl/history.light.e232d53d66bf.webp"
+srcDark = "/assets/screenshots/1.1.1/nl/history.dark.f4fce1695af0.webp"
+width = 804
+height = 1748
 alt = "Tweede schermafbeelding van de iAssets-functievitrine"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/nl/family.ea9b56bdc688.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nl/family.light.3182c605991b.webp"
+srcDark = "/assets/screenshots/1.1.1/nl/family.dark.76de6cc5c167.webp"
+width = 804
+height = 1748
 alt = "Ondersteunende schermafbeelding van de iAssets-functievitrine"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/nl/home.439c227c57ea.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nl/home.light.d9d816204ab0.webp"
+srcDark = "/assets/screenshots/1.1.1/nl/home.dark.8825462fa8a8.webp"
+width = 804
+height = 1748
 alt = "iAssets-downloadachtergrond 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/nl/assets.931187214620.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nl/assets.light.881b9709d273.webp"
+srcDark = "/assets/screenshots/1.1.1/nl/assets.dark.076abf9d7001.webp"
+width = 804
+height = 1748
 alt = "iAssets-downloadachtergrond 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/nl/markets.b801aae91940.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nl/markets.light.bd72c7dfdd04.webp"
+srcDark = "/assets/screenshots/1.1.1/nl/markets.dark.3631d00ea2f8.webp"
+width = 804
+height = 1748
 alt = "iAssets-downloadachtergrond 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/nl/ai.6d7b6795609e.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nl/ai.light.267e153692a3.webp"
+srcDark = "/assets/screenshots/1.1.1/nl/ai.dark.8fec0d652815.webp"
+width = 804
+height = 1748
 alt = "iAssets-downloadachtergrond 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/nl/family.ea9b56bdc688.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nl/family.light.3182c605991b.webp"
+srcDark = "/assets/screenshots/1.1.1/nl/family.dark.76de6cc5c167.webp"
+width = 804
+height = 1748
 alt = "iAssets-downloadachtergrond 5"
 
 [home.reviews]

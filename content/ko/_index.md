@@ -10,33 +10,38 @@ title = "나와 가족의 자산을 한눈에."
 description = "계좌, 투자, 부채를 한곳에서 확인하세요. 변동을 기록하고 AI에 질문하며 가족과 공유 장부를 관리할 수 있습니다."
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ko/home.652b18b19e2b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ko/home.light.8f08f9a3ec08.webp"
+srcDark = "/assets/screenshots/1.1.1/ko/home.dark.a82fc879c242.webp"
+width = 804
+height = 1748
 alt = "iAssets 앱 스크린샷 1"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ko/markets.e0dd00925cb4.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ko/markets.light.39cbf85aeb5b.webp"
+srcDark = "/assets/screenshots/1.1.1/ko/markets.dark.747819af9c6a.webp"
+width = 804
+height = 1748
 alt = "iAssets 앱 스크린샷 2"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ko/assets.879e9a34a6b5.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ko/assets.light.7b0ce1d3b01f.webp"
+srcDark = "/assets/screenshots/1.1.1/ko/assets.dark.1d7e13a7a170.webp"
+width = 804
+height = 1748
 alt = "iAssets 앱 스크린샷 3"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ko/ai.e7902fc901e5.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ko/ai.light.8e14d8188f0d.webp"
+srcDark = "/assets/screenshots/1.1.1/ko/ai.dark.9e88f89e958d.webp"
+width = 804
+height = 1748
 alt = "iAssets 앱 스크린샷 4"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ko/family.3773731274f1.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ko/family.light.ed818f0942f5.webp"
+srcDark = "/assets/screenshots/1.1.1/ko/family.dark.8c024108f3af.webp"
+width = 804
+height = 1748
 alt = "iAssets 앱 스크린샷 5"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "텍스트나 음성으로 계좌 검색, 큰 변동 확인, 자�
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/ko/insights.0d9b5ead3e91.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ko/insights.light.a834e67d6e91.webp"
+srcDark = "/assets/screenshots/1.1.1/ko/insights.dark.1897aa654ae0.webp"
+width = 804
+height = 1748
 alt = "iAssets 기능 쇼케이스 메인"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/ko/history.3fb4519433fc.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ko/history.light.0d0c9f84b00f.webp"
+srcDark = "/assets/screenshots/1.1.1/ko/history.dark.d62e3bf2223f.webp"
+width = 804
+height = 1748
 alt = "iAssets 기능 쇼케이스 보조"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/ko/family.3773731274f1.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ko/family.light.ed818f0942f5.webp"
+srcDark = "/assets/screenshots/1.1.1/ko/family.dark.8c024108f3af.webp"
+width = 804
+height = 1748
 alt = "iAssets 기능 쇼케이스 지원"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ko/home.652b18b19e2b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ko/home.light.8f08f9a3ec08.webp"
+srcDark = "/assets/screenshots/1.1.1/ko/home.dark.a82fc879c242.webp"
+width = 804
+height = 1748
 alt = "iAssets 다운로드 배경 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ko/assets.879e9a34a6b5.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ko/assets.light.7b0ce1d3b01f.webp"
+srcDark = "/assets/screenshots/1.1.1/ko/assets.dark.1d7e13a7a170.webp"
+width = 804
+height = 1748
 alt = "iAssets 다운로드 배경 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ko/markets.e0dd00925cb4.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ko/markets.light.39cbf85aeb5b.webp"
+srcDark = "/assets/screenshots/1.1.1/ko/markets.dark.747819af9c6a.webp"
+width = 804
+height = 1748
 alt = "iAssets 다운로드 배경 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ko/ai.e7902fc901e5.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ko/ai.light.8e14d8188f0d.webp"
+srcDark = "/assets/screenshots/1.1.1/ko/ai.dark.9e88f89e958d.webp"
+width = 804
+height = 1748
 alt = "iAssets 다운로드 배경 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ko/family.3773731274f1.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ko/family.light.ed818f0942f5.webp"
+srcDark = "/assets/screenshots/1.1.1/ko/family.dark.8c024108f3af.webp"
+width = 804
+height = 1748
 alt = "iAssets 다운로드 배경 5"
 
 [home.reviews]

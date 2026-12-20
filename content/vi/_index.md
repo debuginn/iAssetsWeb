@@ -10,33 +10,38 @@ title = "Tài sản của bạn, trong một góc nhìn rõ ràng."
 description = "Đưa tài khoản, khoản đầu tư và nợ phải trả vào một góc nhìn. Ghi lại thay đổi, hỏi AI về tài chính và quản lý sổ chung với gia đình."
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/vi/home.e565bcfdc710.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/vi/home.light.2aab315f71d8.webp"
+srcDark = "/assets/screenshots/1.1.1/vi/home.dark.80570ecdc57a.webp"
+width = 804
+height = 1748
 alt = "Ảnh chụp màn hình 1 của APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/vi/markets.4ca02df90f92.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/vi/markets.light.e9cbc7268ffe.webp"
+srcDark = "/assets/screenshots/1.1.1/vi/markets.dark.490978cec452.webp"
+width = 804
+height = 1748
 alt = "Ảnh chụp màn hình 2 của APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/vi/assets.ec1f00ebb93a.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/vi/assets.light.2f2d8b25c690.webp"
+srcDark = "/assets/screenshots/1.1.1/vi/assets.dark.43b81e7eceb4.webp"
+width = 804
+height = 1748
 alt = "Ảnh chụp màn hình 3 của APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/vi/ai.d75d6e993319.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/vi/ai.light.c68586751301.webp"
+srcDark = "/assets/screenshots/1.1.1/vi/ai.dark.78d7fee7352a.webp"
+width = 804
+height = 1748
 alt = "Ảnh chụp màn hình 4 của APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/vi/family.8152217ef105.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/vi/family.light.8c5418ce00ab.webp"
+srcDark = "/assets/screenshots/1.1.1/vi/family.dark.ec2838059477.webp"
+width = 804
+height = 1748
 alt = "Ảnh chụp màn hình 5 của APP iAssets"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "Hỏi bằng chữ hoặc giọng nói để tìm tài khoản, x
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/vi/insights.df62afcf3d9c.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/vi/insights.light.a3ad82470400.webp"
+srcDark = "/assets/screenshots/1.1.1/vi/insights.dark.45dee04d79bc.webp"
+width = 804
+height = 1748
 alt = "Ảnh chính của khu trưng bày tính năng iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/vi/history.2a8b5ae3fdc6.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/vi/history.light.cf2b173f5dd0.webp"
+srcDark = "/assets/screenshots/1.1.1/vi/history.dark.e14cbc7befb6.webp"
+width = 804
+height = 1748
 alt = "Ảnh phụ của khu trưng bày tính năng iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/vi/family.8152217ef105.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/vi/family.light.8c5418ce00ab.webp"
+srcDark = "/assets/screenshots/1.1.1/vi/family.dark.ec2838059477.webp"
+width = 804
+height = 1748
 alt = "Ảnh hỗ trợ của khu trưng bày tính năng iAssets"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/vi/home.e565bcfdc710.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/vi/home.light.2aab315f71d8.webp"
+srcDark = "/assets/screenshots/1.1.1/vi/home.dark.80570ecdc57a.webp"
+width = 804
+height = 1748
 alt = "Nền tải xuống iAssets 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/vi/assets.ec1f00ebb93a.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/vi/assets.light.2f2d8b25c690.webp"
+srcDark = "/assets/screenshots/1.1.1/vi/assets.dark.43b81e7eceb4.webp"
+width = 804
+height = 1748
 alt = "Nền tải xuống iAssets 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/vi/markets.4ca02df90f92.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/vi/markets.light.e9cbc7268ffe.webp"
+srcDark = "/assets/screenshots/1.1.1/vi/markets.dark.490978cec452.webp"
+width = 804
+height = 1748
 alt = "Nền tải xuống iAssets 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/vi/ai.d75d6e993319.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/vi/ai.light.c68586751301.webp"
+srcDark = "/assets/screenshots/1.1.1/vi/ai.dark.78d7fee7352a.webp"
+width = 804
+height = 1748
 alt = "Nền tải xuống iAssets 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/vi/family.8152217ef105.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/vi/family.light.8c5418ce00ab.webp"
+srcDark = "/assets/screenshots/1.1.1/vi/family.dark.ec2838059477.webp"
+width = 804
+height = 1748
 alt = "Nền tải xuống iAssets 5"
 
 [home.reviews]

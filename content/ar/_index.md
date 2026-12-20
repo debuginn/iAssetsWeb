@@ -10,33 +10,38 @@ title = "أصولك في عرض واحد واضح."
 description = "اجمع الحسابات والاستثمارات والالتزامات في عرض واحد. سجّل التغييرات، واسأل الذكاء الاصطناعي عن أموالك، وأدر الدفاتر المشتركة مع عائلتك."
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ar/home.66b82af3850b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ar/home.light.89b9b07cc752.webp"
+srcDark = "/assets/screenshots/1.1.1/ar/home.dark.3720768db00a.webp"
+width = 804
+height = 1748
 alt = "لقطة شاشة 1 لتطبيق iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ar/markets.03ef649faaf1.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ar/markets.light.83059af88ce4.webp"
+srcDark = "/assets/screenshots/1.1.1/ar/markets.dark.3a129ebb1727.webp"
+width = 804
+height = 1748
 alt = "لقطة شاشة 2 لتطبيق iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ar/assets.240b774dbf4a.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ar/assets.light.adab98fc4de6.webp"
+srcDark = "/assets/screenshots/1.1.1/ar/assets.dark.280777cde7e5.webp"
+width = 804
+height = 1748
 alt = "لقطة شاشة 3 لتطبيق iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ar/ai.69fc50beeee1.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ar/ai.light.a0110e5d8b01.webp"
+srcDark = "/assets/screenshots/1.1.1/ar/ai.dark.db880c79dd08.webp"
+width = 804
+height = 1748
 alt = "لقطة شاشة 4 لتطبيق iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ar/family.9541eb73223e.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ar/family.light.99de218ee532.webp"
+srcDark = "/assets/screenshots/1.1.1/ar/family.dark.e7cf0b514aef.webp"
+width = 804
+height = 1748
 alt = "لقطة شاشة 5 لتطبيق iAssets"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "اسأل بالنص أو الصوت للعثور على الحس�
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/ar/insights.2a35a7b1bec3.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ar/insights.light.b33b629cdf4f.webp"
+srcDark = "/assets/screenshots/1.1.1/ar/insights.dark.f00178bdad10.webp"
+width = 804
+height = 1748
 alt = "لقطة العرض الرئيسية لميزات iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/ar/history.15a6922e5e85.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ar/history.light.460e41292c5d.webp"
+srcDark = "/assets/screenshots/1.1.1/ar/history.dark.991828adeb5f.webp"
+width = 804
+height = 1748
 alt = "لقطة العرض الثانوية لميزات iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/ar/family.9541eb73223e.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ar/family.light.99de218ee532.webp"
+srcDark = "/assets/screenshots/1.1.1/ar/family.dark.e7cf0b514aef.webp"
+width = 804
+height = 1748
 alt = "لقطة العرض المساندة لميزات iAssets"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ar/home.66b82af3850b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ar/home.light.89b9b07cc752.webp"
+srcDark = "/assets/screenshots/1.1.1/ar/home.dark.3720768db00a.webp"
+width = 804
+height = 1748
 alt = "خلفية تنزيل iAssets 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ar/assets.240b774dbf4a.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ar/assets.light.adab98fc4de6.webp"
+srcDark = "/assets/screenshots/1.1.1/ar/assets.dark.280777cde7e5.webp"
+width = 804
+height = 1748
 alt = "خلفية تنزيل iAssets 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ar/markets.03ef649faaf1.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ar/markets.light.83059af88ce4.webp"
+srcDark = "/assets/screenshots/1.1.1/ar/markets.dark.3a129ebb1727.webp"
+width = 804
+height = 1748
 alt = "خلفية تنزيل iAssets 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ar/ai.69fc50beeee1.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ar/ai.light.a0110e5d8b01.webp"
+srcDark = "/assets/screenshots/1.1.1/ar/ai.dark.db880c79dd08.webp"
+width = 804
+height = 1748
 alt = "خلفية تنزيل iAssets 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ar/family.9541eb73223e.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ar/family.light.99de218ee532.webp"
+srcDark = "/assets/screenshots/1.1.1/ar/family.dark.e7cf0b514aef.webp"
+width = 804
+height = 1748
 alt = "خلفية تنزيل iAssets 5"
 
 [home.reviews]

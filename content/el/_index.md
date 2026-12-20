@@ -10,33 +10,38 @@ title = "Τα περιουσιακά σας στοιχεία, σε μία καθ
 description = "Συγκεντρώστε λογαριασμούς, επενδύσεις και υποχρεώσεις σε μία προβολή. Καταγράψτε τις αλλαγές, ρωτήστε την ΤΝ για τα οικονομικά σας και διαχειριστείτε κοινά βιβλία με την οικογένεια."
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/el/home.0caa1ca25b87.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/el/home.light.6ee0e1991776.webp"
+srcDark = "/assets/screenshots/1.1.1/el/home.dark.23b49df31c78.webp"
+width = 804
+height = 1748
 alt = "Στιγμιότυπο 1 της εφαρμογής iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/el/markets.b421bb40b1f6.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/el/markets.light.239d495d0c0b.webp"
+srcDark = "/assets/screenshots/1.1.1/el/markets.dark.09db835c1ec1.webp"
+width = 804
+height = 1748
 alt = "Στιγμιότυπο 2 της εφαρμογής iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/el/assets.c59f53335e18.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/el/assets.light.f6a2a6bf3919.webp"
+srcDark = "/assets/screenshots/1.1.1/el/assets.dark.3dd497303e59.webp"
+width = 804
+height = 1748
 alt = "Στιγμιότυπο 3 της εφαρμογής iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/el/ai.ef0b3cd89593.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/el/ai.light.421f27173bbb.webp"
+srcDark = "/assets/screenshots/1.1.1/el/ai.dark.5d08eaec049a.webp"
+width = 804
+height = 1748
 alt = "Στιγμιότυπο 4 της εφαρμογής iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/el/family.e8620dd0c757.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/el/family.light.9ebb3630aa6c.webp"
+srcDark = "/assets/screenshots/1.1.1/el/family.dark.ea3b3424255e.webp"
+width = 804
+height = 1748
 alt = "Στιγμιότυπο 5 της εφαρμογής iAssets"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "Ρωτήστε με κείμενο ή φωνή για να βρε
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/el/insights.e05e70303d85.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/el/insights.light.c0d1d32233a9.webp"
+srcDark = "/assets/screenshots/1.1.1/el/insights.dark.bfece19dd2b9.webp"
+width = 804
+height = 1748
 alt = "Κύριο στιγμιότυπο της βιτρίνας λειτουργιών iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/el/history.d9421b0281cc.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/el/history.light.86470eb6f72f.webp"
+srcDark = "/assets/screenshots/1.1.1/el/history.dark.4b2c265cdc6d.webp"
+width = 804
+height = 1748
 alt = "Δεύτερο στιγμιότυπο της βιτρίνας λειτουργιών iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/el/family.e8620dd0c757.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/el/family.light.9ebb3630aa6c.webp"
+srcDark = "/assets/screenshots/1.1.1/el/family.dark.ea3b3424255e.webp"
+width = 804
+height = 1748
 alt = "Υποστηρικτικό στιγμιότυπο της βιτρίνας λειτουργιών iAssets"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/el/home.0caa1ca25b87.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/el/home.light.6ee0e1991776.webp"
+srcDark = "/assets/screenshots/1.1.1/el/home.dark.23b49df31c78.webp"
+width = 804
+height = 1748
 alt = "Φόντο λήψης iAssets 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/el/assets.c59f53335e18.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/el/assets.light.f6a2a6bf3919.webp"
+srcDark = "/assets/screenshots/1.1.1/el/assets.dark.3dd497303e59.webp"
+width = 804
+height = 1748
 alt = "Φόντο λήψης iAssets 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/el/markets.b421bb40b1f6.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/el/markets.light.239d495d0c0b.webp"
+srcDark = "/assets/screenshots/1.1.1/el/markets.dark.09db835c1ec1.webp"
+width = 804
+height = 1748
 alt = "Φόντο λήψης iAssets 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/el/ai.ef0b3cd89593.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/el/ai.light.421f27173bbb.webp"
+srcDark = "/assets/screenshots/1.1.1/el/ai.dark.5d08eaec049a.webp"
+width = 804
+height = 1748
 alt = "Φόντο λήψης iAssets 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/el/family.e8620dd0c757.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/el/family.light.9ebb3630aa6c.webp"
+srcDark = "/assets/screenshots/1.1.1/el/family.dark.ea3b3424255e.webp"
+width = 804
+height = 1748
 alt = "Φόντο λήψης iAssets 5"
 
 [home.reviews]

@@ -10,33 +10,38 @@ title = "Seus ativos, em uma visão clara."
 description = "Reúna contas, investimentos e passivos em uma visão. Registre mudanças, pergunte à IA sobre suas finanças e gerencie livros compartilhados com a família."
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/pt-br/home.8983cca88dcb.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/pt-br/home.light.7b122590e5b7.webp"
+srcDark = "/assets/screenshots/1.1.1/pt-br/home.dark.9f2434c7b959.webp"
+width = 804
+height = 1748
 alt = "Captura 1 da APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/pt-br/markets.bc460e13d5be.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/pt-br/markets.light.c3aff0df12b2.webp"
+srcDark = "/assets/screenshots/1.1.1/pt-br/markets.dark.bbae17bc88fa.webp"
+width = 804
+height = 1748
 alt = "Captura 2 da APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/pt-br/assets.79c7116aff91.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/pt-br/assets.light.91f78ef81e9e.webp"
+srcDark = "/assets/screenshots/1.1.1/pt-br/assets.dark.9cf5035e61f9.webp"
+width = 804
+height = 1748
 alt = "Captura 3 da APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/pt-br/ai.6ba6b47fb51b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/pt-br/ai.light.f50654bc7320.webp"
+srcDark = "/assets/screenshots/1.1.1/pt-br/ai.dark.9cfad971e232.webp"
+width = 804
+height = 1748
 alt = "Captura 4 da APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/pt-br/family.43e291a338af.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/pt-br/family.light.c906cda397a1.webp"
+srcDark = "/assets/screenshots/1.1.1/pt-br/family.dark.de3873832675.webp"
+width = 804
+height = 1748
 alt = "Captura 5 da APP iAssets"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "Pergunte por texto ou voz para encontrar contas, revisar grandes 
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/pt-br/insights.b7e0bb52cbff.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/pt-br/insights.light.c72c763bb7eb.webp"
+srcDark = "/assets/screenshots/1.1.1/pt-br/insights.dark.991f8ffd3c0c.webp"
+width = 804
+height = 1748
 alt = "Captura principal da vitrine de recursos do iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/pt-br/history.8198b2bc6826.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/pt-br/history.light.12bc3f338ed7.webp"
+srcDark = "/assets/screenshots/1.1.1/pt-br/history.dark.8a6935819035.webp"
+width = 804
+height = 1748
 alt = "Captura secundária da vitrine de recursos do iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/pt-br/family.43e291a338af.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/pt-br/family.light.c906cda397a1.webp"
+srcDark = "/assets/screenshots/1.1.1/pt-br/family.dark.de3873832675.webp"
+width = 804
+height = 1748
 alt = "Captura de apoio da vitrine de recursos do iAssets"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/pt-br/home.8983cca88dcb.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/pt-br/home.light.7b122590e5b7.webp"
+srcDark = "/assets/screenshots/1.1.1/pt-br/home.dark.9f2434c7b959.webp"
+width = 804
+height = 1748
 alt = "Plano de fundo de baixar do iAssets 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/pt-br/assets.79c7116aff91.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/pt-br/assets.light.91f78ef81e9e.webp"
+srcDark = "/assets/screenshots/1.1.1/pt-br/assets.dark.9cf5035e61f9.webp"
+width = 804
+height = 1748
 alt = "Plano de fundo de baixar do iAssets 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/pt-br/markets.bc460e13d5be.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/pt-br/markets.light.c3aff0df12b2.webp"
+srcDark = "/assets/screenshots/1.1.1/pt-br/markets.dark.bbae17bc88fa.webp"
+width = 804
+height = 1748
 alt = "Plano de fundo de baixar do iAssets 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/pt-br/ai.6ba6b47fb51b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/pt-br/ai.light.f50654bc7320.webp"
+srcDark = "/assets/screenshots/1.1.1/pt-br/ai.dark.9cfad971e232.webp"
+width = 804
+height = 1748
 alt = "Plano de fundo de baixar do iAssets 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/pt-br/family.43e291a338af.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/pt-br/family.light.c906cda397a1.webp"
+srcDark = "/assets/screenshots/1.1.1/pt-br/family.dark.de3873832675.webp"
+width = 804
+height = 1748
 alt = "Plano de fundo de baixar do iAssets 5"
 
 [home.reviews]

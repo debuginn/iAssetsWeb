@@ -10,33 +10,38 @@ title = "Eiendelene dine, i én tydelig visning."
 description = "Samle kontoer, investeringer og gjeld i én visning. Registrer endringer, spør KI om økonomien din, og administrer delte bøker med familien."
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/nb/home.daa3de2e527b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nb/home.light.be49b789ab99.webp"
+srcDark = "/assets/screenshots/1.1.1/nb/home.dark.a42a644f2ad2.webp"
+width = 804
+height = 1748
 alt = "Skjermbilde 1 av iAssets APP"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/nb/markets.383b4c9ab52c.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nb/markets.light.2c3d7092ca2e.webp"
+srcDark = "/assets/screenshots/1.1.1/nb/markets.dark.3943266b7680.webp"
+width = 804
+height = 1748
 alt = "Skjermbilde 2 av iAssets APP"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/nb/assets.124b81e41a6b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nb/assets.light.3a0e2df3ce29.webp"
+srcDark = "/assets/screenshots/1.1.1/nb/assets.dark.9be8703ec58a.webp"
+width = 804
+height = 1748
 alt = "Skjermbilde 3 av iAssets APP"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/nb/ai.67ecb87ce898.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nb/ai.light.07c7d60d56f7.webp"
+srcDark = "/assets/screenshots/1.1.1/nb/ai.dark.1ecb18227d29.webp"
+width = 804
+height = 1748
 alt = "Skjermbilde 4 av iAssets APP"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/nb/family.1213e923a6a6.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nb/family.light.8b84151b44d9.webp"
+srcDark = "/assets/screenshots/1.1.1/nb/family.dark.5cd38ee84c33.webp"
+width = 804
+height = 1748
 alt = "Skjermbilde 5 av iAssets APP"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "Spør med tekst eller stemme for å finne kontoer, gjennomgå sto
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/nb/insights.aead6d6ecdf1.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nb/insights.light.355885132798.webp"
+srcDark = "/assets/screenshots/1.1.1/nb/insights.dark.7cce0b1134e7.webp"
+width = 804
+height = 1748
 alt = "Hovedskjermbilde av iAssets-funksjonsvisningen"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/nb/history.54a7a6d8b640.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nb/history.light.df928712d9f2.webp"
+srcDark = "/assets/screenshots/1.1.1/nb/history.dark.bb98cdcea3bc.webp"
+width = 804
+height = 1748
 alt = "Andre skjermbilde av iAssets-funksjonsvisningen"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/nb/family.1213e923a6a6.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nb/family.light.8b84151b44d9.webp"
+srcDark = "/assets/screenshots/1.1.1/nb/family.dark.5cd38ee84c33.webp"
+width = 804
+height = 1748
 alt = "Støttende skjermbilde av iAssets-funksjonsvisningen"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/nb/home.daa3de2e527b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nb/home.light.be49b789ab99.webp"
+srcDark = "/assets/screenshots/1.1.1/nb/home.dark.a42a644f2ad2.webp"
+width = 804
+height = 1748
 alt = "iAssets-nedlastingsbakgrunn 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/nb/assets.124b81e41a6b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nb/assets.light.3a0e2df3ce29.webp"
+srcDark = "/assets/screenshots/1.1.1/nb/assets.dark.9be8703ec58a.webp"
+width = 804
+height = 1748
 alt = "iAssets-nedlastingsbakgrunn 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/nb/markets.383b4c9ab52c.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nb/markets.light.2c3d7092ca2e.webp"
+srcDark = "/assets/screenshots/1.1.1/nb/markets.dark.3943266b7680.webp"
+width = 804
+height = 1748
 alt = "iAssets-nedlastingsbakgrunn 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/nb/ai.67ecb87ce898.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nb/ai.light.07c7d60d56f7.webp"
+srcDark = "/assets/screenshots/1.1.1/nb/ai.dark.1ecb18227d29.webp"
+width = 804
+height = 1748
 alt = "iAssets-nedlastingsbakgrunn 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/nb/family.1213e923a6a6.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/nb/family.light.8b84151b44d9.webp"
+srcDark = "/assets/screenshots/1.1.1/nb/family.dark.5cd38ee84c33.webp"
+width = 804
+height = 1748
 alt = "iAssets-nedlastingsbakgrunn 5"
 
 [home.reviews]

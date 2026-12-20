@@ -10,33 +10,38 @@ title = "Omaisuutesi yhdessä selkeässä näkymässä."
 description = "Tuo tilit, sijoitukset ja velat yhteen näkymään. Kirjaa muutokset, kysy tekoälyltä taloudestasi ja hallitse jaettuja kirjoja perheen kanssa."
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/fi/home.e680dc8dce66.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/fi/home.light.f3df2d3e16e0.webp"
+srcDark = "/assets/screenshots/1.1.1/fi/home.dark.aa0a9056a24b.webp"
+width = 804
+height = 1748
 alt = "iAssets APP -kuvakaappaus 1"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/fi/markets.30ccdc1b46a9.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/fi/markets.light.e42fb2a6ebfe.webp"
+srcDark = "/assets/screenshots/1.1.1/fi/markets.dark.15b7753c6e2b.webp"
+width = 804
+height = 1748
 alt = "iAssets APP -kuvakaappaus 2"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/fi/assets.3e0e5a04bf43.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/fi/assets.light.e086aa076675.webp"
+srcDark = "/assets/screenshots/1.1.1/fi/assets.dark.3de6e1bf16a1.webp"
+width = 804
+height = 1748
 alt = "iAssets APP -kuvakaappaus 3"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/fi/ai.eef653853ccd.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/fi/ai.light.ed98257655b4.webp"
+srcDark = "/assets/screenshots/1.1.1/fi/ai.dark.57d2e7deea73.webp"
+width = 804
+height = 1748
 alt = "iAssets APP -kuvakaappaus 4"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/fi/family.4c3412092114.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/fi/family.light.95be9658b00c.webp"
+srcDark = "/assets/screenshots/1.1.1/fi/family.dark.8c7a734f23ea.webp"
+width = 804
+height = 1748
 alt = "iAssets APP -kuvakaappaus 5"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "Kysy tekstillä tai äänellä, jotta löydät tilejä, tarkastel
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/fi/insights.94bad57a4375.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/fi/insights.light.2d90744b31f3.webp"
+srcDark = "/assets/screenshots/1.1.1/fi/insights.dark.cc485b65a776.webp"
+width = 804
+height = 1748
 alt = "iAssets-ominaisuusvitriinin pääkuvakaappaus"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/fi/history.009b87379cea.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/fi/history.light.e695ffed470a.webp"
+srcDark = "/assets/screenshots/1.1.1/fi/history.dark.b92f5ece29b6.webp"
+width = 804
+height = 1748
 alt = "iAssets-ominaisuusvitriinin toinen kuvakaappaus"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/fi/family.4c3412092114.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/fi/family.light.95be9658b00c.webp"
+srcDark = "/assets/screenshots/1.1.1/fi/family.dark.8c7a734f23ea.webp"
+width = 804
+height = 1748
 alt = "iAssets-ominaisuusvitriinin tukikuvakaappaus"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/fi/home.e680dc8dce66.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/fi/home.light.f3df2d3e16e0.webp"
+srcDark = "/assets/screenshots/1.1.1/fi/home.dark.aa0a9056a24b.webp"
+width = 804
+height = 1748
 alt = "iAssets-lataustausta 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/fi/assets.3e0e5a04bf43.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/fi/assets.light.e086aa076675.webp"
+srcDark = "/assets/screenshots/1.1.1/fi/assets.dark.3de6e1bf16a1.webp"
+width = 804
+height = 1748
 alt = "iAssets-lataustausta 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/fi/markets.30ccdc1b46a9.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/fi/markets.light.e42fb2a6ebfe.webp"
+srcDark = "/assets/screenshots/1.1.1/fi/markets.dark.15b7753c6e2b.webp"
+width = 804
+height = 1748
 alt = "iAssets-lataustausta 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/fi/ai.eef653853ccd.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/fi/ai.light.ed98257655b4.webp"
+srcDark = "/assets/screenshots/1.1.1/fi/ai.dark.57d2e7deea73.webp"
+width = 804
+height = 1748
 alt = "iAssets-lataustausta 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/fi/family.4c3412092114.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/fi/family.light.95be9658b00c.webp"
+srcDark = "/assets/screenshots/1.1.1/fi/family.dark.8c7a734f23ea.webp"
+width = 804
+height = 1748
 alt = "iAssets-lataustausta 5"
 
 [home.reviews]

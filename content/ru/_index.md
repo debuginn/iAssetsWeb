@@ -10,33 +10,38 @@ title = "Ваши активы в одном понятном виде."
 description = "Соберите счета, инвестиции и обязательства в одном виде. Записывайте изменения, спрашивайте ИИ о финансах и ведите общие книги с семьёй."
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ru/home.3e7785ac4da4.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ru/home.light.242ed2556b2c.webp"
+srcDark = "/assets/screenshots/1.1.1/ru/home.dark.0a3bff1a518f.webp"
+width = 804
+height = 1748
 alt = "Снимок экрана приложения iAssets 1"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ru/markets.d9ee2f4f6f20.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ru/markets.light.42cd79015c85.webp"
+srcDark = "/assets/screenshots/1.1.1/ru/markets.dark.b38633604d1c.webp"
+width = 804
+height = 1748
 alt = "Снимок экрана приложения iAssets 2"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ru/assets.a57b901928f6.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ru/assets.light.5a0571f80634.webp"
+srcDark = "/assets/screenshots/1.1.1/ru/assets.dark.eaafbe7f383e.webp"
+width = 804
+height = 1748
 alt = "Снимок экрана приложения iAssets 3"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ru/ai.49ae0005e7f0.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ru/ai.light.e1a4b252e0e6.webp"
+srcDark = "/assets/screenshots/1.1.1/ru/ai.dark.6c68127891ef.webp"
+width = 804
+height = 1748
 alt = "Снимок экрана приложения iAssets 4"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ru/family.9aded7d9bebb.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ru/family.light.f24f5dfbc64d.webp"
+srcDark = "/assets/screenshots/1.1.1/ru/family.dark.639e11d2a585.webp"
+width = 804
+height = 1748
 alt = "Снимок экрана приложения iAssets 5"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "Спрашивайте текстом или голосом, чт
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/ru/insights.eb02d2a6d28b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ru/insights.light.f182867ad92c.webp"
+srcDark = "/assets/screenshots/1.1.1/ru/insights.dark.53954462b204.webp"
+width = 804
+height = 1748
 alt = "Главный снимок витрины возможностей iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/ru/history.b6947d810cc4.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ru/history.light.1bda5ebe63ba.webp"
+srcDark = "/assets/screenshots/1.1.1/ru/history.dark.fad1a46f7fde.webp"
+width = 804
+height = 1748
 alt = "Второй снимок витрины возможностей iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/ru/family.9aded7d9bebb.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ru/family.light.f24f5dfbc64d.webp"
+srcDark = "/assets/screenshots/1.1.1/ru/family.dark.639e11d2a585.webp"
+width = 804
+height = 1748
 alt = "Дополнительный снимок витрины возможностей iAssets"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ru/home.3e7785ac4da4.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ru/home.light.242ed2556b2c.webp"
+srcDark = "/assets/screenshots/1.1.1/ru/home.dark.0a3bff1a518f.webp"
+width = 804
+height = 1748
 alt = "Фон загрузки iAssets 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ru/assets.a57b901928f6.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ru/assets.light.5a0571f80634.webp"
+srcDark = "/assets/screenshots/1.1.1/ru/assets.dark.eaafbe7f383e.webp"
+width = 804
+height = 1748
 alt = "Фон загрузки iAssets 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ru/markets.d9ee2f4f6f20.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ru/markets.light.42cd79015c85.webp"
+srcDark = "/assets/screenshots/1.1.1/ru/markets.dark.b38633604d1c.webp"
+width = 804
+height = 1748
 alt = "Фон загрузки iAssets 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ru/ai.49ae0005e7f0.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ru/ai.light.e1a4b252e0e6.webp"
+srcDark = "/assets/screenshots/1.1.1/ru/ai.dark.6c68127891ef.webp"
+width = 804
+height = 1748
 alt = "Фон загрузки iAssets 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ru/family.9aded7d9bebb.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ru/family.light.f24f5dfbc64d.webp"
+srcDark = "/assets/screenshots/1.1.1/ru/family.dark.639e11d2a585.webp"
+width = 804
+height = 1748
 alt = "Фон загрузки iAssets 5"
 
 [home.reviews]

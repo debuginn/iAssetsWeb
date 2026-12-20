@@ -10,33 +10,38 @@ title = "看清资产，与家人一起管理。"
 description = "把账户、投资与负债放在同一张资产全景里。记录每次变动，用 AI 梳理资产变化，与家人共同维护账本。"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/zh/home.0a7ca589a7af.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh/home.light.a676a42a31c5.webp"
+srcDark = "/assets/screenshots/1.1.1/zh/home.dark.85371ce854de.webp"
+width = 804
+height = 1748
 alt = "知盈 应用截图 1"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/zh/markets.904963df3477.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh/markets.light.f01dfef2b79f.webp"
+srcDark = "/assets/screenshots/1.1.1/zh/markets.dark.a18002e0afd8.webp"
+width = 804
+height = 1748
 alt = "知盈 应用截图 2"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/zh/assets.9d77e68d27cb.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh/assets.light.4a0e2cc0576a.webp"
+srcDark = "/assets/screenshots/1.1.1/zh/assets.dark.cb2bf8a47701.webp"
+width = 804
+height = 1748
 alt = "知盈 应用截图 3"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/zh/ai.80226db873ef.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh/ai.light.65d18b59d853.webp"
+srcDark = "/assets/screenshots/1.1.1/zh/ai.dark.975e38cd1495.webp"
+width = 804
+height = 1748
 alt = "知盈 应用截图 4"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/zh/family.516f6eec9d4b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh/family.light.d23550826797.webp"
+srcDark = "/assets/screenshots/1.1.1/zh/family.dark.d5dd4ba05e82.webp"
+width = 804
+height = 1748
 alt = "知盈 应用截图 5"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "用文字或语音查账户、找大额变更、总结资产变�
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/zh/insights.32a186b927f9.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh/insights.light.3666d1dd6d13.webp"
+srcDark = "/assets/screenshots/1.1.1/zh/insights.dark.640e84ca9e40.webp"
+width = 804
+height = 1748
 alt = "知盈 功能展示主截图"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/zh/history.09c89b6ad507.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh/history.light.bfd82340f15f.webp"
+srcDark = "/assets/screenshots/1.1.1/zh/history.dark.893279e94ae1.webp"
+width = 804
+height = 1748
 alt = "知盈 功能展示辅助截图"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/zh/family.516f6eec9d4b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh/family.light.d23550826797.webp"
+srcDark = "/assets/screenshots/1.1.1/zh/family.dark.d5dd4ba05e82.webp"
+width = 804
+height = 1748
 alt = "知盈 家庭账本共享截图"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/zh/home.0a7ca589a7af.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh/home.light.a676a42a31c5.webp"
+srcDark = "/assets/screenshots/1.1.1/zh/home.dark.85371ce854de.webp"
+width = 804
+height = 1748
 alt = "知盈 下载背景 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/zh/assets.9d77e68d27cb.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh/assets.light.4a0e2cc0576a.webp"
+srcDark = "/assets/screenshots/1.1.1/zh/assets.dark.cb2bf8a47701.webp"
+width = 804
+height = 1748
 alt = "知盈 下载背景 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/zh/markets.904963df3477.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh/markets.light.f01dfef2b79f.webp"
+srcDark = "/assets/screenshots/1.1.1/zh/markets.dark.a18002e0afd8.webp"
+width = 804
+height = 1748
 alt = "知盈 下载背景 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/zh/ai.80226db873ef.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh/ai.light.65d18b59d853.webp"
+srcDark = "/assets/screenshots/1.1.1/zh/ai.dark.975e38cd1495.webp"
+width = 804
+height = 1748
 alt = "知盈 下载背景 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/zh/family.516f6eec9d4b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh/family.light.d23550826797.webp"
+srcDark = "/assets/screenshots/1.1.1/zh/family.dark.d5dd4ba05e82.webp"
+width = 804
+height = 1748
 alt = "知盈 下载背景 5"
 
 [home.activities]

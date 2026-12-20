@@ -10,33 +10,38 @@ title = "Aset anda, dalam satu paparan yang jelas."
 description = "Satukan akaun, pelaburan dan liabiliti dalam satu paparan. Rekod perubahan, tanya AI tentang kewangan anda, dan urus buku kongsi bersama keluarga."
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ms/home.42084cb9a441.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ms/home.light.afb218b257db.webp"
+srcDark = "/assets/screenshots/1.1.1/ms/home.dark.b9bb22c0597a.webp"
+width = 804
+height = 1748
 alt = "Tangkapan skrin 1 APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ms/markets.4622a91a8ecd.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ms/markets.light.dc8d5ec054cd.webp"
+srcDark = "/assets/screenshots/1.1.1/ms/markets.dark.95dbfbfea4fc.webp"
+width = 804
+height = 1748
 alt = "Tangkapan skrin 2 APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ms/assets.9d7789b65550.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ms/assets.light.b558f942f022.webp"
+srcDark = "/assets/screenshots/1.1.1/ms/assets.dark.d3aa3f8d7e71.webp"
+width = 804
+height = 1748
 alt = "Tangkapan skrin 3 APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ms/ai.051a4ee060ef.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ms/ai.light.ae68910f7282.webp"
+srcDark = "/assets/screenshots/1.1.1/ms/ai.dark.657bc4a7b9ae.webp"
+width = 804
+height = 1748
 alt = "Tangkapan skrin 4 APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ms/family.0b18479406a6.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ms/family.light.b0a7f18c75ed.webp"
+srcDark = "/assets/screenshots/1.1.1/ms/family.dark.6800c619a59b.webp"
+width = 804
+height = 1748
 alt = "Tangkapan skrin 5 APP iAssets"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "Tanya melalui teks atau suara untuk mencari akaun, menyemak perub
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/ms/insights.e8fb4abbdb87.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ms/insights.light.a60b872b89e5.webp"
+srcDark = "/assets/screenshots/1.1.1/ms/insights.dark.c15da4561b02.webp"
+width = 804
+height = 1748
 alt = "Tangkapan utama pameran ciri iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/ms/history.79a561ac1e7f.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ms/history.light.71c742183e22.webp"
+srcDark = "/assets/screenshots/1.1.1/ms/history.dark.237b60a6dda9.webp"
+width = 804
+height = 1748
 alt = "Tangkapan kedua pameran ciri iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/ms/family.0b18479406a6.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ms/family.light.b0a7f18c75ed.webp"
+srcDark = "/assets/screenshots/1.1.1/ms/family.dark.6800c619a59b.webp"
+width = 804
+height = 1748
 alt = "Tangkapan sokongan pameran ciri iAssets"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ms/home.42084cb9a441.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ms/home.light.afb218b257db.webp"
+srcDark = "/assets/screenshots/1.1.1/ms/home.dark.b9bb22c0597a.webp"
+width = 804
+height = 1748
 alt = "Latar muat turun iAssets 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ms/assets.9d7789b65550.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ms/assets.light.b558f942f022.webp"
+srcDark = "/assets/screenshots/1.1.1/ms/assets.dark.d3aa3f8d7e71.webp"
+width = 804
+height = 1748
 alt = "Latar muat turun iAssets 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ms/markets.4622a91a8ecd.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ms/markets.light.dc8d5ec054cd.webp"
+srcDark = "/assets/screenshots/1.1.1/ms/markets.dark.95dbfbfea4fc.webp"
+width = 804
+height = 1748
 alt = "Latar muat turun iAssets 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ms/ai.051a4ee060ef.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ms/ai.light.ae68910f7282.webp"
+srcDark = "/assets/screenshots/1.1.1/ms/ai.dark.657bc4a7b9ae.webp"
+width = 804
+height = 1748
 alt = "Latar muat turun iAssets 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ms/family.0b18479406a6.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ms/family.light.b0a7f18c75ed.webp"
+srcDark = "/assets/screenshots/1.1.1/ms/family.dark.6800c619a59b.webp"
+width = 804
+height = 1748
 alt = "Latar muat turun iAssets 5"
 
 [home.reviews]

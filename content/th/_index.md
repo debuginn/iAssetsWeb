@@ -10,33 +10,38 @@ title = "เห็นสินทรัพย์ได้ชัดเจนใ�
 description = "รวมบัญชี การลงทุน และหนี้สินไว้ในมุมมองเดียว บันทึกการเปลี่ยนแปลง ถาม AI เกี่ยวกับการเงิน และจัดการสมุดบัญชีที่แชร์กับครอบครัว"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/th/home.dfbcde7e83eb.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/th/home.light.9a589ab264c4.webp"
+srcDark = "/assets/screenshots/1.1.1/th/home.dark.095b6c0be96a.webp"
+width = 804
+height = 1748
 alt = "ภาพหน้าจอแอป iAssets 1"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/th/markets.0e58bf4b3a6c.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/th/markets.light.af7907a3ae4c.webp"
+srcDark = "/assets/screenshots/1.1.1/th/markets.dark.705156c4cc83.webp"
+width = 804
+height = 1748
 alt = "ภาพหน้าจอแอป iAssets 2"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/th/assets.b121d0d13dc7.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/th/assets.light.8efb7a59eafb.webp"
+srcDark = "/assets/screenshots/1.1.1/th/assets.dark.89a8884c4fc3.webp"
+width = 804
+height = 1748
 alt = "ภาพหน้าจอแอป iAssets 3"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/th/ai.952959775e5c.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/th/ai.light.40053f9b6f41.webp"
+srcDark = "/assets/screenshots/1.1.1/th/ai.dark.381efce64e85.webp"
+width = 804
+height = 1748
 alt = "ภาพหน้าจอแอป iAssets 4"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/th/family.6bf4f159d32f.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/th/family.light.664a712c384d.webp"
+srcDark = "/assets/screenshots/1.1.1/th/family.dark.37f9efe60e05.webp"
+width = 804
+height = 1748
 alt = "ภาพหน้าจอแอป iAssets 5"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "ถามด้วยข้อความหรือเสี�
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/th/insights.59385703f560.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/th/insights.light.463d005163a2.webp"
+srcDark = "/assets/screenshots/1.1.1/th/insights.dark.0911d76e5e9f.webp"
+width = 804
+height = 1748
 alt = "ภาพหลักของโชว์เคสคุณสมบัติ iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/th/history.69c254398cce.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/th/history.light.103fd172595b.webp"
+srcDark = "/assets/screenshots/1.1.1/th/history.dark.76a2f80aebff.webp"
+width = 804
+height = 1748
 alt = "ภาพรองของโชว์เคสคุณสมบัติ iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/th/family.6bf4f159d32f.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/th/family.light.664a712c384d.webp"
+srcDark = "/assets/screenshots/1.1.1/th/family.dark.37f9efe60e05.webp"
+width = 804
+height = 1748
 alt = "ภาพประกอบของโชว์เคสคุณสมบัติ iAssets"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/th/home.dfbcde7e83eb.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/th/home.light.9a589ab264c4.webp"
+srcDark = "/assets/screenshots/1.1.1/th/home.dark.095b6c0be96a.webp"
+width = 804
+height = 1748
 alt = "พื้นหลังดาวน์โหลด iAssets 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/th/assets.b121d0d13dc7.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/th/assets.light.8efb7a59eafb.webp"
+srcDark = "/assets/screenshots/1.1.1/th/assets.dark.89a8884c4fc3.webp"
+width = 804
+height = 1748
 alt = "พื้นหลังดาวน์โหลด iAssets 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/th/markets.0e58bf4b3a6c.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/th/markets.light.af7907a3ae4c.webp"
+srcDark = "/assets/screenshots/1.1.1/th/markets.dark.705156c4cc83.webp"
+width = 804
+height = 1748
 alt = "พื้นหลังดาวน์โหลด iAssets 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/th/ai.952959775e5c.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/th/ai.light.40053f9b6f41.webp"
+srcDark = "/assets/screenshots/1.1.1/th/ai.dark.381efce64e85.webp"
+width = 804
+height = 1748
 alt = "พื้นหลังดาวน์โหลด iAssets 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/th/family.6bf4f159d32f.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/th/family.light.664a712c384d.webp"
+srcDark = "/assets/screenshots/1.1.1/th/family.dark.37f9efe60e05.webp"
+width = 804
+height = 1748
 alt = "พื้นหลังดาวน์โหลด iAssets 5"
 
 [home.reviews]

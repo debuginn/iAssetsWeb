@@ -10,33 +10,38 @@ title = "看清資產，與家人一起管理。"
 description = "把帳戶、投資與負債放在同一張資產全景裡。記錄每次變動，用 AI 梳理資產變化，與家人共同維護帳本。"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/zh-hant/home.27b1d4cf4c58.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh-hant/home.light.0dd1d362c91a.webp"
+srcDark = "/assets/screenshots/1.1.1/zh-hant/home.dark.f2a8c3734ced.webp"
+width = 804
+height = 1748
 alt = "iAssets 應用截圖 1"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/zh-hant/markets.9ee3502a93d8.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh-hant/markets.light.789d5773db53.webp"
+srcDark = "/assets/screenshots/1.1.1/zh-hant/markets.dark.8da7978234ae.webp"
+width = 804
+height = 1748
 alt = "iAssets 應用截圖 2"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/zh-hant/assets.6f628d3a200c.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh-hant/assets.light.1b953a00a986.webp"
+srcDark = "/assets/screenshots/1.1.1/zh-hant/assets.dark.5d8308612fef.webp"
+width = 804
+height = 1748
 alt = "iAssets 應用截圖 3"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/zh-hant/ai.259dce9aaccb.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh-hant/ai.light.d6abc82c03d3.webp"
+srcDark = "/assets/screenshots/1.1.1/zh-hant/ai.dark.0e737f902d09.webp"
+width = 804
+height = 1748
 alt = "iAssets 應用截圖 4"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/zh-hant/family.2689a57ef66d.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh-hant/family.light.f47380f158ea.webp"
+srcDark = "/assets/screenshots/1.1.1/zh-hant/family.dark.e0c7434f183d.webp"
+width = 804
+height = 1748
 alt = "iAssets 應用截圖 5"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "用文字或語音查帳戶、找大額變更、總結資產變�
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/zh-hant/insights.1398ecaadbd5.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh-hant/insights.light.cfe49f8ab970.webp"
+srcDark = "/assets/screenshots/1.1.1/zh-hant/insights.dark.833e807266a5.webp"
+width = 804
+height = 1748
 alt = "iAssets 功能展示主截圖"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/zh-hant/history.021752ef5b54.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh-hant/history.light.d543407859b2.webp"
+srcDark = "/assets/screenshots/1.1.1/zh-hant/history.dark.795210e09fc7.webp"
+width = 804
+height = 1748
 alt = "iAssets 功能展示輔助截圖"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/zh-hant/family.2689a57ef66d.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh-hant/family.light.f47380f158ea.webp"
+srcDark = "/assets/screenshots/1.1.1/zh-hant/family.dark.e0c7434f183d.webp"
+width = 804
+height = 1748
 alt = "iAssets 功能展示補充截圖"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/zh-hant/home.27b1d4cf4c58.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh-hant/home.light.0dd1d362c91a.webp"
+srcDark = "/assets/screenshots/1.1.1/zh-hant/home.dark.f2a8c3734ced.webp"
+width = 804
+height = 1748
 alt = "iAssets 下載背景 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/zh-hant/assets.6f628d3a200c.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh-hant/assets.light.1b953a00a986.webp"
+srcDark = "/assets/screenshots/1.1.1/zh-hant/assets.dark.5d8308612fef.webp"
+width = 804
+height = 1748
 alt = "iAssets 下載背景 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/zh-hant/markets.9ee3502a93d8.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh-hant/markets.light.789d5773db53.webp"
+srcDark = "/assets/screenshots/1.1.1/zh-hant/markets.dark.8da7978234ae.webp"
+width = 804
+height = 1748
 alt = "iAssets 下載背景 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/zh-hant/ai.259dce9aaccb.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh-hant/ai.light.d6abc82c03d3.webp"
+srcDark = "/assets/screenshots/1.1.1/zh-hant/ai.dark.0e737f902d09.webp"
+width = 804
+height = 1748
 alt = "iAssets 下載背景 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/zh-hant/family.2689a57ef66d.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/zh-hant/family.light.f47380f158ea.webp"
+srcDark = "/assets/screenshots/1.1.1/zh-hant/family.dark.e0c7434f183d.webp"
+width = 804
+height = 1748
 alt = "iAssets 下載背景 5"
 
 [home.reviews]

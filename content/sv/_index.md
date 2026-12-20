@@ -10,33 +10,38 @@ title = "Dina tillgångar, i en tydlig vy."
 description = "Samla konton, investeringar och skulder i en vy. Registrera ändringar, fråga AI om din ekonomi och hantera delade böcker med familjen."
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/sv/home.a0cd853372ce.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/sv/home.light.92b6127280b4.webp"
+srcDark = "/assets/screenshots/1.1.1/sv/home.dark.d79f9332681e.webp"
+width = 804
+height = 1748
 alt = "Skärmbild 1 av iAssets APP"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/sv/markets.12ad5622b323.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/sv/markets.light.5884372836ac.webp"
+srcDark = "/assets/screenshots/1.1.1/sv/markets.dark.e65701f66b72.webp"
+width = 804
+height = 1748
 alt = "Skärmbild 2 av iAssets APP"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/sv/assets.80bacb8b8673.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/sv/assets.light.1dae52cb388b.webp"
+srcDark = "/assets/screenshots/1.1.1/sv/assets.dark.596cd07251b5.webp"
+width = 804
+height = 1748
 alt = "Skärmbild 3 av iAssets APP"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/sv/ai.0cbafa3eda57.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/sv/ai.light.d755ce3cce00.webp"
+srcDark = "/assets/screenshots/1.1.1/sv/ai.dark.17a5ad7a8a12.webp"
+width = 804
+height = 1748
 alt = "Skärmbild 4 av iAssets APP"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/sv/family.9d738f6b715b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/sv/family.light.2e3053efd943.webp"
+srcDark = "/assets/screenshots/1.1.1/sv/family.dark.0fd92edd5f5f.webp"
+width = 804
+height = 1748
 alt = "Skärmbild 5 av iAssets APP"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "Fråga med text eller röst för att hitta konton, granska stora 
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/sv/insights.931826a82e00.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/sv/insights.light.1316e9df1894.webp"
+srcDark = "/assets/screenshots/1.1.1/sv/insights.dark.7c98429bf6b7.webp"
+width = 804
+height = 1748
 alt = "Huvudskärmbild för iAssets funktionsvisning"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/sv/history.1758d59e21cd.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/sv/history.light.958854e904bd.webp"
+srcDark = "/assets/screenshots/1.1.1/sv/history.dark.e4061490d2f1.webp"
+width = 804
+height = 1748
 alt = "Andra skärmbilden för iAssets funktionsvisning"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/sv/family.9d738f6b715b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/sv/family.light.2e3053efd943.webp"
+srcDark = "/assets/screenshots/1.1.1/sv/family.dark.0fd92edd5f5f.webp"
+width = 804
+height = 1748
 alt = "Stödjande skärmbild för iAssets funktionsvisning"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/sv/home.a0cd853372ce.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/sv/home.light.92b6127280b4.webp"
+srcDark = "/assets/screenshots/1.1.1/sv/home.dark.d79f9332681e.webp"
+width = 804
+height = 1748
 alt = "iAssets hämtningsbakgrund 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/sv/assets.80bacb8b8673.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/sv/assets.light.1dae52cb388b.webp"
+srcDark = "/assets/screenshots/1.1.1/sv/assets.dark.596cd07251b5.webp"
+width = 804
+height = 1748
 alt = "iAssets hämtningsbakgrund 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/sv/markets.12ad5622b323.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/sv/markets.light.5884372836ac.webp"
+srcDark = "/assets/screenshots/1.1.1/sv/markets.dark.e65701f66b72.webp"
+width = 804
+height = 1748
 alt = "iAssets hämtningsbakgrund 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/sv/ai.0cbafa3eda57.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/sv/ai.light.d755ce3cce00.webp"
+srcDark = "/assets/screenshots/1.1.1/sv/ai.dark.17a5ad7a8a12.webp"
+width = 804
+height = 1748
 alt = "iAssets hämtningsbakgrund 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/sv/family.9d738f6b715b.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/sv/family.light.2e3053efd943.webp"
+srcDark = "/assets/screenshots/1.1.1/sv/family.dark.0fd92edd5f5f.webp"
+width = 804
+height = 1748
 alt = "iAssets hämtningsbakgrund 5"
 
 [home.reviews]

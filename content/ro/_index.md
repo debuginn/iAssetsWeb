@@ -10,33 +10,38 @@ title = "Activele tale, într-o vedere clară."
 description = "Adu conturile, investițiile și datoriile într-o singură vedere. Înregistrează schimbările, întreabă IA despre finanțe și administrează registre partajate cu familia."
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ro/home.af2998cb6cb8.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ro/home.light.5baa4b7ccab0.webp"
+srcDark = "/assets/screenshots/1.1.1/ro/home.dark.2993d0f84ab3.webp"
+width = 804
+height = 1748
 alt = "Captură 1 a APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ro/markets.828dc15c3ee8.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ro/markets.light.fe0c657f8740.webp"
+srcDark = "/assets/screenshots/1.1.1/ro/markets.dark.e0b94659a333.webp"
+width = 804
+height = 1748
 alt = "Captură 2 a APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ro/assets.520a1b218fac.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ro/assets.light.a95ad55417c7.webp"
+srcDark = "/assets/screenshots/1.1.1/ro/assets.dark.a043d76b5e19.webp"
+width = 804
+height = 1748
 alt = "Captură 3 a APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ro/ai.e8a27c571951.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ro/ai.light.48e6e3133212.webp"
+srcDark = "/assets/screenshots/1.1.1/ro/ai.dark.d6aa42421204.webp"
+width = 804
+height = 1748
 alt = "Captură 4 a APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/ro/family.f912d759c54c.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ro/family.light.9f20be3867c4.webp"
+srcDark = "/assets/screenshots/1.1.1/ro/family.dark.79e6d8373c6c.webp"
+width = 804
+height = 1748
 alt = "Captură 5 a APP iAssets"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "Întreabă prin text sau voce ca să găsești conturi, să reviz
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/ro/insights.e16af208b2d7.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ro/insights.light.ff24065da060.webp"
+srcDark = "/assets/screenshots/1.1.1/ro/insights.dark.cbe55daae48f.webp"
+width = 804
+height = 1748
 alt = "Captura principală a vitrinei de funcții iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/ro/history.ae8535d51dfa.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ro/history.light.5f6747883650.webp"
+srcDark = "/assets/screenshots/1.1.1/ro/history.dark.42179b216fe0.webp"
+width = 804
+height = 1748
 alt = "Captura secundară a vitrinei de funcții iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/ro/family.f912d759c54c.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ro/family.light.9f20be3867c4.webp"
+srcDark = "/assets/screenshots/1.1.1/ro/family.dark.79e6d8373c6c.webp"
+width = 804
+height = 1748
 alt = "Captura de sprijin a vitrinei de funcții iAssets"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ro/home.af2998cb6cb8.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ro/home.light.5baa4b7ccab0.webp"
+srcDark = "/assets/screenshots/1.1.1/ro/home.dark.2993d0f84ab3.webp"
+width = 804
+height = 1748
 alt = "Fundal de descărcare iAssets 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ro/assets.520a1b218fac.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ro/assets.light.a95ad55417c7.webp"
+srcDark = "/assets/screenshots/1.1.1/ro/assets.dark.a043d76b5e19.webp"
+width = 804
+height = 1748
 alt = "Fundal de descărcare iAssets 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ro/markets.828dc15c3ee8.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ro/markets.light.fe0c657f8740.webp"
+srcDark = "/assets/screenshots/1.1.1/ro/markets.dark.e0b94659a333.webp"
+width = 804
+height = 1748
 alt = "Fundal de descărcare iAssets 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ro/ai.e8a27c571951.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ro/ai.light.48e6e3133212.webp"
+srcDark = "/assets/screenshots/1.1.1/ro/ai.dark.d6aa42421204.webp"
+width = 804
+height = 1748
 alt = "Fundal de descărcare iAssets 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/ro/family.f912d759c54c.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/ro/family.light.9f20be3867c4.webp"
+srcDark = "/assets/screenshots/1.1.1/ro/family.dark.79e6d8373c6c.webp"
+width = 804
+height = 1748
 alt = "Fundal de descărcare iAssets 5"
 
 [home.reviews]

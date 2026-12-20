@@ -10,33 +10,38 @@ title = "Aset Anda, dalam satu tampilan yang jelas."
 description = "Satukan akun, investasi, dan liabilitas dalam satu tampilan. Catat perubahan, tanyakan AI tentang keuangan Anda, dan kelola buku bersama keluarga."
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/id/home.b0001022ca79.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/id/home.light.98ebccc32f17.webp"
+srcDark = "/assets/screenshots/1.1.1/id/home.dark.5de6b71436fe.webp"
+width = 804
+height = 1748
 alt = "Tangkapan layar 1 APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/id/markets.96191f84d681.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/id/markets.light.2ad3b59fcc8f.webp"
+srcDark = "/assets/screenshots/1.1.1/id/markets.dark.caa717654b4c.webp"
+width = 804
+height = 1748
 alt = "Tangkapan layar 2 APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/id/assets.3002384c81bb.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/id/assets.light.3c57542cdf69.webp"
+srcDark = "/assets/screenshots/1.1.1/id/assets.dark.b51947f50310.webp"
+width = 804
+height = 1748
 alt = "Tangkapan layar 3 APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/id/ai.ef0a35649e26.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/id/ai.light.3e6e94032661.webp"
+srcDark = "/assets/screenshots/1.1.1/id/ai.dark.a304e893cfde.webp"
+width = 804
+height = 1748
 alt = "Tangkapan layar 4 APP iAssets"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/id/family.0bcd51d513f3.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/id/family.light.1c6b162520aa.webp"
+srcDark = "/assets/screenshots/1.1.1/id/family.dark.0bcdd945043d.webp"
+width = 804
+height = 1748
 alt = "Tangkapan layar 5 APP iAssets"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "Tanya lewat teks atau suara untuk menemukan akun, meninjau peruba
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/id/insights.b8bab8553792.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/id/insights.light.582902143841.webp"
+srcDark = "/assets/screenshots/1.1.1/id/insights.dark.d4db89f39798.webp"
+width = 804
+height = 1748
 alt = "Tangkapan utama etalase fitur iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/id/history.4113b888150d.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/id/history.light.afceb749751e.webp"
+srcDark = "/assets/screenshots/1.1.1/id/history.dark.2078723972b6.webp"
+width = 804
+height = 1748
 alt = "Tangkapan kedua etalase fitur iAssets"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/id/family.0bcd51d513f3.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/id/family.light.1c6b162520aa.webp"
+srcDark = "/assets/screenshots/1.1.1/id/family.dark.0bcdd945043d.webp"
+width = 804
+height = 1748
 alt = "Tangkapan pendukung etalase fitur iAssets"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/id/home.b0001022ca79.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/id/home.light.98ebccc32f17.webp"
+srcDark = "/assets/screenshots/1.1.1/id/home.dark.5de6b71436fe.webp"
+width = 804
+height = 1748
 alt = "Latar unduhan iAssets 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/id/assets.3002384c81bb.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/id/assets.light.3c57542cdf69.webp"
+srcDark = "/assets/screenshots/1.1.1/id/assets.dark.b51947f50310.webp"
+width = 804
+height = 1748
 alt = "Latar unduhan iAssets 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/id/markets.96191f84d681.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/id/markets.light.2ad3b59fcc8f.webp"
+srcDark = "/assets/screenshots/1.1.1/id/markets.dark.caa717654b4c.webp"
+width = 804
+height = 1748
 alt = "Latar unduhan iAssets 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/id/ai.ef0a35649e26.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/id/ai.light.3e6e94032661.webp"
+srcDark = "/assets/screenshots/1.1.1/id/ai.dark.a304e893cfde.webp"
+width = 804
+height = 1748
 alt = "Latar unduhan iAssets 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/id/family.0bcd51d513f3.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/id/family.light.1c6b162520aa.webp"
+srcDark = "/assets/screenshots/1.1.1/id/family.dark.0bcdd945043d.webp"
+width = 804
+height = 1748
 alt = "Latar unduhan iAssets 5"
 
 [home.reviews]

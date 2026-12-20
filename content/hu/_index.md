@@ -10,33 +10,38 @@ title = "A vagyonod egyetlen áttekinthető nézetben."
 description = "Foglald egy nézetbe a számlákat, befektetéseket és kötelezettségeket. Rögzítsd a változásokat, kérdezd a mesterséges intelligenciát a pénzügyeidről, és kezeld a családdal megosztott könyveket."
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/hu/home.cde8f110cc12.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hu/home.light.48fd75e87d58.webp"
+srcDark = "/assets/screenshots/1.1.1/hu/home.dark.9c3e23d94fef.webp"
+width = 804
+height = 1748
 alt = "iAssets APP képernyőkép 1"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/hu/markets.c57e64db7f5f.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hu/markets.light.80d482261494.webp"
+srcDark = "/assets/screenshots/1.1.1/hu/markets.dark.a1a1fc8c576b.webp"
+width = 804
+height = 1748
 alt = "iAssets APP képernyőkép 2"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/hu/assets.4da8875a3fb8.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hu/assets.light.9f15a9d2d0da.webp"
+srcDark = "/assets/screenshots/1.1.1/hu/assets.dark.27ad4f65dbe3.webp"
+width = 804
+height = 1748
 alt = "iAssets APP képernyőkép 3"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/hu/ai.e24fd4ea4ab6.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hu/ai.light.25ea18dd5b39.webp"
+srcDark = "/assets/screenshots/1.1.1/hu/ai.dark.19f86a156807.webp"
+width = 804
+height = 1748
 alt = "iAssets APP képernyőkép 4"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.0.9/hu/family.af224dfc5587.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hu/family.light.5fab13cd513d.webp"
+srcDark = "/assets/screenshots/1.1.1/hu/family.dark.7348e3fb1011.webp"
+width = 804
+height = 1748
 alt = "iAssets APP képernyőkép 5"
 
 [[home.hero.cards]]
@@ -100,21 +105,24 @@ description = "Kérdezz szöveggel vagy hanggal, hogy számlákat találj, nagy 
 
 [home.features.showcase]
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/hu/insights.bcb586edddeb.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hu/insights.light.44816bf13766.webp"
+srcDark = "/assets/screenshots/1.1.1/hu/insights.dark.9ba1a81a56fc.webp"
+width = 804
+height = 1748
 alt = "Az iAssets funkcióbemutató fő képernyőképe"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/hu/history.1624e5345d6a.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hu/history.light.0ef69822cd76.webp"
+srcDark = "/assets/screenshots/1.1.1/hu/history.dark.603607e108b2.webp"
+width = 804
+height = 1748
 alt = "Az iAssets funkcióbemutató második képernyőképe"
 
 [[home.features.showcase.images]]
-src = "/assets/screenshots/1.0.9/hu/family.af224dfc5587.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hu/family.light.5fab13cd513d.webp"
+srcDark = "/assets/screenshots/1.1.1/hu/family.dark.7348e3fb1011.webp"
+width = 804
+height = 1748
 alt = "Az iAssets funkcióbemutató kiegészítő képernyőképe"
 
 [home.details]
@@ -174,33 +182,38 @@ durations = ["68s", "76s", "72s", "80s"]
 delays = ["0s", "-3s", "-8s", "-6s"]
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/hu/home.cde8f110cc12.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hu/home.light.48fd75e87d58.webp"
+srcDark = "/assets/screenshots/1.1.1/hu/home.dark.9c3e23d94fef.webp"
+width = 804
+height = 1748
 alt = "iAssets letöltési háttér 1"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/hu/assets.4da8875a3fb8.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hu/assets.light.9f15a9d2d0da.webp"
+srcDark = "/assets/screenshots/1.1.1/hu/assets.dark.27ad4f65dbe3.webp"
+width = 804
+height = 1748
 alt = "iAssets letöltési háttér 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/hu/markets.c57e64db7f5f.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hu/markets.light.80d482261494.webp"
+srcDark = "/assets/screenshots/1.1.1/hu/markets.dark.a1a1fc8c576b.webp"
+width = 804
+height = 1748
 alt = "iAssets letöltési háttér 3"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/hu/ai.e24fd4ea4ab6.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hu/ai.light.25ea18dd5b39.webp"
+srcDark = "/assets/screenshots/1.1.1/hu/ai.dark.19f86a156807.webp"
+width = 804
+height = 1748
 alt = "iAssets letöltési háttér 4"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.0.9/hu/family.af224dfc5587.webp"
-width = 768
-height = 1567
+src = "/assets/screenshots/1.1.1/hu/family.light.5fab13cd513d.webp"
+srcDark = "/assets/screenshots/1.1.1/hu/family.dark.7348e3fb1011.webp"
+width = 804
+height = 1748
 alt = "iAssets letöltési háttér 5"
 
 [home.reviews]
