@@ -1,7 +1,10 @@
 {
   "footer": {
-    "china": ["weibo", "xiaohongshu", "zhihu", "sspai", "wechat", "bilibili", "wechat-channels", "kuaishou", "douyin"],
-    "global": ["telegram", "x", "discord", "youtube", "threads", "tiktok", "facebook", "instagram"]
+    "cn": ["wechat", "weibo", "xiaohongshu", "zhihu", "sspai", "bilibili", "wechat-channels", "kuaishou", "douyin"],
+    "tw": ["x", "telegram", "xiaohongshu", "wechat", "discord", "youtube", "threads", "tiktok", "facebook", "instagram"],
+    "in": ["x", "telegram", "discord", "youtube", "threads", "facebook", "instagram"],
+    "tr": ["x", "telegram", "xiaohongshu", "youtube", "threads", "tiktok", "facebook", "instagram"],
+    "default": ["x", "telegram", "xiaohongshu", "discord", "youtube", "threads", "tiktok", "facebook", "instagram"]
   },
   "platforms": {
     "weibo": { "name": "微博", "international": "Weibo", "icon": "/assets/channel-logos/weibo.svg", "href": "https://weibo.com/u/7096209693" },

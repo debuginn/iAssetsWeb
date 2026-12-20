@@ -1,4 +1,3 @@
-/* Keep both groups aligned even when the translated labels differ in length. */
 .footer-main {
   grid-template-columns: minmax(0, 1fr) auto minmax(260px, 27%);
   gap: clamp(20px, 2.4vw, 32px);
@@ -6,47 +5,25 @@
 .footer-left, .footer-main .qr-copy { min-width: 0; overflow-wrap: anywhere; }
 .footer-inline-links:not(:has(a)) { display: none; }
 .footer-main .qr-copy p { text-wrap: balance; }
+
+/* Keep Pebble's circular buttons and monochrome icons, without the legacy WeChat popover. */
 :root .footer-main .footer-channels {
-  display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  align-items: center;
-  gap: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  justify-self: center;
+  gap: 10px;
   background: transparent;
 }
-.footer-channel-group {
-  display: grid;
-  grid-column: 1 / -1;
-  grid-template-columns: 68px minmax(0, 1fr);
-  grid-template-columns: subgrid;
-  align-items: center;
-}
-.footer-channel-label {
-  color: var(--sub);
-  font-size: 13px;
-  line-height: 1.4;
-  font-weight: 600;
-  max-width: 94px;
-  overflow-wrap: anywhere;
-}
-.footer-channel-icons {
-  display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: 44px;
-  gap: 8px;
-}
-:root .footer-channels .footer-channel {
-  width: 44px;
-  height: 44px;
-  border: 1px solid var(--line);
-  background: #fff;
+.footer-channel {
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }
-.footer-channel img { width: 22px; height: 22px; }
-:root .footer-channels .footer-channel:is(:hover, :focus-visible) {
-  background: #fff;
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px var(--tone-chip);
+.footer-channels .footer-channel img { filter: brightness(0) var(--icon-invert, invert(0)); }
+:root[data-theme="dark"] .footer-channels { --icon-invert: invert(1); }
+/* These two brand marks have opaque white cutouts. */
+.footer-channel:is([data-channel="kuaishou"], [data-channel="sspai"]) img {
+  filter: grayscale(1) brightness(.8) contrast(4) var(--icon-invert, invert(0));
 }
 .footer-channel:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) {
@@ -58,32 +35,31 @@
     grid-template-columns: minmax(0, 1fr) minmax(220px, 30%);
   }
   .footer-left { gap: 14px; }
-  .footer-social { justify-self: start; }
+  :root .footer-main .footer-channels { justify-self: start; gap: 8px; }
 }
 @media (max-width: 960px) {
   .footer-main { grid-template-columns: minmax(0, 1fr); }
+  .footer-main:not(:has(.footer-channels)) { grid-template-areas: "left" "qr"; }
 }
-@media (max-width: 730px) {
-  :root .footer-main .footer-channels { gap: 16px 12px; }
-  .footer-channel-label { max-width: 84px; }
-  .footer-channel-icons {
-    grid-auto-flow: row;
-    grid-template-columns: repeat(5, 44px);
-    justify-content: space-between;
-    column-gap: 0;
-    max-width: 252px;
+@media (min-width: 961px) {
+  .footer-main:not(:has(.footer-channels)) {
+    grid-template-areas: "left qr";
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 32%);
   }
-  .footer-channel-group[data-region="global"] .footer-channel-icons {
-    grid-template-columns: repeat(4, 44px);
-    max-width: 200px;
-  }
+}
+@media (max-width: 619px) {
+  /* Balance wrapped rows without introducing a separate second group. */
+  .footer-channels { max-width: 270px; }
+  .footer-channels:not(:has(:nth-child(9))) { max-width: 214px; }
+}
+/* Pebble increases card padding above 640px. Keep ten buttons on one line. */
+@media (min-width: 641px) and (max-width: 668px) {
+  :root .footer-main .footer-channels { gap: 6px; }
 }
 @media (max-width: 420px) {
-  :root .footer-main .footer-channels { column-gap: 8px; }
   .footer-main .qr-copy h4 { font-size: 20px; }
 }
-@media (max-width: 389px) {
-  :root .footer-main .footer-channels { grid-template-columns: minmax(0, 1fr); }
-  .footer-channel-group { grid-template-columns: minmax(0, 1fr); gap: 8px; }
-  .footer-channel-label { max-width: none; }
+@media (max-width: 339px) {
+  :root .footer-main .footer-channels { gap: 6px; }
+  .footer-channels .footer-channel { width: 44px; height: 44px; }
 }

@@ -1,5 +1,5 @@
 [social]
-  groups = ['china']
+  allowedMarket = 'cn'
 
 [llms]
   enable = true

@@ -57,9 +57,6 @@
 [contact]
   email = 'idebuginn@gmail.com'
 
-[social]
-  groups = ['china', 'global']
-
 [seo]
   defaultSocialTitle = 'iAssets'
   siteURL = ''

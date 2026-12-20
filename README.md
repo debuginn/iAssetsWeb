@@ -87,11 +87,13 @@ original_price = "68"
 
 ## 页脚与活动页渠道
 
-页脚按 `[social].groups` 的配置顺序显示。全球站展示国内和海外两组，大陆站在 `config/cn/params.toml` 中只启用国内组。各组的平台顺序在 [渠道配置](data/channel_links.json) 的 `footer` 中设置。每个平台用 `href` 指定外链，或用 `code` 指定扫码原图。
+页脚只显示一组媒体图标。Hugo 从当前语言首页的 `home.download.ctaHref` 读取 App Store 地区，按 [渠道配置](data/channel_links.json) 中 `footer` 对应的列表排序。简中使用 `cn`，繁中使用 `tw`，印地语使用 `in`，土耳其语使用 `tr`，其余市场使用 `default`。大陆站通过 `config/cn/params.toml` 的 `social.allowedMarket` 进一步取交集，没有匹配渠道时隐藏图标区域。
+
+市场清单是静态配置。平台上架情况变化时，按 App Store 地区代码增改列表即可。每个平台用 `href` 指定外链，或用 `code` 指定扫码原图。
 
 微信公众号在活动页和页脚共用「Debug客栈」二维码。横幅的二维码在左侧时，可设置 `codeLayout = "left-qr"` 在小屏放大左侧正方形区域，`account` 在标题中显示账号名称。保存图片始终下载完整原图。微信视频号使用独立的太阳码。
 
-页脚和活动正文共用图标与扫码弹窗，提示文字随页面语言切换。修改页脚分组不会改动活动正文的渠道和规则。
+页脚和活动正文共用图标与扫码弹窗，提示文字随页面语言切换。修改页脚清单不会改动活动正文的渠道和规则。
 
 在活动页头部启用 `channelButtons = true`，即可在 Markdown 列表里混排主页链接和扫码入口。
 

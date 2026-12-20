@@ -1,19 +1,19 @@
 {{- $style := slice (resources.Get "css/footer-social.css") (resources.Get "css/channel-code.css") | resources.Concat "css/social.css" | minify | fingerprint -}}
 <link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}" />
-{{- with site.Params.social.groups }}
+{{- /* Use the localized homepage's storefront on every page, including articles. */ -}}
+{{- $markets := site.Data.channel_links.footer -}}
+{{- $store := urls.Parse site.Home.Params.home.download.ctahref -}}
+{{- $market := lower (index (split $store.Path "/") 1) -}}
+{{- $ids := index $markets $market | default $markets.default -}}
+{{- with site.Params.social.allowedMarket -}}
+  {{- $allowed := index $markets . -}}
+  {{- if not $allowed }}{{ errorf "Unknown or empty footer market %q" . }}{{ end -}}
+  {{- $ids = intersect $ids $allowed -}}
+{{- end -}}
+{{- with $ids }}
 <section class="footer-social footer-channels" aria-label="{{ T "socialLabel" }}">
-  {{- range $group := . }}
-    {{- $ids := index site.Data.channel_links.footer $group -}}
-    {{- if not $ids }}{{ errorf "Unknown or empty social group %q" $group }}{{ end -}}
-    {{- $label := T (printf "social%s" (title $group)) -}}
-    <div class="footer-channel-group" data-region="{{ $group }}" role="group" aria-label="{{ $label }}">
-      <span class="footer-channel-label" aria-hidden="true">{{ $label }}</span>
-      <div class="footer-channel-icons">
-        {{- range $ids }}
-          {{- partial "channel-link.html" (dict "key" . "footer" true) -}}
-        {{- end }}
-      </div>
-    </div>
+  {{- range . }}
+    {{- partial "channel-link.html" (dict "key" . "footer" true) -}}
   {{- end }}
 </section>
 {{- end }}
