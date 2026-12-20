@@ -52,7 +52,8 @@ if (typeof dialog.showModal === "function") {
     button.addEventListener("click", () => {
       trigger = button;
       title.textContent = name;
-      picture.style.aspectRatio = link.dataset.ratio;
+      dialog.dataset.codeLayout = link.dataset.codeLayout || "";
+      picture.style.setProperty("--code-ratio", link.dataset.ratio);
       loadCode(link, name);
       document.documentElement.classList.add("channel-dialog-open");
       dialog.showModal();

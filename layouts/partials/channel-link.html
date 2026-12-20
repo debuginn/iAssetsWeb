@@ -5,7 +5,6 @@
 {{- end -}}
 {{- $lang := site.Language.Lang -}}
 {{- $name := $platform.name -}}
-{{- if .footer }}{{ $name = $platform.footerName | default $name }}{{ end -}}
 {{- $app := $platform.app -}}
 {{- if eq $lang "zh-hant" -}}
   {{- $name = $platform.traditional | default $name -}}
@@ -14,6 +13,8 @@
   {{- $app = $platform.internationalApp -}}
 {{- end -}}
 {{- $app = $app | default $name -}}
+{{- $label := $name -}}
+{{- with $platform.account }}{{ $label = printf "%s · %s" $name . }}{{ end -}}
 {{- $image := dict -}}
 {{- if $platform.code -}}
   {{- $image = imageConfig (path.Join "static" $platform.code) -}}
@@ -21,10 +22,11 @@
   {{- errorf "Missing scan image or footer URL for %q" $key -}}
 {{- end -}}
 <a class="{{ if .footer }}social-link footer-channel{{ else }}activity-channel-link channel-code{{ end }}"
-   data-channel="{{ $key }}" title="{{ $name }}"
+   data-channel="{{ $key }}" title="{{ $label }}"
    {{- if $platform.code }}
-   href="{{ $platform.code }}" data-code-name="{{ $name }}" data-ratio="{{ $image.Width }} / {{ $image.Height }}"
-   aria-label="{{ replace (T "channelView") "{name}" $name }}" data-scan="{{ replace (T "channelScan") "{app}" $app }}"
+   href="{{ $platform.code }}" data-code-name="{{ $label }}" data-ratio="{{ $image.Width }} / {{ $image.Height }}"
+   {{- with $platform.codeLayout }} data-code-layout="{{ . }}"{{ end }}
+   aria-label="{{ replace (T "channelView") "{name}" $label }}" data-scan="{{ replace (T "channelScan") "{app}" $app }}"
    {{- else }}
    href="{{ $platform.href }}" target="_blank" rel="noopener noreferrer" aria-label="{{ $name }}"
    {{- end }}>

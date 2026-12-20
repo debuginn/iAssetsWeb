@@ -14,7 +14,12 @@
     "youtube": { "name": "YouTube", "icon": "/assets/channel-logos/youtube.svg", "href": "https://www.youtube.com/@debuginn" },
     "reddit": { "name": "Reddit", "icon": "/assets/channel-logos/reddit.svg" },
     "threads": { "name": "Threads", "icon": "/assets/channel-logos/threads.svg", "href": "https://www.threads.com/@idebuginn" },
-    "wechat": { "name": "微信公众号", "footerName": "微信", "international": "WeChat", "icon": "/assets/channel-logos/wechat.svg", "code": "/assets/local/20260607OpjNs1.jpg" },
+    "wechat": {
+      "name": "微信公众号", "traditional": "微信公眾號", "international": "WeChat Official Account",
+      "app": "微信", "internationalApp": "WeChat", "account": "Debug客栈",
+      "icon": "/assets/channel-logos/wechat.svg", "code": "/assets/channel-codes/wechat-official.png",
+      "codeLayout": "left-qr"
+    },
     "bilibili": { "name": "哔哩哔哩", "traditional": "嗶哩嗶哩", "international": "Bilibili", "icon": "/assets/channel-logos/bilibili.svg", "href": "https://space.bilibili.com/238989334" },
     "tiktok": { "name": "TikTok", "icon": "/assets/channel-logos/tiktok.svg", "href": "https://www.tiktok.com/@debuginn?_r=1&_t=ZP-9CO0hJezykI" },
     "facebook": { "name": "Facebook", "icon": "/assets/channel-logos/facebook.svg", "href": "https://www.facebook.com/idebuginn/" },
