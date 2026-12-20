@@ -108,7 +108,7 @@
   .article-body { --article-padding: 20px; }
 }
 
-html.article-lightbox-open, html.article-lightbox-open body { overflow: hidden; }
+html.article-lightbox-open { overflow: hidden; overscroll-behavior: none; scrollbar-gutter: stable; }
 .article-lightbox {
   position: fixed;
   inset: 0;

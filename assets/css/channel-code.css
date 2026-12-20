@@ -25,7 +25,7 @@
 @container (max-width: 279px) {
   .activity-detail-article ul:has(> li > .activity-channel-link) { grid-template-columns: 1fr; }
 }
-.channel-dialog-open, .channel-dialog-open body { overflow: hidden; }
+html.channel-dialog-open { overflow: hidden; overscroll-behavior: none; scrollbar-gutter: stable; }
 .channel-dialog {
   width: min(420px, 100% - 28px);
   max-width: none;
@@ -51,7 +51,7 @@
   padding-inline-start: 4px;
 }
 .channel-panel strong { font-size: 18px; }
-.channel-panel button {
+.channel-panel header button {
   display: grid;
   place-items: center;
   width: 40px;
@@ -64,10 +64,42 @@
 }
 .channel-panel button:hover { color: var(--link); }
 .channel-picture {
+  position: relative;
   width: 100%;
   max-height: calc(100vh - 164px);
   max-height: max(160px, 100dvh - 164px);
   min-height: 0;
+}
+.channel-picture[aria-busy="true"] img { display: none; }
+.channel-picture[aria-busy="true"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 30px;
+  height: 30px;
+  border: 3px solid var(--line);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: channel-spin .8s linear infinite;
+}
+@keyframes channel-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .channel-picture[aria-busy="true"]::after { animation: none; }
+}
+.channel-picture button {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: max-content;
+  height: 44px;
+  padding: 0 18px;
+  color: var(--link);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font: inherit;
+  cursor: pointer;
 }
 .channel-panel .channel-picture img {
   width: auto;
@@ -78,11 +110,17 @@
   border-radius: 12px;
 }
 .channel-panel footer { font-size: 14px; color: var(--sub); }
+.channel-picture[aria-busy="true"] + footer #channel-hint {
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
 .channel-panel a[download] {
   flex: none;
-  padding: 10px 6px;
+  padding: 10px 16px;
   text-decoration: none;
-  font-weight: 600;
-  color: var(--link);
+  color: var(--activity-on-action, #fff);
+  transition-property: filter;
 }
-.channel-panel a[download]:hover { text-decoration: underline; }
+.channel-panel a[aria-disabled="true"] { opacity: .5; pointer-events: none; }
