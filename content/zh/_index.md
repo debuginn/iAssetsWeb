@@ -479,7 +479,7 @@ style = "btn-ghost"
 
 [[home.trust.actions]]
 type = "link"
-href = "https://flybay.debuginn.com/"
+href = "/zh/partners/"
 label = "了解详情"
 style = "btn-ghost"
 
