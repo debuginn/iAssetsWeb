@@ -2,13 +2,13 @@
   grid-template-rows: auto 1fr;
   row-gap: 20px;
 }
-.partners-grid p {
+.partners-intro p, .partners-contact p {
   margin: 12px 0 0;
   font-size: 15px;
   line-height: 1.75;
   color: var(--sub);
+  text-wrap: balance;
 }
-.partners-intro p, .partners-contact p { text-wrap: balance; }
 .partners-intro nav {
   margin-top: 20px;
   padding-top: 10px;
@@ -29,37 +29,13 @@
 .partners-intro nav svg { margin-left: auto; color: var(--sub); }
 .partners-contact h2 { margin: 0; font-size: 19px; }
 .partners-contact a { margin-top: 20px; width: 100%; }
-.partners-examples { grid-area: 1 / 2 / 3 / 3; }
-.partners-examples figure { margin: 0; scroll-margin-top: 105px; }
-.partners-examples figure > a {
-  position: relative;
-  display: block;
-  cursor: zoom-in;
-}
-.partners-examples figure > a:focus-visible { outline-offset: -4px; }
-.partners-examples img { display: block; width: 100%; height: auto; }
-.partners-examples svg { position: absolute; top: 16px; right: 16px; color: #737782; }
-.partners-examples a:hover svg { color: #2957cc; }
-.partners-examples figcaption {
-  padding: 14px 22px;
-  border-top: 1px solid var(--line);
-}
-.partners-examples figcaption h2,
-.partners-description { display: none; }
-.partners-examples figcaption p { margin: 0; font-size: 14px; }
-.partners-examples .partners-note { margin: 0; font-size: 13px; text-align: center; }
+.partners-article { grid-area: 1 / 2 / 3 / 3; }
+.partners-article img { cursor: zoom-in; }
 @media (max-width: 900px) {
   .partners-grid { grid-template-rows: auto; }
-  .partners-examples { grid-area: auto; }
+  .partners-article { grid-area: auto; }
   .partners-intro nav { display: flex; flex-wrap: wrap; gap: 0 24px; padding-top: 8px; margin-top: 12px; }
   .partners-intro nav a { gap: 6px; font-size: 14px; }
   .partners-intro nav svg { display: none; }
   .partners-intro { padding-bottom: 10px; }
-}
-@media (max-width: 640px) {
-  .partners-examples svg { top: 10px; right: 10px; width: 15px; height: 15px; }
-  .partners-examples figcaption { padding: 18px; }
-  .partners-examples figcaption h2 { display: block; margin: 0; font-size: 17px; }
-  .partners-examples figcaption p { display: block; margin-top: 6px; }
-  .partners-examples .partners-note { text-align: left; }
 }

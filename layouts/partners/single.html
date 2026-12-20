@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{- $styles := resources.Get "css/partners.css" | minify | fingerprint -}}
+{{- $styles := slice (resources.Get "css/activity-markdown.css") (resources.Get "css/partners.css") | resources.Concat "css/partners-article.css" | minify | fingerprint -}}
 <link rel="stylesheet" href="{{ $styles.RelPermalink }}" integrity="{{ $styles.Data.Integrity }}" />
 <main class="activity-detail-main partners">
   <section class="section activity-detail-section" aria-labelledby="partners-title">
@@ -13,30 +13,19 @@
           <h1 id="partners-title" class="activity-detail-title">{{ .Title }}</h1>
           <p>{{ .Description }}</p>
           <nav aria-label="{{ .Params.navLabel }}">
-            {{- range $i, $item := .Params.placements }}
-            <a href="#{{ $item.id }}">
-              <span>{{ printf "%02d" (add 1 $i) }}</span>{{ $item.title }}
-              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 4 4 4-4 4"/></svg>
-            </a>
+            {{- range .Fragments.Headings }}
+              {{- range $i, $item := .Headings }}
+              <a href="#{{ $item.ID }}">
+                <span>{{ printf "%02d" (add 1 $i) }}</span>{{ $item.Title | plainify }}
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 4 4 4-4 4"/></svg>
+              </a>
+              {{- end }}
             {{- end }}
           </nav>
         </div>
-        <div class="activity-detail-content-side partners-examples">
-          {{- range $i, $item := .Params.placements }}
-          <figure id="{{ $item.id }}" class="activity-detail-poster-shell">
-            <a href="{{ $item.image }}" aria-describedby="{{ $item.id }}-description" aria-label="{{ $item.name }} · {{ $.Params.viewLabel }}">
-              <img src="{{ $item.image }}" width="1920" height="1080" alt="{{ $item.alt }}" decoding="async" {{ if eq $i 0 }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} />
-              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg>
-            </a>
-            <figcaption>
-              <h2>{{ $item.title }} · {{ $item.name }}</h2>
-              <p id="{{ $item.id }}-description" class="partners-description">{{ $item.alt }}</p>
-              <p>{{ $item.caption }}</p>
-            </figcaption>
-          </figure>
-          {{- end }}
-          {{- with .Params.note }}<p class="partners-note">{{ . }}</p>{{ end }}
-        </div>
+        <article class="activity-detail-article partners-article">
+          {{ .Content }}
+        </article>
         {{- if site.Params.contact.email }}
         <section class="activity-detail-overview partners-contact">
           <h2>{{ .Params.contactTitle }}</h2>
