@@ -1,29 +1,33 @@
 {
+  "footer": {
+    "china": ["weibo", "xiaohongshu", "zhihu", "sspai", "wechat", "bilibili", "wechat-channels", "kuaishou", "douyin"],
+    "global": ["telegram", "x", "discord", "youtube", "threads", "tiktok", "facebook", "instagram"]
+  },
   "platforms": {
-    "weibo": { "name": "微博", "icon": "/assets/channel-logos/weibo.svg" },
-    "xiaohongshu": { "name": "小红书", "icon": "/assets/channel-logos/xiaohongshu.svg" },
-    "zhihu": { "name": "知乎", "icon": "/assets/channel-logos/zhihu.svg" },
-    "sspai": { "name": "少数派", "icon": "/assets/channel-logos/sspai.ico" },
-    "telegram": { "name": "Telegram", "icon": "/assets/channel-logos/telegram.svg" },
-    "x": { "name": "X（推特）", "icon": "/assets/local/20260607TIEZDC.svg" },
-    "discord": { "name": "Discord", "icon": "/assets/channel-logos/discord.svg" },
-    "youtube": { "name": "YouTube", "icon": "/assets/channel-logos/youtube.svg" },
+    "weibo": { "name": "微博", "international": "Weibo", "icon": "/assets/channel-logos/weibo.svg", "href": "https://weibo.com/u/7096209693" },
+    "xiaohongshu": { "name": "小红书", "traditional": "小紅書", "international": "Xiaohongshu", "icon": "/assets/channel-logos/xiaohongshu.svg", "href": "https://www.xiaohongshu.com/user/profile/5d4057fd0000000012007068" },
+    "zhihu": { "name": "知乎", "international": "Zhihu", "icon": "/assets/channel-logos/zhihu.svg", "href": "https://www.zhihu.com/people/debuginn" },
+    "sspai": { "name": "少数派", "traditional": "少數派", "international": "SSPAI", "icon": "/assets/channel-logos/sspai.ico", "href": "https://sspai.com/u/debuginn" },
+    "telegram": { "name": "Telegram", "icon": "/assets/channel-logos/telegram.svg", "href": "https://t.me/tdebuginn" },
+    "x": { "name": "X（推特）", "international": "X", "icon": "/assets/local/20260607TIEZDC.svg", "href": "https://x.com/xdebuginn" },
+    "discord": { "name": "Discord", "icon": "/assets/channel-logos/discord.svg", "href": "https://discord.gg/DhswyVyFvV" },
+    "youtube": { "name": "YouTube", "icon": "/assets/channel-logos/youtube.svg", "href": "https://www.youtube.com/@debuginn" },
     "reddit": { "name": "Reddit", "icon": "/assets/channel-logos/reddit.svg" },
-    "threads": { "name": "Threads", "icon": "/assets/channel-logos/threads.svg" },
-    "wechat": { "name": "微信公众号", "icon": "/assets/channel-logos/wechat.svg" },
-    "bilibili": { "name": "哔哩哔哩", "icon": "/assets/channel-logos/bilibili.svg" },
-    "tiktok": { "name": "TikTok", "icon": "/assets/channel-logos/tiktok.svg" },
-    "facebook": { "name": "Facebook", "icon": "/assets/channel-logos/facebook.svg" },
+    "threads": { "name": "Threads", "icon": "/assets/channel-logos/threads.svg", "href": "https://www.threads.com/@idebuginn" },
+    "wechat": { "name": "微信公众号", "footerName": "微信", "international": "WeChat", "icon": "/assets/channel-logos/wechat.svg", "code": "/assets/local/20260607OpjNs1.jpg" },
+    "bilibili": { "name": "哔哩哔哩", "traditional": "嗶哩嗶哩", "international": "Bilibili", "icon": "/assets/channel-logos/bilibili.svg", "href": "https://space.bilibili.com/238989334" },
+    "tiktok": { "name": "TikTok", "icon": "/assets/channel-logos/tiktok.svg", "href": "https://www.tiktok.com/@debuginn?_r=1&_t=ZP-9CO0hJezykI" },
+    "facebook": { "name": "Facebook", "icon": "/assets/channel-logos/facebook.svg", "href": "https://www.facebook.com/idebuginn/" },
     "wechat-channels": {
-      "name": "微信视频号", "icon": "/assets/channel-logos/wechat-channels.svg",
-      "code": "/assets/channel-codes/wechat-channels.jpg", "app": "微信"
+      "name": "微信视频号", "traditional": "微信視頻號", "international": "WeChat Channels", "icon": "/assets/channel-logos/wechat-channels.svg",
+      "code": "/assets/channel-codes/wechat-channels.jpg", "app": "微信", "internationalApp": "WeChat"
     },
     "kuaishou": {
-      "name": "快手", "icon": "/assets/channel-logos/kuaishou.svg",
+      "name": "快手", "international": "Kuaishou", "icon": "/assets/channel-logos/kuaishou.svg",
       "code": "/assets/channel-codes/kuaishou.jpg"
     },
     "douyin": {
-      "name": "抖音", "icon": "/assets/channel-logos/tiktok.svg",
+      "name": "抖音", "international": "Douyin", "icon": "/assets/channel-logos/tiktok.svg",
       "code": "/assets/channel-codes/douyin.jpg"
     },
     "instagram": {

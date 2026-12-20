@@ -1,0 +1,20 @@
+{{- $style := slice (resources.Get "css/footer-social.css") (resources.Get "css/channel-code.css") | resources.Concat "css/social.css" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}" />
+{{- with site.Params.social.groups }}
+<section class="footer-social footer-channels" aria-label="{{ T "socialLabel" }}">
+  {{- range $group := . }}
+    {{- $ids := index site.Data.channel_links.footer $group -}}
+    {{- if not $ids }}{{ errorf "Unknown or empty social group %q" $group }}{{ end -}}
+    {{- $label := T (printf "social%s" (title $group)) -}}
+    <div class="footer-channel-group" data-region="{{ $group }}" role="group" aria-label="{{ $label }}">
+      <span class="footer-channel-label" aria-hidden="true">{{ $label }}</span>
+      <div class="footer-channel-icons">
+        {{- range $ids }}
+          {{- partial "channel-link.html" (dict "key" . "footer" true) -}}
+        {{- end }}
+      </div>
+    </div>
+  {{- end }}
+</section>
+{{- end }}
+{{- partial "channel-dialog.html" . -}}

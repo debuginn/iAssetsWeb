@@ -1,0 +1,40 @@
+{{- $key := .key -}}
+{{- $platform := index site.Data.channel_links.platforms $key -}}
+{{- if not (and $platform.name $platform.icon (fileExists (path.Join "static" $platform.icon))) -}}
+  {{- errorf "Missing channel or icon for %q" $key -}}
+{{- end -}}
+{{- $lang := site.Language.Lang -}}
+{{- $name := $platform.name -}}
+{{- if .footer }}{{ $name = $platform.footerName | default $name }}{{ end -}}
+{{- $app := $platform.app -}}
+{{- if eq $lang "zh-hant" -}}
+  {{- $name = $platform.traditional | default $name -}}
+{{- else if ne $lang "zh" -}}
+  {{- $name = $platform.international | default $name -}}
+  {{- $app = $platform.internationalApp -}}
+{{- end -}}
+{{- $app = $app | default $name -}}
+{{- $image := dict -}}
+{{- if $platform.code -}}
+  {{- $image = imageConfig (path.Join "static" $platform.code) -}}
+{{- else if not (and .footer (hasPrefix $platform.href "https://")) -}}
+  {{- errorf "Missing scan image or footer URL for %q" $key -}}
+{{- end -}}
+<a class="{{ if .footer }}social-link footer-channel{{ else }}activity-channel-link channel-code{{ end }}"
+   data-channel="{{ $key }}" title="{{ $name }}"
+   {{- if $platform.code }}
+   href="{{ $platform.code }}" data-code-name="{{ $name }}" data-ratio="{{ $image.Width }} / {{ $image.Height }}"
+   aria-label="{{ replace (T "channelView") "{name}" $name }}" data-scan="{{ replace (T "channelScan") "{app}" $app }}"
+   {{- else }}
+   href="{{ $platform.href }}" target="_blank" rel="noopener noreferrer" aria-label="{{ $name }}"
+   {{- end }}>
+  {{- if .footer -}}
+    <img src="{{ $platform.icon }}" alt="" width="22" height="22" loading="lazy" decoding="async" />
+  {{- else -}}
+    <span class="activity-channel-logo"><img src="{{ $platform.icon }}" alt="" width="24" height="24" loading="lazy" decoding="async" /></span>
+    <span class="activity-channel-name">{{ $name }}</span>
+    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+      <path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zM14 18v-4h4m3 0v4h-3v3m-4-1v2m7-2v2"/>
+    </svg>
+  {{- end -}}
+</a>

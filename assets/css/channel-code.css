@@ -12,7 +12,7 @@
   outline-offset: 3px;
 }
 /* Keep the code marker beside the full name in the narrower article column. */
-.activity-detail-article { container-type: inline-size; }
+.activity-detail-article:has(.channel-code) { container-type: inline-size; }
 @container (max-width: 575px) {
   .activity-detail-article ul:has(> li > .activity-channel-link) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -42,7 +42,7 @@ html.channel-dialog-open { overflow: hidden; overscroll-behavior: none; scrollba
 .channel-dialog:not([open]) { display: none; }
 .channel-dialog::backdrop { background: rgb(8 13 27 / 60%); backdrop-filter: blur(5px); }
 .channel-panel { padding: 0 16px; }
-.channel-panel :is(header, footer) {
+.channel-heading, .channel-actions {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -51,7 +51,7 @@ html.channel-dialog-open { overflow: hidden; overscroll-behavior: none; scrollba
   padding-inline-start: 4px;
 }
 .channel-panel strong { font-size: 18px; }
-.channel-panel header button {
+.channel-heading button {
   display: grid;
   place-items: center;
   width: 40px;
@@ -109,18 +109,24 @@ html.channel-dialog-open { overflow: hidden; overscroll-behavior: none; scrollba
   margin: 0 auto;
   border-radius: 12px;
 }
-.channel-panel footer { font-size: 14px; color: var(--sub); }
-.channel-picture[aria-busy="true"] + footer #channel-hint {
+.channel-actions { padding-block: 10px; font-size: 14px; color: var(--sub); }
+#channel-hint { overflow-wrap: anywhere; }
+.channel-picture[aria-busy="true"] + .channel-actions #channel-hint {
   clip-path: inset(50%);
   width: 1px;
   height: 1px;
   overflow: hidden;
 }
 .channel-panel a[download] {
+  --activity-detail-action: var(--accent-fill);
   flex: none;
   padding: 10px 16px;
   text-decoration: none;
-  color: var(--activity-on-action, #fff);
+  color: var(--on-accent, #fff);
   transition-property: filter;
 }
 .channel-panel a[aria-disabled="true"] { opacity: .5; pointer-events: none; }
+@media (max-width: 380px) {
+  .channel-panel a[download] { max-width: 64%; padding-inline: 10px; overflow-wrap: anywhere; }
+  .channel-panel a[download] svg { flex: none; }
+}

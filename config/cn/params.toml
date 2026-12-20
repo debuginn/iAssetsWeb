@@ -1,6 +1,5 @@
 [social]
-  x = ''
-  telegram = ''
+  groups = ['china']
 
 [llms]
   enable = true
