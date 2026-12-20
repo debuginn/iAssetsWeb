@@ -9,7 +9,7 @@
 {{- $lb := "{{" -}}
 {{- $themeIndex := readFile "themes/pebble/layouts/index.html" -}}
 {{- $oldImg := printf `<img class="trust-logo" data-src="%s .src }}" alt="%s .alt }}" width="%s $imgWidth }}" height="%s $imgHeight }}" decoding="async" />` $lb $lb $lb $lb -}}
-{{- $newImg := printf `<img class="trust-logo" src="%s .src }}" alt="%s .alt }}" width="%s $imgWidth }}" height="%s $imgHeight }}" loading="lazy" decoding="async" />` $lb $lb $lb $lb -}}
+{{- $newImg := printf `%s partial "trust/logo.html" (dict "item" . "width" $imgWidth "height" $imgHeight) }}` $lb -}}
 {{- $define := printf "%s define \"main\" }}\n" $lb -}}
 {{- $tail := printf "\n%s end }}\n" $lb -}}
 {{- $imgParts := split $themeIndex $oldImg -}}

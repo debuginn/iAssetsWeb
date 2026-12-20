@@ -1,0 +1,14 @@
+{{- /* A sibling -dark asset opts into Pebble's existing theme switch. Keep
+       the catalog key unchanged and version both files by their contents. */ -}}
+{{- $src := .item.src -}}
+{{- $ext := path.Ext $src -}}
+{{- $dark := printf "%s-dark%s" (strings.TrimSuffix $ext $src) $ext -}}
+{{- $hasDark := fileExists (path.Join "static" $dark) -}}
+{{- if $hasDark -}}
+  {{- $src = printf "%s?v=%.12s" $src (sha256 (readFile (path.Join "static" $src))) -}}
+  {{- $dark = printf "%s?v=%.12s" $dark (sha256 (readFile (path.Join "static" $dark))) -}}
+{{- end -}}
+<img class="trust-logo{{ if $hasDark }} logo-mark-light{{ end }}" src="{{ $src }}" alt="{{ .item.alt }}" width="{{ .width }}" height="{{ .height }}" loading="lazy" decoding="async" />
+{{- if $hasDark -}}
+<img class="trust-logo logo-mark-dark" src="{{ $dark }}" alt="{{ .item.alt }}" width="{{ .width }}" height="{{ .height }}" loading="lazy" decoding="async" />
+{{- end -}}
