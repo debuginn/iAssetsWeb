@@ -1,0 +1,16 @@
+{{- $file := path.Join "static" .Destination -}}
+{{- if .IsBlock }}
+<figure>
+  <a href="{{ .Destination }}">
+{{- end -}}
+<img src="{{ .Destination }}" alt="{{ .PlainText }}" decoding="async"
+    {{- if and (not .IsBlock) .Title }} title="{{ .Title }}"{{ end }}
+    {{- if and (hasPrefix .Destination "/") (fileExists $file) }}
+      {{- with (try (images.Config $file)).Value }} width="{{ .Width }}" height="{{ .Height }}"{{ end }}
+    {{- end }}
+    {{ if eq .Ordinal 0 }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} />
+{{- if .IsBlock }}
+  </a>
+  {{- with .Title }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>
+{{- end -}}

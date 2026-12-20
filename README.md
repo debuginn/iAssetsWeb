@@ -43,6 +43,30 @@ python3 -m http.server 8080
 - 导航栏手动切换
 - URL `?lang=` 参数与语言目录入口
 
+## 通用文章详情页
+
+在对应语言的内容目录中新建 Markdown 文件。例如 `content/zh/guide.md` 会生成全球站的 `/zh/guide/`，大陆站的简中内容放在 `content/zh-cn/`。
+
+```markdown
++++
+title = "使用指南"
+type = "article"
+description = "这里填写可选的文章简介。"
++++
+
+## 新增账户 {#account}
+
+在「添加账户」里选择证券账户。
+
+![券商活动海报](/assets/partners/account-poster.webp "选择券商后查看活动")
+
+> 点击图片可以查看原图。
+```
+
+页面标题由 `title` 生成。正文的二级标题自动组成目录，省略 `{#account}` 时由 Hugo 生成锚点。没有二级标题或设置 `toc = false` 时隐藏目录。独立成段的图片可附图注，行内图片和自带链接的图片保留原有用法。
+
+默认返回当前语言首页，可用 `backHref` 和 `backLabel` 自定义。需要额外按钮时，在头部末尾添加 `[action]`，填写 `label` 和 `href`，可再填 `title` 和 `text`。仅商务合作页用 `kind = "partnership"` 代替 `href`，与首页共用邮件模板，见 [合作与生态](content/zh/partners.md)。
+
 ## 官网价格排期
 
 价格表由 Pebble 主题渲染。官网的常规价格放在 `config/_default/languages.toml`（中国大陆构建的中文覆盖在 `config/cn/languages.toml`），排期放在 `data/pricing_schedule.toml`。价格与各语言页面现有的 App Store 链接地区对应。

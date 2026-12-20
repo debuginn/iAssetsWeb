@@ -1,19 +1,21 @@
 +++
 title = "合作与生态"
-type = "partners"
+type = "article"
 description = "添加证券账户时，用户可以查看券商活动。在「探索」里，用户可以了解不同机构的业务与特色。"
-backLabel = "返回首页"
 navLabel = "展示位置"
-contactTitle = "如何合作"
-contactText = "欢迎来信介绍机构、合作想法和时间安排。如有海报或介绍页面，也可以附上链接。"
-contactLabel = "商务合作"
+
+[action]
+kind = "partnership"
+title = "如何合作"
+text = "欢迎来信介绍机构、合作想法和时间安排。如有海报或介绍页面，也可以附上链接。"
+label = "商务合作"
 +++
 
 ## 新增账户 {#account}
 
 添加证券账户时，点开带有活动标签的券商即可查看海报和参与条件。选择「已有证券账户」继续添加，或选择「前往开户」打开券商页面。
 
-![新增账户时的券商活动海报，底部有「已有证券账户」和「前往开户」两个入口](/assets/partners/account-poster.webp "查看券商活动海报大图")
+![新增账户时的券商活动海报，底部有「已有证券账户」和「前往开户」两个入口](/assets/partners/account-poster.webp)
 
 **合作素材**　竖版活动海报、活动时间和券商的官方开户链接。
 
@@ -21,7 +23,7 @@ contactLabel = "商务合作"
 
 在「探索」中点开机构卡片，可以了解银行或券商的主要业务和特色。同一主题下的多家机构也可以组成合集，方便用户逐一查看。
 
-![探索页中的机构介绍卡片和主题合集](/assets/partners/explore-card.webp "查看探索页面大图")
+![探索页中的机构介绍卡片和主题合集](/assets/partners/explore-card.webp)
 
 **合作素材**　机构标志、封面图、业务简介和官方详情页链接。
 

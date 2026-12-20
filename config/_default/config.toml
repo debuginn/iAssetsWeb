@@ -7,6 +7,10 @@ disableDefaultLanguageRedirect = true
 disableKinds = ['taxonomy', 'term', 'RSS']
 enableRobotsTXT = true
 
+[markup.goldmark.parser]
+  # Distinguish standalone figures from inline and linked images in render hooks.
+  wrapStandAloneImageWithinParagraph = false
+
 [permalinks.page]
   activities = '/act/:contentbasename/'
 

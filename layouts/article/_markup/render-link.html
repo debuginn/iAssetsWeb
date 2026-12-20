@@ -1,0 +1,8 @@
+{{- /* Hugo 0.147 also marks the image inside [![alt](img)](url) as a block.
+       Keep the author's link and strip only our own figure/zoom wrapper. */ -}}
+{{- $text := .Text -}}
+{{- if strings.Contains $text "<figure>" -}}
+  {{- $text = replaceRE `(?s)\s*<figure>\s*<a [^>]+>\s*(<img [^>]+>)\s*</a>.*?</figure>` "$1" $text -}}
+{{- end -}}
+<a href="{{ .Destination }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ $text | safeHTML }}</a>
+{{- /* No extra whitespace after inline links. */ -}}
