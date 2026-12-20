@@ -21,6 +21,10 @@ socialImageAlt = "知盈当父亲特别活动海报"
 socialImageWidth = 1086
 socialImageHeight = 1448
 
+[schedule]
+starts_at = "2026-09-20T00:00:00+08:00"
+ends_at = "2026-11-01T00:00:00+08:00"
+
 [[meta]]
 label = "活动时间"
 value = "截止 2026.10.31"

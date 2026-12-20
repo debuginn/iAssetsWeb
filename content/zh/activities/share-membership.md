@@ -21,6 +21,10 @@ socialImageAlt = "分享知盈领取永久会员活动海报"
 socialImageWidth = 1080
 socialImageHeight = 1440
 
+[schedule]
+starts_at = "2026-09-21T00:00:00+08:00"
+ends_at = "2026-11-01T00:00:00+08:00"
+
 [[meta]]
 label = "活动时间"
 value = "截止 2026.10.31"
