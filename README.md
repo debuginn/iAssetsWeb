@@ -85,6 +85,17 @@ original_price = "68"
 
 排期随网站发布，之后浏览器按设备时间自动更新价目表。关闭 JavaScript 时使用语言配置中的价格。未来价格包含在静态页面数据中，请在价格可公开时发布排期。全球站和中国大陆站共用这份配置，实际扣款以 App 内购买页面为准。
 
+## 活动页渠道
+
+在活动页头部启用 `channelButtons = true`，即可在 Markdown 列表里混排主页链接和扫码入口。
+
+```md
+- [哔哩哔哩](https://space.bilibili.com/238989334)
+- {{< channel-code "wechat-channels" >}}
+```
+
+在 [渠道配置](data/channel_links.json) 的 `platforms` 里维护名称和图标。外链按 `hosts` 匹配域名。扫码入口用平台标识读取 `code` 原图路径，扫码应用名称默认用平台名称，也可以通过 `app` 指定。同页共用一个弹窗，禁用脚本时仍能查看原图。快手码标注在 2028 年 12 月 19 日前有效，到期前需换图。
+
 ## 官网活动排期
 
 在 `content/zh/activities/<活动名>.md` 的 TOML 头部配置活动时间。长期活动省略整个 `[schedule]` 表。以下示例覆盖北京时间 10 月全月。

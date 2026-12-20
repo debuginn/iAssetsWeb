@@ -223,13 +223,13 @@ description = "版本体验、社区共创与限时权益，集中在这里查�
 
 [[home.activities.items]]
 date = "长期活动"
-poster = "/assets/activities/iassets-one-year-promise.png"
-posterAlt = "知盈一年之约活动海报"
+poster = "/assets/activities/iassets-one-year-promise.png?v=2"
+posterAlt = "知盈一年之约，国内 9 选 5 或海外 8 选 4"
 posterWidth = 1086
 posterHeight = 1448
 title = "一年之约。"
 subtitle = "限量 100 份，先领一年会员，满一年再领永久。"
-note = "任选一个渠道关注账号并持续一年，核验后领取永久会员。"
+note = "国内平台任选 5 个，或海外平台任选 4 个，持续关注满一年后核验。"
 detailUrl = "/zh/act/one-year-promise/"
 ctaLabel = "查看活动详情"
 ctaHint = "完整规则、领取方式与注意事项，请以详情页说明为准。"

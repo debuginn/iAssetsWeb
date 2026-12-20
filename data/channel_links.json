@@ -10,7 +10,26 @@
     "youtube": { "name": "YouTube", "icon": "/assets/channel-logos/youtube.svg" },
     "reddit": { "name": "Reddit", "icon": "/assets/channel-logos/reddit.svg" },
     "threads": { "name": "Threads", "icon": "/assets/channel-logos/threads.svg" },
-    "wechat": { "name": "微信公众号", "icon": "/assets/channel-logos/wechat.svg" }
+    "wechat": { "name": "微信公众号", "icon": "/assets/channel-logos/wechat.svg" },
+    "bilibili": { "name": "哔哩哔哩", "icon": "/assets/channel-logos/bilibili.svg" },
+    "tiktok": { "name": "TikTok", "icon": "/assets/channel-logos/tiktok.svg" },
+    "facebook": { "name": "Facebook", "icon": "/assets/channel-logos/facebook.svg" },
+    "wechat-channels": {
+      "name": "微信视频号", "icon": "/assets/channel-logos/wechat-channels.svg",
+      "code": "/assets/channel-codes/wechat-channels.jpg", "app": "微信"
+    },
+    "kuaishou": {
+      "name": "快手", "icon": "/assets/channel-logos/kuaishou.svg",
+      "code": "/assets/channel-codes/kuaishou.jpg"
+    },
+    "douyin": {
+      "name": "抖音", "icon": "/assets/channel-logos/tiktok.svg",
+      "code": "/assets/channel-codes/douyin.jpg"
+    },
+    "instagram": {
+      "name": "Instagram", "icon": "/assets/channel-logos/instagram.svg",
+      "code": "/assets/channel-codes/instagram.jpg"
+    }
   },
   "hosts": {
     "weibo.com": "weibo",
@@ -30,6 +49,9 @@
     "reddit.com": "reddit",
     "threads.com": "threads",
     "threads.net": "threads",
-    "mp.weixin.qq.com": "wechat"
+    "mp.weixin.qq.com": "wechat",
+    "space.bilibili.com": "bilibili",
+    "tiktok.com": "tiktok",
+    "facebook.com": "facebook"
   }
 }
