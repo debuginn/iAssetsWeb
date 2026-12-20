@@ -1,6 +1,14 @@
 # iAssetsWeb
 
-iAssets 官网落地页（SparkMemos 风格蓝白渐变版）。
+iAssets 官网采用 Pebble 主题，全球站和大陆站共用知盈品牌配色。
+
+## 外观与导航图标
+
+`config/_default/params.toml` 中的 `[colors.light]` 和 `[colors.dark]` 分别设置浅色和深色外观。两种外观都用 `#3566E9` 作为主按钮底色，链接和选中项文字由 `secondary` 独立控制。
+
+`[assets]` 下的 `navLogos` 按顺序列出导航图标，首张为静态首帧，`navLogoIntervalMs` 控制切换间隔，默认 5000 毫秒。删除列表即可恢复静态站点图标。页脚、标签页和分享图片沿用 `logo`。
+
+导航栏按 40 像素显示图标。新增款式时，将方形原图导出为保留透明通道和色彩配置的三倍图，再将路径写入列表。示例命令为 `cwebp -resize 120 120 -q 94 -m 6 -metadata icc Classic.png -o static/assets/nav-logos/classic.webp`。
 
 ## 预览
 

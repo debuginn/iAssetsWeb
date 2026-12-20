@@ -3,7 +3,52 @@
   logoAlt = 'iAssets logo'
   brandName = 'iAssets'
   downloadQr = '/assets/local/20260607huIkvB.png'
-  version = 'v20261220-activities'
+  version = 'v20261220-brand'
+  navLogoIntervalMs = 5000
+  navLogos = [
+    '/assets/nav-logos/classic.webp',
+    '/assets/nav-logos/black-gold.webp',
+    '/assets/nav-logos/default.webp',
+    '/assets/nav-logos/fabric.webp',
+    '/assets/nav-logos/rainbow.webp',
+    '/assets/nav-logos/chrome.webp',
+    '/assets/nav-logos/frosted-glass.webp',
+    '/assets/nav-logos/grass.webp',
+    '/assets/nav-logos/aluminum.webp',
+    '/assets/nav-logos/family.webp',
+    '/assets/nav-logos/family-girl.webp',
+    '/assets/nav-logos/sand.webp',
+    '/assets/nav-logos/snow.webp',
+  ]
+
+[colors]
+  style = 'neutral'
+
+[colors.light]
+  primary = '#3566E9'
+  secondary = '#2957CC'
+  onPrimary = '#FFFFFF'
+  background = '#F2F2F7'
+  card = '#FFFFFF'
+  text = '#1C1C1E'
+  sub = '#5E636F'
+  line = '#DFE0E7'
+  edge = '#CBCDD7'
+  chip = '#F2F5FE'
+  active = '#E6EDFF'
+
+[colors.dark]
+  primary = '#3566E9'
+  secondary = '#8CAEFF'
+  onPrimary = '#FFFFFF'
+  background = '#101114'
+  card = '#1C1C1E'
+  text = '#F5F5F7'
+  sub = '#B6BAC5'
+  line = '#34353B'
+  edge = '#505059'
+  chip = '#1F2636'
+  active = '#2E3A5B'
 
 [theme]
   version = 'v1.1.0'
