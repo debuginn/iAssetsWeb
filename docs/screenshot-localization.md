@@ -19,8 +19,13 @@ against 560,000 in assets and 120,000 in liabilities.
 Populate the memory-only ledger with matching group totals for `assets`
 and `history`. Use a fresh launch for each language and appearance.
 
-Capture each scene on an iPhone 17 simulator without device bezels. The only
-personal visual authorized here is the Dev avatar rendered inside the app.
+Capture the screens without device bezels on an iPhone 17 simulator by default.
+For Thai (`th`) and Hindi (`hi`) `markets`, use an iPhone 17 Pro Max simulator
+in both appearances. The taller rows need extra space above the search bar.
+Keep the list at the top and check that NVDA through AMD are fully visible,
+including their logos, prices and percentage changes.
+
+Only the Dev avatar rendered inside the app is authorized here.
 Never include a profile original, a real ledger or device metadata in the site.
 
 Before capturing `markets`, seed only the isolated simulator's stock logo cache
@@ -61,7 +66,9 @@ coverage and broken links. The browser selects the appropriate asset using
 over system appearance. Verify a fresh load, theme changes and reloads, carousel
 navigation, the three feature screens, and the deferred download images.
 
-The input screen is 1206 × 2622 pixels. The importer emits a bare 804 × 1748
+The default input is 1206 × 2622 pixels. The four Pro Max captures must be
+1320 × 2868 pixels. Their individual `phoneCrop` values override the default
+in the manifest and describe the full screen. The importer emits a bare 804 × 1748
 WebP with a content hash in the URL. Pebble's optional
 `assets.screenshotFrame = "phone"` renders an SVG shell at display size,
 with a separate rounded screen mask. This keeps the device edge independent

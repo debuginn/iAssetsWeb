@@ -17,8 +17,8 @@ height = 1748
 alt = "ภาพหน้าจอแอป iAssets 1"
 
 [[home.hero.fanImages]]
-src = "/assets/screenshots/1.1.1/th/markets.light.af7907a3ae4c.webp"
-srcDark = "/assets/screenshots/1.1.1/th/markets.dark.705156c4cc83.webp"
+src = "/assets/screenshots/1.1.1/th/markets.light.dccec703fe4a.webp"
+srcDark = "/assets/screenshots/1.1.1/th/markets.dark.f7fd771058db.webp"
 width = 804
 height = 1748
 alt = "ภาพหน้าจอแอป iAssets 2"
@@ -196,8 +196,8 @@ height = 1748
 alt = "พื้นหลังดาวน์โหลด iAssets 2"
 
 [[home.download.backdrop.images]]
-src = "/assets/screenshots/1.1.1/th/markets.light.af7907a3ae4c.webp"
-srcDark = "/assets/screenshots/1.1.1/th/markets.dark.705156c4cc83.webp"
+src = "/assets/screenshots/1.1.1/th/markets.light.dccec703fe4a.webp"
+srcDark = "/assets/screenshots/1.1.1/th/markets.dark.f7fd771058db.webp"
 width = 804
 height = 1748
 alt = "พื้นหลังดาวน์โหลด iAssets 3"

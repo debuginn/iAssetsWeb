@@ -27,6 +27,9 @@ APP_CODES = {"zh": "zh-Hans", "zh-hant": "zh-Hant", "pt-br": "pt-BR", "pt-pt": "
 LOCALES = {lang: APP_CODES.get(lang, lang) for lang in mapping["LOCALES"]}
 VERSION = "1.1.1"
 PNG_SIZE, WEB_SIZE = (1206, 2622), (804, 1748)
+# Taller rows in these locales need the Pro Max viewport above the search bar.
+PRO_MAX_MARKETS = {"th", "hi"}
+PRO_MAX_SIZE = (1320, 2868)
 ENCODER = ["cwebp", "-quiet", "-resize", *map(str, WEB_SIZE), "-sharp_yuv", "-q", "91"]
 MANIFEST = ROOT / "docs/screenshot-assets.json"
 
@@ -73,10 +76,11 @@ def import_locale(lang, source_root, encoder_id, prepare):
     assets, files = {}, {}
     for scene in SCENES:
         pair = {}
+        dimensions = PRO_MAX_SIZE if scene == "markets" and lang in PRO_MAX_MARKETS else PNG_SIZE
         for mode in ("light", "dark"):
             relative = f"{mode}/{scene}.png"
             source = (source_root / lang / relative).read_bytes()
-            validate_image(source, "PNG", PNG_SIZE, f"{lang}/{relative}", mode)
+            validate_image(source, "PNG", dimensions, f"{lang}/{relative}", mode)
             key = hashlib.sha256(encoder_id + source).hexdigest()
             digest, data = encode(source, source_root / f".webp-{VERSION}", key, prepare)
             src = f"/assets/screenshots/{VERSION}/{lang}/{scene}.{mode}.{digest[:12]}.webp"
@@ -85,6 +89,8 @@ def import_locale(lang, source_root, encoder_id, prepare):
                 "bytes": len(data), "sha256": digest, "sourceLocale": LOCALES[lang],
                 "sourceFile": relative, "sourceMD5": hashlib.md5(source).hexdigest(),
             }
+            if dimensions != PNG_SIZE:
+                pair[mode]["phoneCrop"] = [0, 0, *dimensions]
             files[ROOT / "static" / src.lstrip("/")] = data
         if pair["light"]["sha256"] == pair["dark"]["sha256"]:
             raise ValueError(f"Identical light and dark screenshots: {lang}/{scene}")

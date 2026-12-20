@@ -824,23 +824,35 @@
         }
       },
       "markets": {
-        "src": "/assets/screenshots/1.1.1/th/markets.light.af7907a3ae4c.webp",
+        "src": "/assets/screenshots/1.1.1/th/markets.light.dccec703fe4a.webp",
         "width": 804,
         "height": 1748,
-        "bytes": 74276,
-        "sha256": "af7907a3ae4c3b62d32c1f697fcf4922e91062398d36951c08e36c1a6bcd4279",
+        "bytes": 70404,
+        "sha256": "dccec703fe4a904ae7576ef8587d0eeca74eeb123fb1592b595142f230f766ca",
         "sourceLocale": "th",
         "sourceFile": "light/markets.png",
-        "sourceMD5": "e07b72e57fcbc3b6179b6336f0a6d143",
+        "sourceMD5": "e6ca4ba2f16fd2e42b066404720d7758",
+        "phoneCrop": [
+          0,
+          0,
+          1320,
+          2868
+        ],
         "dark": {
-          "src": "/assets/screenshots/1.1.1/th/markets.dark.705156c4cc83.webp",
+          "src": "/assets/screenshots/1.1.1/th/markets.dark.f7fd771058db.webp",
           "width": 804,
           "height": 1748,
-          "bytes": 73740,
-          "sha256": "705156c4cc834b7ddc07dce76170719aeeb3302128cb113b596565780040965f",
+          "bytes": 69558,
+          "sha256": "f7fd771058db324668cc473db0c43c2f98545d6645bfeec0672a82822490a5c6",
           "sourceLocale": "th",
           "sourceFile": "dark/markets.png",
-          "sourceMD5": "85385143b7f577c78780ebbbca271337"
+          "sourceMD5": "491ccfcbdad350066eebd7eca78753f6",
+          "phoneCrop": [
+            0,
+            0,
+            1320,
+            2868
+          ]
         }
       },
       "history": {
@@ -2386,23 +2398,35 @@
         }
       },
       "markets": {
-        "src": "/assets/screenshots/1.1.1/hi/markets.light.8386d09d64fe.webp",
+        "src": "/assets/screenshots/1.1.1/hi/markets.light.704274a5c5d0.webp",
         "width": 804,
         "height": 1748,
-        "bytes": 74198,
-        "sha256": "8386d09d64fe3923556c569a91142dce834c0b5ab6dae81ba9fc3b2287ea6ad8",
+        "bytes": 70308,
+        "sha256": "704274a5c5d0c85ad932166e16aa6dccff924d37f2c676eb5f59d4e3dec11579",
         "sourceLocale": "hi",
         "sourceFile": "light/markets.png",
-        "sourceMD5": "192caaf15b89f3ef50f0b8b722ebc06a",
+        "sourceMD5": "da6f459057362c01d73fd8b5e8b59895",
+        "phoneCrop": [
+          0,
+          0,
+          1320,
+          2868
+        ],
         "dark": {
-          "src": "/assets/screenshots/1.1.1/hi/markets.dark.6bf857c48c8e.webp",
+          "src": "/assets/screenshots/1.1.1/hi/markets.dark.2fb8b76fe7c2.webp",
           "width": 804,
           "height": 1748,
-          "bytes": 73718,
-          "sha256": "6bf857c48c8e07ca70334d115c3f2cc5818451bfa92c8fbb0cf96067dfe5a4ea",
+          "bytes": 69508,
+          "sha256": "2fb8b76fe7c2f40bb9ae23e79c7bbfd6e5476f182461669b295bb97a392df6be",
           "sourceLocale": "hi",
           "sourceFile": "dark/markets.png",
-          "sourceMD5": "f12103306bc85a830bf993f50607e1d8"
+          "sourceMD5": "4c3b8e9b40464444f421c6aebc30ed23",
+          "phoneCrop": [
+            0,
+            0,
+            1320,
+            2868
+          ]
         }
       },
       "history": {
