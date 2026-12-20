@@ -6,20 +6,20 @@ eyebrow = "长期活动"
 hideOverview = true
 tocBelowPoster = true
 channelButtons = true
-poster = "/assets/activities/iassets-one-year-promise.png?v=2"
+poster = "/assets/activities/iassets-one-year-promise.png?v=3"
 posterAlt = "知盈一年之约，国内 9 选 5 或海外 8 选 4"
-posterWidth = 1086
-posterHeight = 1448
+posterWidth = 1055
+posterHeight = 1491
 posterLabel = "活动海报"
 accent = "#2f80c7"
 backHref = "/zh/#activities"
 backLabel = "返回近期活动"
 layout = "single"
 type = "activities"
-socialImage = "/assets/activities/iassets-one-year-promise.png?v=2"
+socialImage = "/assets/activities/iassets-one-year-promise.png?v=3"
 socialImageAlt = "知盈一年之约，国内 9 选 5 或海外 8 选 4"
-socialImageWidth = 1086
-socialImageHeight = 1448
+socialImageWidth = 1055
+socialImageHeight = 1491
 
 [[meta]]
 label = "活动权益"
@@ -39,7 +39,7 @@ value = "限量 100 份"
 
 [actions.primary]
 label = "查看海报原图"
-href = "/assets/activities/iassets-one-year-promise.png?v=2"
+href = "/assets/activities/iassets-one-year-promise.png?v=3"
 
 [actions.secondary]
 label = "回到近期活动"
