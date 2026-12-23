@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate institution coverage and exercise the real Hugo localization partial.
 
-Requires Python 3.11+ and Hugo >= 0.147.1. Use --data-only to skip rendering.
+Requires Python 3.11+ and Hugo >= 0.173.0. Use --data-only to skip rendering.
 All render fixtures live in a temporary directory; the site is not modified.
 """
 from __future__ import annotations
@@ -103,13 +103,14 @@ def fixtures(catalog: dict) -> list[dict]:
 def run_hugo(hugo: str, cases: list[dict], expected_error: bool = False) -> None:
     with tempfile.TemporaryDirectory(prefix="iassets-trust-i18n-") as directory:
         root = Path(directory)
-        for path in ("content", "data", "layouts/partials/trust"):
+        for path in ("content", "data", "layouts/partials/trust", "layouts/partials/compat"):
             (root / path).mkdir(parents=True, exist_ok=True)
-        (root / "hugo.toml").write_text('baseURL = "https://example.org/"\ndefaultContentLanguage = "en"\n', encoding="utf-8")
+        (root / "hugo.toml").write_text('baseURL = "https://example.org/"\ndefaultContentLanguage = "en"\ndisableKinds = ["taxonomy", "term", "RSS"]\n', encoding="utf-8")
         (root / "content/_index.md").write_text('+++\ntitle = "Test"\n+++\n', encoding="utf-8")
         (root / "data/cases.json").write_text(json.dumps(cases, ensure_ascii=False), encoding="utf-8")
         shutil.copyfile(PARTIAL, root / "layouts/partials/trust/localize.html")
-        (root / "layouts/index.html").write_text('''{{- range site.Data.cases -}}
+        shutil.copyfile(ROOT / "themes/pebble/layouts/partials/compat/data.html", root / "layouts/partials/compat/data.html")
+        (root / "layouts/index.html").write_text('''{{- range (partial "compat/data.html" site).cases -}}
   {{- $before := jsonify .trust -}}
   {{- $actual := partial "trust/localize.html" . -}}
   {{- if ne (jsonify $actual) (jsonify .expected) -}}
@@ -143,7 +144,7 @@ def main() -> None:
         return
     hugo = shutil.which("hugo")
     if not hugo:
-        raise SystemExit("Hugo is required for render tests. Install Hugo >= 0.147.1 or use --data-only.")
+        raise SystemExit("Hugo is required for render tests. Install Hugo >= 0.173.0 or use --data-only.")
     cases = fixtures(catalog)
     run_hugo(hugo, cases)
     for names in ({}, {"en": ""}, {"en": " \t"}):

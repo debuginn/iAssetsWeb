@@ -1,4 +1,4 @@
-{{- $templates := .Data.partnership_mail -}}
+{{- $templates := (partial "compat/data.html" .).partnership_mail -}}
 {{- $draft := index $templates .Language.Lang | default $templates.en -}}
 {{- /* A mailto subject is one line. Encode body breaks as CRLF and spaces as %20. */ -}}
 {{- $subject := replaceRE "[\r\n]+" " " (strings.TrimSpace $draft.subject) -}}

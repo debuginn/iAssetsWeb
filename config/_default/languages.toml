@@ -1,5 +1,5 @@
 [en]
-languageName = 'English'
+label = 'English'
 weight = 1
 
 [en.outputs]
@@ -14,7 +14,7 @@ yearly = '2.99'
 lifetime = '9.99'
 
 [zh]
-languageName = '中文简体'
+label = '中文简体'
 weight = 2
 
 [[zh.menus.main]]
@@ -51,7 +51,7 @@ yearly = '9.9'
 lifetime = '68'
 
 [zh-hant]
-languageName = '中文繁體'
+label = '中文繁體'
 weight = 3
 
 [zh-hant.params.assets]
@@ -63,7 +63,7 @@ yearly = '90'
 lifetime = '320'
 
 [ja]
-languageName = '日本語'
+label = '日本語'
 weight = 4
 
 [ja.params.assets]
@@ -75,7 +75,7 @@ yearly = '500'
 lifetime = '1500'
 
 [ko]
-languageName = '한국어'
+label = '한국어'
 weight = 5
 
 [ko.params.assets]
@@ -87,9 +87,9 @@ yearly = '4400'
 lifetime = '17000'
 
 [th]
-languageName = 'ไทย'
+label = 'ไทย'
 weight = 6
-languageDirection = 'ltr'
+direction = 'ltr'
 [th.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
 [th.params.pricing]
@@ -98,7 +98,7 @@ yearly = '99'
 lifetime = '399'
 
 [vi]
-languageName = 'Tiếng Việt'
+label = 'Tiếng Việt'
 weight = 7
 [vi.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -108,7 +108,7 @@ yearly = '99000'
 lifetime = '299000'
 
 [ms]
-languageName = 'Bahasa Melayu'
+label = 'Bahasa Melayu'
 weight = 8
 [ms.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -118,7 +118,7 @@ yearly = '14.9'
 lifetime = '49.9'
 
 [de]
-languageName = 'Deutsch'
+label = 'Deutsch'
 weight = 9
 [de.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -128,7 +128,7 @@ yearly = '2.99'
 lifetime = '9.99'
 
 [fr]
-languageName = 'Français'
+label = 'Français'
 weight = 10
 [fr.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -138,7 +138,7 @@ yearly = '2.99'
 lifetime = '9.99'
 
 [it]
-languageName = 'Italiano'
+label = 'Italiano'
 weight = 11
 [it.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -148,7 +148,7 @@ yearly = '2.99'
 lifetime = '9.99'
 
 [es]
-languageName = 'Español'
+label = 'Español'
 weight = 12
 [es.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -158,7 +158,7 @@ yearly = '2.99'
 lifetime = '9.99'
 
 [nl]
-languageName = 'Nederlands'
+label = 'Nederlands'
 weight = 13
 [nl.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -168,7 +168,7 @@ yearly = '2.99'
 lifetime = '9.99'
 
 [pt-br]
-languageName = 'Português (Brasil)'
+label = 'Português (Brasil)'
 weight = 14
 [pt-br.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -178,9 +178,9 @@ yearly = '19.9'
 lifetime = '59.9'
 
 [ar]
-languageName = 'العربية'
+label = 'العربية'
 weight = 15
-languageDirection = 'rtl'
+direction = 'rtl'
 [ar.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
 [ar.params.pricing]
@@ -189,7 +189,7 @@ yearly = '12.99'
 lifetime = '39.99'
 
 [id]
-languageName = 'Bahasa Indonesia'
+label = 'Bahasa Indonesia'
 weight = 16
 [id.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -199,7 +199,7 @@ yearly = '49000'
 lifetime = '199000'
 
 [hi]
-languageName = 'हिन्दी'
+label = 'हिन्दी'
 weight = 17
 [hi.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -209,7 +209,7 @@ yearly = '299'
 lifetime = '999'
 
 [tr]
-languageName = 'Türkçe'
+label = 'Türkçe'
 weight = 18
 [tr.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -219,7 +219,7 @@ yearly = '149.99'
 lifetime = '499.99'
 
 [pl]
-languageName = 'Polski'
+label = 'Polski'
 weight = 19
 [pl.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -229,7 +229,7 @@ yearly = '14.99'
 lifetime = '49.99'
 
 [sv]
-languageName = 'Svenska'
+label = 'Svenska'
 weight = 20
 [sv.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -239,7 +239,7 @@ yearly = '39'
 lifetime = '129'
 
 [da]
-languageName = 'Dansk'
+label = 'Dansk'
 weight = 21
 [da.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -249,7 +249,7 @@ yearly = '29'
 lifetime = '89'
 
 [nb]
-languageName = 'Norsk bokmål'
+label = 'Norsk bokmål'
 weight = 22
 [nb.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -259,7 +259,7 @@ yearly = '39'
 lifetime = '129'
 
 [fi]
-languageName = 'Suomi'
+label = 'Suomi'
 weight = 23
 [fi.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -269,7 +269,7 @@ yearly = '2.99'
 lifetime = '9.99'
 
 [cs]
-languageName = 'Čeština'
+label = 'Čeština'
 weight = 24
 [cs.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -279,7 +279,7 @@ yearly = '79'
 lifetime = '249'
 
 [ro]
-languageName = 'Română'
+label = 'Română'
 weight = 25
 [ro.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -289,7 +289,7 @@ yearly = '14.99'
 lifetime = '49.99'
 
 [ru]
-languageName = 'Русский'
+label = 'Русский'
 weight = 26
 [ru.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -299,7 +299,7 @@ yearly = '249'
 lifetime = '899'
 
 [uk]
-languageName = 'Українська'
+label = 'Українська'
 weight = 27
 [uk.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -309,7 +309,7 @@ yearly = '3.99'
 lifetime = '11.99'
 
 [hu]
-languageName = 'Magyar'
+label = 'Magyar'
 weight = 28
 [hu.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -319,7 +319,7 @@ yearly = '1490'
 lifetime = '4490'
 
 [el]
-languageName = 'Ελληνικά'
+label = 'Ελληνικά'
 weight = 29
 [el.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -329,7 +329,7 @@ yearly = '2.99'
 lifetime = '9.99'
 
 [pt-pt]
-languageName = 'Português (Portugal)'
+label = 'Português (Portugal)'
 weight = 30
 [pt-pt.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
@@ -339,9 +339,9 @@ yearly = '2.99'
 lifetime = '9.99'
 
 [he]
-languageName = 'עברית'
+label = 'עברית'
 weight = 31
-languageDirection = 'rtl'
+direction = 'rtl'
 [he.params.assets]
 downloadQr = '/assets/local/20260607weNLvY.png'
 [he.params.pricing]

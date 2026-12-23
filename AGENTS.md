@@ -4,7 +4,7 @@ This file provides guidance to Codex (Codex.ai/code) when working with code in t
 
 ## Development
 
-**Prerequisites:** Hugo >= 0.147.1 (no npm dependencies — scripts just wrap Hugo CLI)
+**Prerequisites:** Hugo >= 0.173.0 (no npm dependencies — scripts just wrap Hugo CLI)
 
 ```bash
 npm run dev        # hugo server --disableFastRender

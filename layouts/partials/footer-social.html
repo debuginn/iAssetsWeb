@@ -1,7 +1,7 @@
 {{- $style := slice (resources.Get "css/footer-social.css") (resources.Get "css/channel-code.css") | resources.Concat "css/social.css" | minify | fingerprint -}}
 <link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}" />
 {{- /* Use the localized homepage's storefront on every page, including articles. */ -}}
-{{- $markets := site.Data.channel_links.footer -}}
+{{- $markets := (partial "compat/data.html" site).channel_links.footer -}}
 {{- $store := urls.Parse site.Home.Params.home.download.ctahref -}}
 {{- $market := lower (index (split $store.Path "/") 1) -}}
 {{- $ids := index $markets $market | default $markets.default -}}

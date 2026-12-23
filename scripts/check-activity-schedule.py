@@ -81,7 +81,7 @@ def check_site(dest, env, clock, pages, featured):
         if "redemption" in page:
             assert detail.redeem == visible, f"{where} redemption"
         for alias in page.get("aliases", []):
-            redirect = (dest / alias.lstrip("/") / "index.html").read_text(encoding="utf-8")
+            redirect = (dest / "zh" / alias.removeprefix("/zh/").lstrip("/") / "index.html").read_text(encoding="utf-8")
             assert 'http-equiv="refresh"' in redirect and f'{url}"' in redirect, f"{where} {alias}"
 
 

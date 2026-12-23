@@ -1,5 +1,5 @@
 {{- $key := .key -}}
-{{- $platform := index site.Data.channel_links.platforms $key -}}
+{{- $platform := index (partial "compat/data.html" site).channel_links.platforms $key -}}
 {{- if not (and $platform.name $platform.icon (fileExists (path.Join "static" $platform.icon))) -}}
   {{- errorf "Missing channel or icon for %q" $key -}}
 {{- end -}}

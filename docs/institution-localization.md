@@ -29,7 +29,7 @@ Examples of first-party naming references used for additional translations:
 
 ## Checks
 
-Requires Python 3.11+; rendering checks additionally require Hugo >= 0.147.1.
+Requires Python 3.11+; rendering checks additionally require Hugo >= 0.173.0.
 
 ```sh
 # Validate the catalog against every homepage, without rendering.

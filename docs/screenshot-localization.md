@@ -60,7 +60,7 @@ hugo --destination /tmp/iassets-web-global
 hugo --environment cn --destination /tmp/iassets-web-cn
 ```
 
-Use Hugo 0.147.1 as pinned in the CN workflow. Check both builds for language
+Use Hugo 0.173.0 as pinned in the CN workflow. Check both builds for language
 coverage and broken links. The browser selects the appropriate asset using
 `picture`. Manual theme selection and the stored preference take precedence
 over system appearance. Verify a fresh load, theme changes and reloads, carousel

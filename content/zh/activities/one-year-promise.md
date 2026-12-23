@@ -1,6 +1,6 @@
 +++
 title = "一年之约，用知盈记录财富增长"
-aliases = ["/zh/activities/one-year-promise/"]
+aliases = ["/activities/one-year-promise/"]
 description = "国内平台任选 5 个，或海外平台任选 4 个，关注后领取一年会员。持续关注满一年，经核验后领取永久会员。限量 100 份。"
 eyebrow = "长期活动"
 hideOverview = true
