@@ -13,9 +13,7 @@ case "$variant" in
 esac
 export BUILD_VERSION_DATE=$(date +%Y%m%d)
 export HUGO_PARAMS_ASSETS_VERSION="$BUILD_VERSION_DATE$(git rev-parse --short=7 HEAD)"
-# The theme label links to that theme rather than the consuming site.
-revision=$(git -C themes/pebble rev-parse --short=7 HEAD)
-export HUGO_PARAMS_THEME_VERSION="$BUILD_VERSION_DATE$revision"
+export HUGO_PARAMS_BUILDVERSION="$HUGO_PARAMS_ASSETS_VERSION"
 if [ -n "$out" ]; then
   hugo --destination "$out" "$@"
   scripts/write-build-version.sh "$out"

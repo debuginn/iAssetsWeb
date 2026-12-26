@@ -1,3 +1,5 @@
+buildVersion = ""
+
 [assets]
   logo = '/assets/local/20260607h41bVQ.png'
   logoAlt = 'iAssets logo'
