@@ -57,3 +57,7 @@ Hero carousel images are organized per language to show locale-appropriate scree
 Language detection runs client-side in `themes/pebble/static/app.js` using `navigator.language`. On first visit, users are redirected to their language's URL prefix. Language preference is stored in `localStorage`. The `runtime-config.html` partial generates the JS map used for this routing.
 
 Hugo maps 8 URL prefixes: `en`, `zh`, `tw`, `hk`, `mo`, `sg`, `ja`, `ko` — where `tw`, `hk`, `mo`, `sg` are regional aliases for `zh-hant`.
+
+## Release versioning
+
+Use the automatic date + short commit build identifier. Preserve historical tags and framework/module version compatibility.

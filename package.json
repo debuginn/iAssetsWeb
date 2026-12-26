@@ -2,9 +2,9 @@
   "name": "iassets-web",
   "private": true,
   "scripts": {
-    "build": "hugo",
-    "dev": "hugo server --disableFastRender",
-    "build:cn": "hugo --environment cn --destination public-cn",
-    "check": "hugo --destination /tmp/iassets-hugo-check"
+    "build": "scripts/build.sh global",
+    "dev": "scripts/build.sh dev",
+    "build:cn": "scripts/build.sh cn",
+    "check": "scripts/build.sh check"
   }
 }
