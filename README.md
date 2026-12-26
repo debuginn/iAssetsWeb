@@ -117,3 +117,7 @@ ends_at = "2026-11-01T00:00:00+08:00"
 时间要带时区并加引号。开始时刻生效，结束时刻停止，允许只填一项。首页 `content/zh/_index.md` 的 `detailUrl` 填完整站内路径 `/zh/act/<活动名>/`，`date` 只负责展示。不要使用 Hugo 的 `expiryDate`，以便保留历史页面和旧链接。
 
 过期活动从首页和目录移除，详情显示结束提示并关闭兑奖。浏览器按设备时间更新已打开的页面，关闭 JavaScript 时以构建状态为准。排期会随静态页面公开。运行 `python3 scripts/check-activity-schedule.py` 可用仓库 CI 版本的 Hugo 校验全球站和大陆站的起止边界及旧链接。
+
+## Build version
+
+Production builds publish `/build-version.json` with `YYYYMMDD` plus the short Git commit and the full source commit. Versions are generated during the build; no manual semantic version bump is required.

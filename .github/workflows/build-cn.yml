@@ -21,7 +21,7 @@ jobs:
           hugo-version: '0.173.0'
 
       - name: Build CN
-        run: hugo --environment cn --destination public-cn
+        run: scripts/build.sh cn
 
       - name: Deploy to cn branch
         uses: peaceiris/actions-gh-pages@v4
