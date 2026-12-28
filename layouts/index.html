@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{- /*
   Site override of the pebble homepage body. Every section still comes from
-  themes/pebble/layouts/index.html. The only rewrite is the partner/trust
+  themes/pebble/layouts/index.html. The site adds its series before download and customizes the partner/trust
   strip: logos use a real src (so they render with JavaScript disabled) plus
   loading="lazy" and decoding="async", and the section is removed from
   data-img-chain so runImageChain does not wait on it.
@@ -26,6 +26,11 @@
 {{- $body = strings.TrimSuffix $tail $body -}}
 {{- $body = replace $body `class="section trust-strip" data-img-chain="8"` `class="section trust-strip"` -}}
 {{- $body = replace $body $oldImg $newImg -}}
+{{- $download := printf "%s- with $home.download }}" $lb -}}
+{{- if ne (len (split $body $download)) 2 -}}
+  {{- errorf "pebble download marker changed; update the homepage series insertion" -}}
+{{- end -}}
+{{- $body = replace $body $download (printf "%s partial \"series.html\" . }}%s" $lb $download) -}}
 {{- $name := printf "layouts/index.trust-logos.%s.html" .Language.Lang -}}
 {{- $rendered := $body | resources.FromString $name | resources.ExecuteAsTemplate $name . -}}
 {{ $rendered.Content | safeHTML }}

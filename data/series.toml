@@ -1,0 +1,42 @@
+enabled = true
+
+[[episodes]]
+id = "savings"
+order = 10
+published = true
+duration = "02:14"
+[episodes.title]
+zh = "我也有存款"
+zh-hant = "我也有存款"
+en = "I’ve Got Savings Too!"
+[episodes.bilibili]
+id = "BV1CMUXztEwF"
+aid = "117836336923759"
+cid = "44712200099"
+cover = "savings-zh.webp"
+embed = true
+[episodes.youtube]
+id = "KjG-4XcAZyM"
+cover = "savings-en.webp"
+embed = true
+
+[[episodes]]
+id = "stars"
+order = 20
+published = true
+duration = "02:13"
+[episodes.title]
+zh = "客厅里的星星"
+zh-hant = "客廳裡的星星"
+en = "Stars in the Living Room"
+[episodes.bilibili]
+id = "BV1ztUiz6EEv"
+aid = "117807765390125"
+cid = "44563238362"
+cover = "stars-zh.webp"
+embed = true
+[episodes.youtube]
+id = "unGrUmgTcLQ"
+cover = "stars-en.webp"
+# The official player requires viewing this episode on YouTube.
+embed = false
