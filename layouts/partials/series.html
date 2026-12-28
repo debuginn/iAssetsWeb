@@ -1,0 +1,77 @@
+{{- /* Provider follows the page language in both builds. Never fall back across platforms. */ -}}
+{{- $lang := .Language.Lang -}}
+{{- $zh := hasPrefix $lang "zh" -}}
+{{- $platform := cond $zh "bilibili" "youtube" -}}
+{{- $episodes := slice -}}
+{{- $seen := dict -}}
+{{- $series := (partial "compat/data.html" site).series -}}
+{{- if $series.enabled -}}
+{{- range sort ($series.episodes | default slice) "order" -}}
+  {{- $source := index . $platform -}}
+  {{- if not (and .published $source $source.id $source.cover) }}{{ continue }}{{ end -}}
+  {{- $title := index .title $lang | default (cond $zh .title.zh .title.en) -}}
+  {{- if not (and .id $title .duration) }}{{ errorf "Incomplete series metadata for %v" .id }}{{ end -}}
+  {{- if index $seen .id }}{{ errorf "Duplicate series ID %s" .id }}{{ end -}}
+  {{- $seen = merge $seen (dict .id true) -}}
+  {{- $cover := printf "assets/series/%s" $source.cover -}}
+  {{- if not (fileExists (printf "static/%s" $cover)) }}{{ errorf "Missing series cover %s" $cover }}{{ end -}}
+  {{- $id := $source.id -}}
+  {{- $pattern := cond $zh "^BV[0-9A-Za-z]{10}$" "^[a-zA-Z0-9_-]{11}$" -}}
+  {{- if not (findRE $pattern $id) }}{{ errorf "Invalid %s ID for series episode %s" $platform .id }}{{ end -}}
+  {{- $href := printf "https://youtube.com/shorts/%s" $id -}}
+  {{- $embed := printf "https://www.youtube-nocookie.com/embed/%s?playsinline=1&autoplay=0&controls=1&fs=1" $id -}}
+  {{- if $zh -}}
+    {{- $href = printf "https://www.bilibili.com/video/%s/" $id -}}
+    {{- $embed = printf "https://player.bilibili.com/player.html?isOutside=true&bvid=%s&p=1&autoplay=0" $id -}}
+    {{- with $source.aid }}{{ $embed = printf "%s&aid=%s" $embed . }}{{ end -}}
+    {{- with $source.cid }}{{ $embed = printf "%s&cid=%s" $embed . }}{{ end -}}
+  {{- end -}}
+  {{- $episodes = $episodes | append (dict "id" .id "title" $title "duration" .duration "cover" $cover "href" $href "embed" (cond ($source.embed | default false) $embed "")) -}}
+{{- end -}}
+{{- if $episodes }}
+{{- $css := resources.Get "css/series.css" | minify | fingerprint -}}
+{{- $js := resources.Get "js/series.js" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<section id="stories" data-nav-label="{{ T "navSeries" }}" aria-labelledby="series-title" dir="ltr">
+  <svg class="motif" aria-hidden="true"><defs><pattern id="frames" width="330" height="250" patternUnits="userSpaceOnUse"><g stroke="#769eda" fill="none" stroke-width="1.7"><g transform="translate(43 45) rotate(-22)"><rect width="22" height="17" rx="4"/><path d="M5 0v17M17 0v17M0 6h5m12 0h5M0 11h5m12 0h5"/></g><path d="m252 172 3 7 7 3-7 3-3 7-3-7-7-3 7-3Z"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#frames)"/></svg>
+  <div class="container stage">
+    <div class="label">
+      <svg viewBox="0 0 106 96" fill="none" aria-hidden="true"><defs><linearGradient id="filmInk" x2="0.8" y2="1"><stop stop-color="#78aeff"/><stop offset="1" stop-color="#315eda"/></linearGradient></defs><g transform="rotate(-5 50 50)"><rect x="12" y="37" width="75" height="51" rx="12" fill="url(#filmInk)"/><path d="M12 48h75" stroke="white" opacity=".45"/><path d="M43 58Q43 55 46 56L61 66Q63 68 61 69L46 79Q43 80 43 77Z" fill="white"/><g transform="rotate(-13 12 34)"><rect x="10" y="19" width="76" height="15" rx="5" fill="url(#filmInk)"/><path d="m24 33 10-13m9 13 10-13m9 13 10-13" stroke="#eff6ff" stroke-width="6"/></g></g><path d="m94 20 3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#f5b340"/></svg>
+      <h2 id="series-title" dir="auto">{{ T "seriesTitle" }}</h2>
+    </div>
+    <div class="rail" role="group" aria-labelledby="series-title" tabindex="0">
+      {{- range $episodes }}
+      <article class="episode" data-series-id="{{ .id }}">
+        <div class="sheet">
+          <a class="poster" href="{{ .href }}" target="_blank" rel="noopener noreferrer" aria-label="{{ .title }} · {{ .duration }}{{ if not .embed }} · {{ T "seriesOpen" }}{{ end }}" {{ with .embed }}data-embed="{{ . }}"{{ end }}>
+            <img src="{{ .cover | relURL }}" alt="" width="540" height="960" loading="lazy" decoding="async" draggable="false">
+            {{- if .embed }}
+            <span class="go" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4 20 12 7 20Z"/></svg></span>
+            {{- else }}
+            <span class="go outbound">{{ if $zh }}哔哩哔哩{{ else }}YouTube{{ end }} <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+            {{- end }}
+          </a>
+          <div class="bar">
+            <strong dir="auto">{{ .title }}</strong>
+            <time>{{ .duration }}</time>
+          </div>
+        </div>
+      </article>
+      {{- end }}
+    </div>
+    <div class="turn" hidden>
+      <button type="button" class="round" aria-label="{{ T "seriesPrevious" }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+      <output aria-live="polite"></output>
+      <button type="button" class="round" aria-label="{{ T "seriesNext" }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+    </div>
+  </div>
+  <template>
+    <span role="status" hidden>{{ T "seriesError" }}</span>
+    <a class="round" target="_blank" rel="noopener noreferrer" aria-label="{{ T "seriesOpen" }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <button type="button" class="round" data-reload aria-label="{{ T "seriesReload" }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 10A8.5 8.5 0 1 0 19 17M20.5 4v6h-6"/></svg></button>
+    <button type="button" class="round" data-close aria-label="{{ T "seriesClose" }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 18 18M6 18 18 6"/></svg></button>
+  </template>
+</section>
+<script type="module" src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+{{- end }}
+{{- end -}}
