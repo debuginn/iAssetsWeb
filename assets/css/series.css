@@ -1,7 +1,7 @@
 #stories {
   --ink: var(--text);
   --blue: #3566e9;
-  --bw: clamp(238px, 22.4vw, 316px);
+  --bw: clamp(216px, 16.25vw, 234px);
   position: relative;
   isolation: isolate;
   scroll-margin-top: 98px;
@@ -14,12 +14,12 @@
   display: flex;
   align-items: center;
   position: relative;
-  padding: 26px 0;
+  padding: 51px 0 43px;
   width: 100%;
   max-width: none;
   justify-content: center;
   padding-inline: clamp(24px, 5vw, 96px);
-  gap: clamp(12px, 4vw, 90px);
+  gap: clamp(12px, 3vw, 66px);
 }
 #stories .label {
   flex: none;
@@ -29,15 +29,15 @@
   position: relative;
   display: grid;
   justify-items: center;
-  gap: 20px;
+  gap: 15px;
 }
 #stories .label svg {
-  width: 110px;
+  width: 81px;
   height: auto;
   filter: drop-shadow(0 10px 13px #2045b523);
 }
 #stories h2 {
-  font-size: clamp(24px, 2.35vw, 34px);
+  font-size: clamp(19px, 1.74vw, 25px);
   margin: 0;
   letter-spacing: -0.035em;
   font-weight: 600;
@@ -46,8 +46,8 @@
 #stories .rail {
   display: flex;
   align-items: center;
-  gap: clamp(36px, 4.5vw, 73px);
-  padding: 56px 38px 72px;
+  gap: clamp(34px, 3.4vw, 54px);
+  padding: 42px 38px 72px;
   scrollbar-width: none;
   min-width: 0;
 }
@@ -288,10 +288,10 @@
     gap: 32px;
   }
   #stories .label svg {
-    width: 84px;
+    width: 66px;
   }
   #stories h2 {
-    font-size: 23px;
+    font-size: 19px;
   }
   #stories .bar {
     padding-inline: 15px;
@@ -299,12 +299,12 @@
 }
 @media (max-width: 810px) {
   #stories {
-    --bw: clamp(224px, 65vw, 272px);
+    --bw: clamp(208px, 55.4vw, 224px);
   }
   #stories .stage {
     flex-direction: column;
     gap: 0;
-    padding: 14px 0;
+    padding: 30px 0;
   }
   #stories .label {
     display: flex;
@@ -314,11 +314,11 @@
     max-width: 100%;
   }
   #stories .label svg {
-    width: 40px;
+    width: 34px;
     transform: rotate(-7deg);
   }
   #stories h2 {
-    font-size: 25px;
+    font-size: 21px;
   }
   #stories .rail {
     padding-block: 42px 72px;
@@ -327,7 +327,7 @@
 }
 @media (max-width: 640px) {
   #stories .stage {
-    padding: 8px 0 12px;
+    padding: 24px 0 28px;
   }
   #stories .rail {
     --edge: calc((100vw - var(--bw)) * 0.37);
