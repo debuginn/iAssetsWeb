@@ -40,3 +40,21 @@ id = "unGrUmgTcLQ"
 cover = "stars-en.webp"
 # The official player requires viewing this episode on YouTube.
 embed = false
+
+[[episodes]]
+id = "dads-other-bonus"
+order = 30
+published = true
+duration = "02:24"
+[episodes.title]
+zh = "爸爸的第二份奖励"
+zh-hant = "爸爸的第二份獎勵"
+en = "Dad’s Other Bonus"
+[episodes.bilibili]
+id = "BV1hkmTzCEBt"
+aid = "117890023948398"
+cid = "44994330955"
+embed = true
+[episodes.youtube]
+id = "Py3xq2MJf2A"
+embed = true
