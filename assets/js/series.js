@@ -60,15 +60,19 @@ update();
 function unload(card) {
   const cover = card.querySelector(".cover");
   if (cover) cover.hidden = false;
-  card.classList.remove("engaged");
+  card.classList.remove("engaged", "preview");
   if (active === card) active = null;
   card.querySelector("iframe")?.remove();
 }
-function mount(card) {
+function mount(card, preview = false) {
   const frame = document.createElement("iframe");
   const cover = card.querySelector(".cover");
   const url = new URL(card.dataset.player);
-  if (cover) {
+  if (preview) {
+    frame.addEventListener("load", () => {
+      if (frame.isConnected && active !== card) card.classList.add("preview");
+    }, {once: true});
+  } else if (cover) {
     cover.hidden = true;
     card.classList.add("engaged");
     url.searchParams.set("autoplay", "1");
@@ -77,10 +81,10 @@ function mount(card) {
   frame.title = card.dataset.title;
   frame.referrerPolicy = "strict-origin-when-cross-origin";
   frame.allow = "fullscreen; picture-in-picture; encrypted-media";
-  if (cover) frame.allow += "; autoplay";
+  if (cover && !preview) frame.allow += "; autoplay";
   frame.allowFullscreen = true;
   card.querySelector(".window").append(frame);
-  if (cover) frame.focus({preventScroll:true});
+  if (cover && !preview) frame.focus({preventScroll:true});
 }
 function readFocus() {
   const frame = document.activeElement;
@@ -94,6 +98,11 @@ function readFocus() {
     unload(previous);
     if (!previous.querySelector(".cover")) mount(previous);
   }
+  // Cross-origin media state is unavailable. Keep an interacted player
+  // visible even if the user has only focused or paused it.
+  const cover = card.querySelector(".cover");
+  if (cover) cover.hidden = true;
+  card.classList.remove("preview");
   card.classList.add("engaged");
   active = card;
 }
@@ -108,11 +117,25 @@ const observer = new IntersectionObserver(entries => {
   if (rail.querySelector("iframe")) focusTimer = setInterval(readFocus, 160);
 });
 window.addEventListener("blur", () => setTimeout(readFocus, 0));
+const hover = matchMedia("(hover: hover) and (pointer: fine)");
 for (const card of cards) {
   const cover = card.querySelector(".cover");
   if (!cover) continue;
   cover.hidden = false;
+  card.addEventListener("pointerenter", event => {
+    if (event.pointerType !== "mouse" || !hover.matches ||
+        card.querySelector("iframe") || cover === document.activeElement) return;
+    mount(card, true);
+  });
+  card.addEventListener("pointerleave", () => {
+    readFocus();
+    if (active !== card && !card.contains(document.fullscreenElement)) unload(card);
+  });
+  cover.addEventListener("focus", () => {
+    if (active !== card) unload(card);
+  });
   cover.addEventListener("click", () => {
+    unload(card);
     if (active) unload(active);
     active = card;
     mount(card);
