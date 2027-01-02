@@ -140,11 +140,8 @@
 }
 #stories .engaged .bar, #stories .sheet:focus-within .bar { opacity: 0; }
 #stories .sheet:focus-within { outline: 2px solid var(--blue); outline-offset: 3px; }
-@media (hover: hover) and (pointer: fine) {
-  #stories .episode[data-player] .sheet:hover .bar { opacity:0; }
-}
 @media (prefers-reduced-motion: no-preference) {
-  #stories .bar { transition: opacity 180ms ease; }
+  #stories .bar, #stories .cover { transition: opacity 180ms ease; }
 }
 #stories .round {
   border-radius: 100%;
@@ -316,7 +313,7 @@
   #stories .rail:has(.episode:only-child) {justify-content:center;}
 }
 @media (prefers-reduced-motion: reduce) {
-  #stories .bar {
+  #stories .sheet, #stories .bar {
     transition: none;
   }
 }
@@ -340,3 +337,15 @@
 }
 #stories .cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
 #stories .cover:focus-visible { outline: 3px solid white; outline-offset: -5px; border-radius: 20px; }
+
+#stories .preview .cover {
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #stories .episode[data-player]:hover .bar { opacity:0; }
+  #stories .episode:is(:hover, .engaged, :focus-within) .sheet {
+    transform: translateY(-10px) rotate(0deg);
+  }
+}
