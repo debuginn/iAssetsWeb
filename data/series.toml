@@ -53,6 +53,7 @@ en = "Dad’s Other Bonus"
 id = "BV1hkmTzCEBt"
 aid = "117890023948398"
 cid = "44994330955"
+cover = "bonus-zh.webp"
 embed = true
 [episodes.youtube]
 id = "Py3xq2MJf2A"
