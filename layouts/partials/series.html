@@ -8,13 +8,11 @@
 {{- if $series.enabled -}}
 {{- range sort ($series.episodes | default slice) "order" -}}
   {{- $source := index . $platform -}}
-  {{- if not (and .published $source $source.id $source.cover) }}{{ continue }}{{ end -}}
+  {{- if not (and .published $source $source.id) }}{{ continue }}{{ end -}}
   {{- $title := index .title $lang | default (cond $zh .title.zh .title.en) -}}
   {{- if not (and .id $title .duration) }}{{ errorf "Incomplete series metadata for %v" .id }}{{ end -}}
   {{- if index $seen .id }}{{ errorf "Duplicate series ID %s" .id }}{{ end -}}
   {{- $seen = merge $seen (dict .id true) -}}
-  {{- $cover := printf "assets/series/%s" $source.cover -}}
-  {{- if not (fileExists (printf "static/%s" $cover)) }}{{ errorf "Missing series cover %s" $cover }}{{ end -}}
   {{- $id := $source.id -}}
   {{- $pattern := cond $zh "^BV[0-9A-Za-z]{10}$" "^[a-zA-Z0-9_-]{11}$" -}}
   {{- if not (findRE $pattern $id) }}{{ errorf "Invalid %s ID for series episode %s" $platform .id }}{{ end -}}
@@ -26,7 +24,7 @@
     {{- with $source.aid }}{{ $embed = printf "%s&aid=%s" $embed . }}{{ end -}}
     {{- with $source.cid }}{{ $embed = printf "%s&cid=%s" $embed . }}{{ end -}}
   {{- end -}}
-  {{- $episodes = $episodes | append (dict "id" .id "title" $title "duration" .duration "cover" $cover "href" $href "embed" (cond ($source.embed | default false) $embed "")) -}}
+  {{- $episodes = $episodes | append (dict "id" .id "title" $title "duration" .duration "cover" $source.cover "href" $href "embed" (cond ($source.embed | default false) $embed "")) -}}
 {{- end -}}
 {{- if $episodes }}
 {{- $css := resources.Get "css/series.css" | minify | fingerprint -}}
@@ -41,21 +39,26 @@
     </div>
     <div class="rail" role="group" aria-labelledby="series-title" tabindex="0">
       {{- range $episodes }}
-      <article class="episode" data-series-id="{{ .id }}">
+      <article class="episode" data-title="{{ .title }}" data-series-id="{{ .id }}"{{ with .embed }} data-player="{{ . }}"{{ end }}>
+        {{- if .embed }}
         <div class="sheet">
-          <a class="poster" href="{{ .href }}" target="_blank" rel="noopener noreferrer" aria-label="{{ .title }} · {{ .duration }}{{ if not .embed }} · {{ T "seriesOpen" }}{{ end }}" {{ with .embed }}data-embed="{{ . }}"{{ end }}>
-            <img src="{{ .cover | relURL }}" alt="" width="540" height="960" loading="lazy" decoding="async" draggable="false">
-            {{- if .embed }}
-            <span class="go" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4 20 12 7 20Z"/></svg></span>
-            {{- else }}
-            <span class="go outbound">{{ if $zh }}哔哩哔哩{{ else }}YouTube{{ end }} <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
-            {{- end }}
-          </a>
+          <div class="window">
+            <noscript><a href="{{ .href }}" target="_blank" rel="noopener noreferrer">{{ T "seriesOpen" }}</a></noscript>
+          </div>
+        {{- else }}
+        <a class="sheet external" aria-label="{{ .title }} · {{ if $zh }}哔哩哔哩{{ else }}YouTube{{ end }} ↗" href="{{ .href }}" target="_blank" rel="noopener noreferrer">
+          <div class="window">
+            {{- with .cover }}<img src="{{ (printf "assets/series/%s" .) | relURL }}" alt="" loading="lazy" decoding="async">{{ end }}
+            <span>{{ if $zh }}哔哩哔哩{{ else }}YouTube{{ end }} ↗</span>
+          </div>
+        {{- end }}
+          {{- if and $zh .embed }}
           <div class="bar">
             <strong dir="auto">{{ .title }}</strong>
             <time>{{ .duration }}</time>
           </div>
-        </div>
+          {{- end }}
+        {{- if .embed }}</div>{{ else }}</a>{{ end }}
       </article>
       {{- end }}
     </div>
@@ -65,12 +68,6 @@
       <button type="button" class="round" aria-label="{{ T "seriesNext" }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
     </div>
   </div>
-  <template>
-    <span role="status" hidden>{{ T "seriesError" }}</span>
-    <a class="round" target="_blank" rel="noopener noreferrer" aria-label="{{ T "seriesOpen" }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    <button type="button" class="round" data-reload aria-label="{{ T "seriesReload" }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 10A8.5 8.5 0 1 0 19 17M20.5 4v6h-6"/></svg></button>
-    <button type="button" class="round" data-close aria-label="{{ T "seriesClose" }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 18 18M6 18 18 6"/></svg></button>
-  </template>
 </section>
 <script type="module" src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
 {{- end }}

@@ -14,7 +14,7 @@ const [prev, next] = controls.querySelectorAll("button");
 const count = controls.querySelector("output");
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 let active = null;
-let timer;
+let focusTimer;
 
 // Clamp targets to the last scrollable position, including a partially visible card.
 function positions() {
@@ -54,102 +54,66 @@ rail.addEventListener("scroll", update, { passive: true });
 new ResizeObserver(update).observe(rail);
 update();
 
-function close(restore = false) {
-  if (!active) return;
-  const { card, link, tools, frame } = active;
-  clearTimeout(timer);
-  observer.unobserve(card);
-  frame.remove();
-  tools.remove();
-  card.classList.remove("active");
-  link.hidden = false;
-  active = null;
-  if (restore) link.focus({ preventScroll: true });
-}
 
-// Cross-origin iframes may emit load even on errors. Keep the original link
-// and reload available regardless of the event, and give a hint on timeout.
-function load() {
-  const { card, link, tools } = active;
-  active.frame?.remove();
-  clearTimeout(timer);
-  const message = tools.querySelector("[role=status]");
-  message.hidden = true;
-  const frame = document.createElement("iframe");
-  frame.allowFullscreen = true;
-  frame.allow = "fullscreen; picture-in-picture; encrypted-media";
-  frame.referrerPolicy = "strict-origin-when-cross-origin";
-  frame.title = card.querySelector("strong").textContent;
-  frame.src = link.dataset.embed;
-  frame.onload = () => {
-    if (active?.frame === frame) clearTimeout(timer);
-  };
-  frame.onerror = () => {
-    message.hidden = false;
-  };
-  timer = setTimeout(() => {
-    message.hidden = false;
-  }, 15000);
-  active.frame = frame;
-  card.querySelector(".sheet").prepend(frame);
+// Only visible episodes create third-party connections. A frame is removed
+// when it leaves the viewport, including during horizontal scrolling.
+function unload(card) {
+  card.classList.remove("engaged");
+  if (active === card) active = null;
+  card.querySelector("iframe")?.remove();
 }
-const observer = new IntersectionObserver((entries) => {
+function mount(card) {
+  const frame = document.createElement("iframe");
+  frame.src = card.dataset.player;
+  frame.title = card.dataset.title;
+  frame.referrerPolicy = "strict-origin-when-cross-origin";
+  frame.allow = "fullscreen; picture-in-picture; encrypted-media";
+  frame.allowFullscreen = true;
+  card.querySelector(".window").append(frame);
+}
+function readFocus() {
+  const frame = document.activeElement;
+  if (frame?.tagName !== "IFRAME" || !rail.contains(frame)) return;
+  const card = frame.closest(".episode");
+  if (active === card) return;
+  // No cross-origin access. Moving focus to another player resets the last
+  // one, since the platform does not expose a shared playback state.
+  if (active) {
+    const previous = active;
+    unload(previous);
+    mount(previous);
+  }
+  card.classList.add("engaged");
+  active = card;
+}
+const observer = new IntersectionObserver(entries => {
   for (const entry of entries) {
-    if (
-      entry.target === active?.card &&
-      !entry.isIntersecting &&
-      !document.fullscreenElement
-    )
-      close();
+    const card = entry.target;
+    if (entry.isIntersecting && !card.querySelector("iframe")) mount(card);
+    if (!entry.isIntersecting && !card.contains(document.fullscreenElement)) unload(card);
+  }
+  // Direct focus switches between frames do not always fire window.blur.
+  clearInterval(focusTimer);
+  if (rail.querySelector("iframe")) focusTimer = setInterval(readFocus, 160);
+});
+window.addEventListener("blur", () => setTimeout(readFocus, 0));
+function watch() {
+  for (const card of cards) if (card.dataset.player) observer.observe(card);
+}
+watch();
+window.addEventListener("pagehide", () => {
+  observer.disconnect();
+  clearInterval(focusTimer);
+  cards.forEach(unload);
+});
+window.addEventListener("pageshow", e => { if (e.persisted) watch(); });
+rail.addEventListener("keydown", e => {
+  if (e.metaKey || e.ctrlKey || e.altKey || !cards.length) return;
+  if (e.key === "Home" || e.key === "End") {
+    e.preventDefault();
+    rail.scrollTo({left:e.key === "Home" ? 0 : rail.scrollWidth, behavior: "instant"});
+  } else if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+    e.preventDefault();
+    step(e.key === "ArrowLeft" ? -1 : 1);
   }
 });
-rail.addEventListener("click", (event) => {
-  const link = event.target.closest("a[data-embed]");
-  if (!link || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey)
-    return;
-  event.preventDefault();
-  close();
-  const card = link.closest(".episode");
-  const tools = document.createElement("div");
-  tools.className = "tools";
-  tools.append(section.querySelector("template").content.cloneNode(true));
-  tools.querySelector("a").href = link.href;
-  tools.querySelector("[data-close]").onclick = () => close(true);
-  tools.querySelector("[data-reload]").onclick = load;
-  card.querySelector(".sheet").append(tools);
-  active = { card, link, tools };
-  card.classList.add("active");
-  link.hidden = true;
-  load();
-  card.scrollIntoView({
-    block: "nearest",
-    inline: "nearest",
-    behavior: "instant",
-  });
-  active.frame.focus({ preventScroll: true });
-  observer.observe(card);
-});
-rail.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && active) {
-    close(true);
-    return;
-  }
-  if (event.altKey || event.ctrlKey || event.metaKey) return;
-  const index = cards.indexOf(event.target.closest(".episode"));
-  const target = {
-    Home: 0,
-    End: cards.length - 1,
-    ArrowLeft: index - 1,
-    ArrowRight: index + 1,
-  }[event.key];
-  if (target === undefined) return;
-  event.preventDefault();
-  const card = cards[Math.max(0, Math.min(cards.length - 1, target))];
-  card.querySelector("a:not([hidden]),iframe").focus({ preventScroll: true });
-  card.scrollIntoView({
-    block: "nearest",
-    inline: "center",
-    behavior: "instant",
-  });
-});
-window.addEventListener("pagehide", () => close());
