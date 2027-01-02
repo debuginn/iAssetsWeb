@@ -38,8 +38,7 @@ embed = true
 [episodes.youtube]
 id = "unGrUmgTcLQ"
 cover = "stars-en.webp"
-# The official player requires viewing this episode on YouTube.
-embed = false
+embed = true
 
 [[episodes]]
 id = "dads-other-bonus"
