@@ -58,18 +58,29 @@ update();
 // Only visible episodes create third-party connections. A frame is removed
 // when it leaves the viewport, including during horizontal scrolling.
 function unload(card) {
+  const cover = card.querySelector(".cover");
+  if (cover) cover.hidden = false;
   card.classList.remove("engaged");
   if (active === card) active = null;
   card.querySelector("iframe")?.remove();
 }
 function mount(card) {
   const frame = document.createElement("iframe");
-  frame.src = card.dataset.player;
+  const cover = card.querySelector(".cover");
+  const url = new URL(card.dataset.player);
+  if (cover) {
+    cover.hidden = true;
+    card.classList.add("engaged");
+    url.searchParams.set("autoplay", "1");
+  }
+  frame.src = url.href;
   frame.title = card.dataset.title;
   frame.referrerPolicy = "strict-origin-when-cross-origin";
   frame.allow = "fullscreen; picture-in-picture; encrypted-media";
+  if (cover) frame.allow += "; autoplay";
   frame.allowFullscreen = true;
   card.querySelector(".window").append(frame);
+  if (cover) frame.focus({preventScroll:true});
 }
 function readFocus() {
   const frame = document.activeElement;
@@ -81,7 +92,7 @@ function readFocus() {
   if (active) {
     const previous = active;
     unload(previous);
-    mount(previous);
+    if (!previous.querySelector(".cover")) mount(previous);
   }
   card.classList.add("engaged");
   active = card;
@@ -89,7 +100,7 @@ function readFocus() {
 const observer = new IntersectionObserver(entries => {
   for (const entry of entries) {
     const card = entry.target;
-    if (entry.isIntersecting && !card.querySelector("iframe")) mount(card);
+    if (entry.isIntersecting && !card.querySelector("iframe, .cover")) mount(card);
     if (!entry.isIntersecting && !card.contains(document.fullscreenElement)) unload(card);
   }
   // Direct focus switches between frames do not always fire window.blur.
@@ -97,6 +108,16 @@ const observer = new IntersectionObserver(entries => {
   if (rail.querySelector("iframe")) focusTimer = setInterval(readFocus, 160);
 });
 window.addEventListener("blur", () => setTimeout(readFocus, 0));
+for (const card of cards) {
+  const cover = card.querySelector(".cover");
+  if (!cover) continue;
+  cover.hidden = false;
+  cover.addEventListener("click", () => {
+    if (active) unload(active);
+    active = card;
+    mount(card);
+  });
+}
 function watch() {
   for (const card of cards) if (card.dataset.player) observer.observe(card);
 }

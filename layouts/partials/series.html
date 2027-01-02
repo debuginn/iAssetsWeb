@@ -43,6 +43,11 @@
         {{- if .embed }}
         <div class="sheet">
           <div class="window">
+            {{- if and $zh .cover }}
+            <button hidden class="cover" type="button" aria-label="播放《{{ .title }}》">
+              <img src="{{ (printf "assets/series/%s" .cover) | relURL }}" alt="" width="540" height="960" loading="lazy" decoding="async">
+            </button>
+            {{- end }}
             <noscript><a href="{{ .href }}" target="_blank" rel="noopener noreferrer">{{ T "seriesOpen" }}</a></noscript>
           </div>
         {{- else }}
